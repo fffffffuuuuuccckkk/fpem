@@ -386,3 +386,85 @@ def crps_from_samples(samples: np.ndarray, truth: np.ndarray):
     coeff = (2.0 * np.arange(1, s + 1, dtype=np.float64) - s - 1.0).reshape(1, s, 1, 1)
     pair = (coeff * ordered).sum(axis=1) / float(s * s)
     return float(np.mean(first - pair))
+
+
+
+class FactorizedVariationPredictor:
+    """Inference adapter for a saved factorized checkpoint.
+
+    The caller supplies the frozen invariant forecast and the same raw factor
+    feature vector used during extraction. The adapter returns point and
+    sampled forecasts without requiring q or an environment router.
+    """
+    def __init__(self, checkpoint: dict[str, Any], device: str | torch.device = "cpu"):
+        from .factor_conditioned_flow import FactorConditionedResidualFlow
+
+        if checkpoint.get("format") != "fpem_factor_conditioned_v1":
+            raise ValueError("unsupported factorized FPEM checkpoint format")
+        self.device = torch.device(device)
+        self.factor_model = FactorPredictor(
+            **checkpoint["factor_predictor_config"]
+        ).to(self.device)
+        self.factor_model.load_state_dict(
+            checkpoint["factor_predictor_state_dict"], strict=True
+        )
+        self.factor_model.eval().requires_grad_(False)
+        self.input_mean = torch.as_tensor(
+            checkpoint["factor_input_mean"], dtype=torch.float32, device=self.device
+        )
+        self.input_scale = torch.as_tensor(
+            checkpoint["factor_input_scale"], dtype=torch.float32, device=self.device
+        ).clamp_min(1e-5)
+        self.correction_matrix = torch.as_tensor(
+            checkpoint["correction_matrix"], dtype=torch.float32, device=self.device
+        )
+        self.flow = FactorConditionedResidualFlow(
+            **checkpoint["flow_config"]
+        ).to(self.device)
+        self.flow.load_state_dict(checkpoint["flow_state_dict"], strict=True)
+        self.flow.eval().requires_grad_(False)
+        self.channels = self.flow.channels
+        self.pred_len = self.flow.pred_len
+
+    @torch.no_grad()
+    def predict_distribution(
+        self,
+        factor_features,
+        invariant_prediction,
+        *,
+        num_samples: int = 100,
+        generator=None,
+        chunk_size: int = 8,
+        steps: int = 12,
+    ):
+        features = torch.as_tensor(
+            factor_features, dtype=torch.float32, device=self.device
+        )
+        invariant = torch.as_tensor(
+            invariant_prediction, dtype=torch.float32, device=self.device
+        )
+        if features.ndim != 2 or features.shape[1] != len(self.input_mean):
+            raise ValueError("factor_features must be [B,feature_dim]")
+        if invariant.shape != (len(features), self.pred_len, self.channels):
+            raise ValueError("invariant_prediction must be [B,T,C]")
+        normalized = torch.nan_to_num(
+            (features - self.input_mean) / self.input_scale,
+            nan=0.0, posinf=0.0, neginf=0.0,
+        )
+        factors = self.factor_model(normalized)
+        delta = (factors @ self.correction_matrix.T).reshape(
+            len(features), self.pred_len, self.channels
+        )
+        point = invariant + delta
+        residual = self.flow.sample(
+            normalized, factors, num_samples=num_samples,
+            generator=generator, chunk_size=chunk_size, steps=steps,
+        )
+        samples = point[:, None] + residual.permute(0, 1, 3, 2)
+        return {
+            "factors": factors,
+            "correction": delta,
+            "point": point,
+            "residual_samples": residual,
+            "y_samples": samples,
+        }
