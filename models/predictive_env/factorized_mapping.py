@@ -396,11 +396,15 @@ class FactorizedVariationPredictor:
     feature vector used during extraction. The adapter returns point and
     sampled forecasts without requiring q or an environment router.
     """
-    def __init__(self, checkpoint: dict[str, Any], device: str | torch.device = "cpu"):
+    def __init__(self, checkpoint: dict[str, Any], device: str | torch.device = "cpu",
+                 expected_a0_sha256: str | None = None):
         from .factor_conditioned_flow import FactorConditionedResidualFlow
 
         if checkpoint.get("format") != "fpem_factor_conditioned_v1":
             raise ValueError("unsupported factorized FPEM checkpoint format")
+        if (expected_a0_sha256 is not None
+                and checkpoint.get("A0_sha256") != expected_a0_sha256):
+            raise ValueError("factorized checkpoint is bound to a different A0 SHA")
         self.device = torch.device(device)
         self.factor_model = FactorPredictor(
             **checkpoint["factor_predictor_config"]
