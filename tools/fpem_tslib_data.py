@@ -215,7 +215,7 @@ def train_a0(args, device, output):
 
 @torch.no_grad()
 def extract_split(model, args, split, device, stride=1, need_features=True,
-                  scratch=None, *, need_design=True):
+                  scratch=None, *, need_design=True, need_factor_features=False):
     """Keep row order [window,channel]. Cache only the linear design, no H/NPZ."""
     from tools.run_fpem_dppm_g1_r3_full import history_key
 
@@ -226,6 +226,8 @@ def extract_split(model, args, split, device, stride=1, need_features=True,
     loader = DataLoader(Subset(wrapped, ids.tolist()), batch_size=args.batch_size,
                         shuffle=False, num_workers=args.num_workers, drop_last=False)
     model.eval()
+    if need_factor_features and not need_features:
+        raise ValueError("factor features require the history feature extraction path")
     n, c, t = len(ids), int(args.enc_in), int(args.pred_len)
     result = {}
     cursor = 0
@@ -236,6 +238,30 @@ def extract_split(model, args, split, device, stride=1, need_features=True,
         hidden, shift, scale = model.core.encode(
             x, exog=mark if args.exog_enabled else None)
         b = len(x)
+        factor_tensor = None
+        if need_factor_features:
+            # One sample-level vector: pooled frozen-A0 representation,
+            # raw-history statistics, and optional history-calendar/exogenous statistics.
+            representation = torch.cat((
+                hidden.mean(dim=(1, 2)),
+                hidden.std(dim=(1, 2), unbiased=False),
+            ), dim=-1)
+            history_stats = torch.cat((
+                x.mean(dim=1),
+                x.std(dim=1, unbiased=False),
+                x[:, -1, :],
+                x[:, -1, :] - x[:, 0, :],
+            ), dim=-1)
+            if args.exog_enabled:
+                exog_stats = torch.cat((
+                    mark.mean(dim=1),
+                    mark.std(dim=1, unbiased=False),
+                    mark[:, -1, :],
+                    mark[:, -1, :] - mark[:, 0, :],
+                ), dim=-1)
+            else:
+                exog_stats = x.new_zeros((b, 0))
+            factor_tensor = torch.cat((representation, history_stats, exog_stats), dim=-1)
         features = model.core.head_flatten(hidden.permute(0, 1, 3, 2))
         centered = model.core.head_linear(features).transpose(1, 2) * scale
         actual = centered + shift
@@ -257,6 +283,8 @@ def extract_split(model, args, split, device, stride=1, need_features=True,
         if cursor == 0 and scratch is not None and need_features:
             import shutil
             required = sum(n*c*tensor.shape[1]*4 for tensor in tensors.values())
+            if factor_tensor is not None:
+                required += n * factor_tensor.shape[1] * 4
             free = shutil.disk_usage(scratch).free
             if required + 16*2**20 > free:
                 raise OSError(f"{split} temporary features need {required/2**30:.2f} GiB; "
@@ -272,6 +300,17 @@ def extract_split(model, args, split, device, stride=1, need_features=True,
                 else:
                     result[name] = np.empty(shape, dtype=np.float32)
             result[name][cursor*c:(cursor+b)*c] = array
+        if factor_tensor is not None:
+            factor_array = factor_tensor.detach().float().cpu().numpy()
+            if "factor_z" not in result:
+                shape = (n, factor_array.shape[1])
+                if scratch is not None:
+                    result["factor_z"] = np.lib.format.open_memmap(
+                        Path(scratch) / f"{split}_factor_z.npy", mode="w+",
+                        dtype=np.float32, shape=shape)
+                else:
+                    result["factor_z"] = np.empty(shape, dtype=np.float32)
+            result["factor_z"][cursor:cursor+b] = factor_array
         cursor += b
     if cursor != n:
         raise AssertionError("TSLib windows dropped during feature extraction")
