@@ -68,9 +68,11 @@ def run_probability(cli, registry, key, device):
             manifest_cli.pop("flow_anchor",None)
     if getattr(cli, "r3_weighting", "entropy") == "entropy":
         manifest_cli.pop("r3_weighting", None)
-    if not gaussian:
+    if not gaussian and not factor_conditioned:
         manifest_cli.pop("flow_prior_variance_floor",None)
         manifest_cli.pop("save_flow_samples",None)
+    elif factor_conditioned:
+        manifest_cli.pop("flow_prior_variance_floor",None)
     manifest = json.loads(json.dumps({"protocol":"whole_point_system_forward_holdout_identity_tensor_v2",
         "environment_protocol":IDENTITY_TENSOR_EIIL_PROTOCOL,
         "source_csv":str(source_csv.resolve()),"csv_sha256":shared.sha256(source_csv),"case":str(key),
@@ -78,7 +80,9 @@ def run_probability(cli, registry, key, device):
         "prefix_scaler":prefix,"TSLib_train_scaler":full,
         "model_config":vars(config), "config_file_sha256":shared.sha256(cli.a0_config),
         "cli":manifest_cli,
-        "selection":"A0/F03/R3 on purged inner TRAIN; Flow on standard VAL CRPS; TEST report only",
+        "selection":("A0/F03 and gradient factors on early purged TRAIN; shared D/Flow on later purged TRAIN; VAL selects; TEST report only"
+                    if factor_conditioned else
+                    "A0/F03/R3 on purged inner TRAIN; Flow on standard VAL CRPS; TEST report only"),
         "Flow_sampling_protocol":("factor_conditioned_low_rank_gaussian_v1" if factor_conditioned else
                                   (GAUSSIAN_PRIOR_SAMPLING if gaussian else SOFT_MIXTURE_SAMPLING)),
         "residual_source":("later purged TRAIN, invariant F03 and factor predictor frozen before residual labels"
