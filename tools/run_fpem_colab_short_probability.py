@@ -475,7 +475,8 @@ def history_key(x, size=64):
 
 
 @torch.no_grad()
-def extract(model, wrapped, indices, cli, device, *, need_design=True):
+def extract(model, wrapped, indices, cli, device, *, need_design=True,
+            need_factor_features=False):
     """Actual frozen A0 hidden/head records; preserve [window,channel] order."""
     index = np.asarray(indices, dtype=np.int64)
     if len(index) == 0:
@@ -486,11 +487,35 @@ def extract(model, wrapped, indices, cli, device, *, need_design=True):
     fields = {name: [] for name in ("key", "y", "a0", "ratio", "shift")}
     if need_design:
         fields["design"]=[]
+    factor_parts = []
     c, horizon = model.core.enc_in, model.core.pred_len
     for x, y, xm, _ in loader:
         x, y = x.float().to(device), y.float().to(device)
         exog = xm.float().to(device) if model.exog_enabled else None
         hidden, shift, scale = model.core.encode(x, exog=exog)
+        if need_factor_features:
+            representation = torch.cat((
+                hidden.mean(dim=(1, 2)),
+                hidden.std(dim=(1, 2), unbiased=False),
+            ), dim=-1)
+            history_stats = torch.cat((
+                x.mean(dim=1),
+                x.std(dim=1, unbiased=False),
+                x[:, -1, :],
+                x[:, -1, :] - x[:, 0, :],
+            ), dim=-1)
+            if exog is not None:
+                exog_stats = torch.cat((
+                    exog.mean(dim=1),
+                    exog.std(dim=1, unbiased=False),
+                    exog[:, -1, :],
+                    exog[:, -1, :] - exog[:, 0, :],
+                ), dim=-1)
+            else:
+                exog_stats = x.new_zeros((len(x), 0))
+            factor_parts.append(torch.cat(
+                (representation, history_stats, exog_stats), dim=-1
+            ).float().cpu().numpy())
         features = model.core.head_flatten(hidden.permute(0, 1, 3, 2))
         centered = model.core.head_linear(features).transpose(1, 2) * scale
         values = {
@@ -507,6 +532,8 @@ def extract(model, wrapped, indices, cli, device, *, need_design=True):
     record = {name: np.ascontiguousarray(np.concatenate(chunks), dtype=np.float32)
               for name, chunks in fields.items()}
     record.update(start=np.repeat(index, c), channel=np.tile(np.arange(c), len(index)))
+    if need_factor_features:
+        record["factor_z"] = np.ascontiguousarray(np.concatenate(factor_parts), dtype=np.float32)
     if not np.isfinite(record["a0"]).all():
         raise FloatingPointError("nonfinite frozen A0 prediction")
     return record
