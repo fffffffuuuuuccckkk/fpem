@@ -17,8 +17,10 @@ import torch.nn.functional as F
 
 def _window_forecasts(record: dict[str, Any], channels: int):
     shift = np.asarray(record.get("shift", 0.0), dtype=np.float32)
-    prediction_source = record.get("a0_native", np.asarray(record["a0"], dtype=np.float32) + shift)
-    target_source = record.get("truth_native", np.asarray(record["y"], dtype=np.float32) + shift)
+    prediction_source = (record["a0_native"] if "a0_native" in record
+                         else np.asarray(record["a0"], dtype=np.float32) + shift)
+    target_source = (record["truth_native"] if "truth_native" in record
+                     else np.asarray(record["y"], dtype=np.float32) + shift)
     prediction = np.asarray(prediction_source, dtype=np.float32)
     target = np.asarray(target_source, dtype=np.float32)
     if prediction.ndim != 2 or target.shape != prediction.shape:
@@ -208,6 +210,7 @@ class FactorPredictor(nn.Module):
         self.input_dim = int(input_dim)
         self.factor_dim = int(factor_dim)
         self.hidden_dim = int(hidden_dim)
+        self.dropout = float(dropout)
         self.network = nn.Sequential(
             nn.Linear(self.input_dim, self.hidden_dim),
             nn.LayerNorm(self.hidden_dim),
@@ -226,6 +229,7 @@ class FactorPredictor(nn.Module):
             "input_dim": self.input_dim,
             "factor_dim": self.factor_dim,
             "hidden_dim": self.hidden_dim,
+            "dropout": self.dropout,
         }
 
 
