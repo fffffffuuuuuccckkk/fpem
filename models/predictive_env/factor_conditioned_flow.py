@@ -27,6 +27,7 @@ class FactorConditionedResidualFlow(nn.Module):
         condition_dim: int = 64,
         hidden_dim: int = 64,
         sigma0: float = 0.1,
+        factor_condition_scale=None,
     ):
         super().__init__()
         if min(int(feature_dim), int(factor_dim), int(channels), int(pred_len),
@@ -42,6 +43,13 @@ class FactorConditionedResidualFlow(nn.Module):
         self.condition_dim = int(condition_dim)
         self.hidden_dim = int(hidden_dim)
         self.register_buffer("sigma0", torch.tensor(float(sigma0)))
+        factor_scale = (torch.ones(self.factor_dim, dtype=torch.float32)
+                        if factor_condition_scale is None else
+                        torch.as_tensor(factor_condition_scale, dtype=torch.float32).reshape(-1))
+        if (factor_scale.shape != (self.factor_dim,) or not torch.isfinite(factor_scale).all()
+                or (factor_scale <= 0).any()):
+            raise ValueError("factor_condition_scale must be positive finite [factor_dim]")
+        self.register_buffer("factor_condition_scale", factor_scale)
         self.condition_encoder = nn.Sequential(
             nn.Linear(self.feature_dim + self.factor_dim, self.condition_dim),
             nn.LayerNorm(self.condition_dim),
@@ -67,6 +75,7 @@ class FactorConditionedResidualFlow(nn.Module):
             "condition_dim": self.condition_dim,
             "hidden_dim": self.hidden_dim,
             "sigma0": float(self.sigma0.detach().cpu()),
+            "factor_condition_scale": self.factor_condition_scale.detach().cpu().tolist(),
         }
 
     def _validate(self, features, factors):
@@ -79,7 +88,8 @@ class FactorConditionedResidualFlow(nn.Module):
 
     def _condition(self, features, factors):
         self._validate(features, factors)
-        global_condition = self.condition_encoder(torch.cat((features, factors), dim=-1))
+        normalized_factors = factors / self.factor_condition_scale.to(dtype=factors.dtype)
+        global_condition = self.condition_encoder(torch.cat((features, normalized_factors), dim=-1))
         patches = math.ceil(self.pred_len / self.patch_len)
         return global_condition[:, None, None, :].expand(
             -1, self.channels, patches, -1
