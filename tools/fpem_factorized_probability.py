@@ -88,6 +88,9 @@ def _train_factor_flow(
 ):
     best = None
     trace = []
+    factor_scale = np.maximum(
+        np.std(np.asarray(train_factors, dtype=np.float64), axis=0), 1e-6
+    ).astype(np.float32)
     for lr in cli.flow_lrs:
         torch.manual_seed(int(cli.seed))
         if torch.device(device).type == "cuda":
@@ -101,7 +104,17 @@ def _train_factor_flow(
             condition_dim=cli.factor_flow_dim,
             hidden_dim=cli.factor_flow_hidden,
             sigma0=cli.factor_flow_sigma0,
+            factor_condition_scale=factor_scale,
         ).to(device)
+        # Keep raw PCA coefficients for the covariance formula, but initialize
+        # each W column on the inverse scale of its corresponding factor.
+        with torch.no_grad():
+            column_scale = 1.0 / (
+                np.sqrt(channels * pred_len) * torch.as_tensor(factor_scale, device=device)
+            )
+            model.W_epsilon.copy_(
+                torch.randn_like(model.W_epsilon) * column_scale[None, :]
+            )
         optimizer = torch.optim.AdamW(model.parameters(), lr=float(lr), weight_decay=1e-5)
         for epoch in range(1, int(cli.flow_epochs) + 1):
             model.train()
@@ -154,6 +167,7 @@ def _train_factor_flow(
         condition_dim=cli.factor_flow_dim,
         hidden_dim=cli.factor_flow_hidden,
         sigma0=cli.factor_flow_sigma0,
+        factor_condition_scale=factor_scale,
     ).to(device)
     selected.load_state_dict(best["state_dict"], strict=True)
     selected.eval().requires_grad_(False)
@@ -161,6 +175,7 @@ def _train_factor_flow(
         "selected_lr": best["lr"],
         "selected_epoch": best["epoch"],
         "val_CRPS": best["val_CRPS"],
+        "factor_condition_scale": factor_scale.tolist(),
         "trace": trace,
         "sampling": {
             "test_draws": int(cli.flow_samples),
