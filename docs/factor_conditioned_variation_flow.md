@@ -96,6 +96,12 @@ The run writes:
 - `factor_conditioned/test_samples.npy`: optional `[N,100,T,C]` TEST draws.
 - `factorized_summary.json` and the top-level `complete` marker.
 
+For inference, `models.predictive_env.factorized_mapping.FactorizedVariationPredictor`
+loads the saved factor/variation/Flow components. Its `predict_distribution`
+method takes the same raw `factor_z` features plus the frozen invariant F03
+forecast and returns the corrected point forecast and sampled trajectories;
+it does not take or predict environment assignments.
+
 The existing `environment_gaussian_prior`, `environment_mixture`, and
 point-ablation paths remain unchanged. This option has not been run as part
 of the code insertion.
