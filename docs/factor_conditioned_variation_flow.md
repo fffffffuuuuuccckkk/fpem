@@ -75,7 +75,7 @@ report-only. TEST sampling is fixed at 100 trajectories. The new options are:
    The same signed factors also enter the velocity condition. For numerical
    stability, the velocity condition uses TRAIN-standardized factor values,
    while the prior covariance uses the raw signed PCA scores and initializes
-   each noise direction with the inverse TRAIN factor scale. The shared-D ridge
+   each noise direction with the inverse TRAIN factor RMS amplitude. The shared-D ridge
    is scaled relative to its factor Gram matrix. VAL CRPS selects the Flow
    checkpoint; TEST is evaluated only after selection.
 
