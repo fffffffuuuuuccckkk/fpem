@@ -49,7 +49,10 @@ def run_probability(cli, registry, key, device):
     pilot.batch_size=config.batch_size; pilot.extract_batch_size=config.batch_size
     pilot.point_stride=cli.train_stride; pilot.flow_stride=cli.train_stride
     gaussian=cli.flow_family=="environment_gaussian_prior"
-    pilot.flow_dim=64; pilot.flow_modes=["gaussian_prior" if gaussian else "environment_mixture"]
+    factor_conditioned=cli.flow_family=="factor_conditioned"
+    pilot.flow_dim=64
+    pilot.flow_modes=(["factor_conditioned"] if factor_conditioned else
+                      (["gaussian_prior"] if gaussian else ["environment_mixture"]))
     pilot.flow_test_samples=cli.flow_samples; pilot.modulation_lambda=.75
     pilot.grad_clip=1.
     # Save immutable dataset and protocol identities before creating checkpoints.
@@ -76,8 +79,11 @@ def run_probability(cli, registry, key, device):
         "model_config":vars(config), "config_file_sha256":shared.sha256(cli.a0_config),
         "cli":manifest_cli,
         "selection":"A0/F03/R3 on purged inner TRAIN; Flow on standard VAL CRPS; TEST report only",
-        "Flow_sampling_protocol":GAUSSIAN_PRIOR_SAMPLING if gaussian else SOFT_MIXTURE_SAMPLING,
-        "residual_source":"later purged TRAIN, point model/router fixed before its first label",
+        "Flow_sampling_protocol":("factor_conditioned_low_rank_gaussian_v1" if factor_conditioned else
+                                  (GAUSSIAN_PRIOR_SAMPLING if gaussian else SOFT_MIXTURE_SAMPLING)),
+        "residual_source":("later purged TRAIN, invariant F03 and factor predictor frozen before residual labels"
+                           if factor_conditioned else
+                           "later purged TRAIN, point model/router fixed before its first label"),
         "not_multi_fold_oof":True,"metric_space":"dataset_standardized"},default=serializable))
     protocol_path=output/"protocol.json"
     if output.exists():
@@ -90,7 +96,15 @@ def run_probability(cli, registry, key, device):
         shared.write_json(protocol_path,manifest)
     model,a0_sha,a0_info=shared.train_a0(pilot,config,scaled["train"],parts,prefix,device,output)
     channels=config.enc_in
-    point_file=output/"point_bundles.pt"
+    if factor_conditioned:
+        from tools.fpem_factorized_probability import run_factorized_probability
+        return run_factorized_probability(
+            cli, config=config, base=base, scaled=scaled, parts=parts,
+            prefix=prefix, full=full, output=output, pilot=pilot,
+            model=model, a0_sha=a0_sha, a0_info=a0_info,
+            device=device, shared=shared,
+        )
+    point_file=output/"point_bundles.pt
     variants=tuple(dict.fromkeys((*cli.variants,flow_anchor)))
     if point_file.is_file():
         saved=shared.load_trusted(point_file)
