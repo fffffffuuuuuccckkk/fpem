@@ -7,7 +7,6 @@ No environment router, per-environment expert, or per-environment Flow is used.
 """
 from __future__ import annotations
 
-import json
 from pathlib import Path
 
 import numpy as np
@@ -281,7 +280,6 @@ def run_factorized_probability(
         raise ValueError("factor_ridge_alphas must be a nonempty nonnegative grid")
 
     val_record, invariant_val, truth_val, factors_val = collect("val", val_ids)
-    residual_val = truth_val - invariant_val
     best_correction = None
     correction_trials = []
     for alpha in alpha_grid:
@@ -306,12 +304,10 @@ def run_factorized_probability(
     point_train = invariant_train + delta_train
     point_val = invariant_val + delta_val
     epsilon_train = truth_train - point_train
-    epsilon_val = truth_val - point_val
 
     z_train = _normalized_features(flow_record["factor_z"], factor_mean, factor_scale)
     z_val = _normalized_features(val_record["factor_z"], factor_mean, factor_scale)
     epsilon_train_ct = epsilon_train.transpose(0, 2, 1).copy()
-    epsilon_val_ct = epsilon_val.transpose(0, 2, 1).copy()
 
     # Stage 3: one Flow, with the same signed factors controlling its base covariance.
     flow_model, flow_info = _train_factor_flow(
@@ -335,7 +331,7 @@ def run_factorized_probability(
         seed=int(cli.seed) + 701,
     )
     sample_path = root / "test_samples.npy" if cli.save_flow_samples else None
-    test_crps, test_samples = _evaluate_flow(
+    test_crps, _ = _evaluate_flow(
         flow_model, z_test, factors_test, point_test, truth_test,
         device=device, samples=100, steps=cli.flow_steps,
         batch_size=cli.flow_batch_size, chunk_size=cli.flow_chunk_size,
