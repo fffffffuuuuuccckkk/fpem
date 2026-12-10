@@ -205,6 +205,10 @@ def parse_args(argv=None):
         if a.flow_family=="factor_conditioned":
             if a.f03_scope!="full" or a.selection_split!="val":
                 p.error("factor_conditioned requires full-model F03 and VAL selection")
+            if a.flow_anchor not in ("F03","F03+R3"):
+                p.error("factor_conditioned uses F03 as its invariant anchor; set --flow-anchor F03")
+            a.flow_anchor="F03"
+            a.variants=("F03",)
             if a.resume:
                 p.error("factor_conditioned currently requires a fresh run-id; resume is not enabled")
             if a.flow_samples!=100 or a.flow_val_samples<2:
