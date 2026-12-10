@@ -72,8 +72,12 @@ report-only. TEST sampling is fixed at 100 trajectories. The new options are:
    \Sigma(a)=\sigma_0^2I+
    W_\epsilon\operatorname{diag}(a^2)W_\epsilon^\top.
    \]
-   The same signed factors also enter the velocity condition. VAL CRPS selects
-   the Flow checkpoint; TEST is evaluated only after selection.
+   The same signed factors also enter the velocity condition. For numerical
+   stability, the velocity condition uses TRAIN-standardized factor values,
+   while the prior covariance uses the raw signed PCA scores and initializes
+   each noise direction with the inverse TRAIN factor scale. The shared-D ridge
+   is scaled relative to its factor Gram matrix. VAL CRPS selects the Flow
+   checkpoint; TEST is evaluated only after selection.
 
 The point-fit and later flow-fit TRAIN blocks are deliberately separated by
 the existing purged forward-holdout protocol. Therefore the EIIL teacher used
