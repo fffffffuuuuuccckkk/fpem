@@ -12,6 +12,7 @@ python tools/run_fpem.py \
   --mode probability \
   --point-protocol identity_entropy \
   --flow-family factor_conditioned \
+  --flow-anchor F03 \
   --backbone PatchTST \
   --dataset ETTh1 \
   --pred-len 96 \
