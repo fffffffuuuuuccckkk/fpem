@@ -89,7 +89,8 @@ def _train_factor_flow(
     best = None
     trace = []
     factor_scale = np.maximum(
-        np.std(np.asarray(train_factors, dtype=np.float64), axis=0), 1e-6
+        np.sqrt(np.mean(np.square(np.asarray(train_factors, dtype=np.float64)), axis=0)),
+        1e-6,
     ).astype(np.float32)
     for lr in cli.flow_lrs:
         torch.manual_seed(int(cli.seed))
