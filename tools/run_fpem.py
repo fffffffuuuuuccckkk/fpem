@@ -120,7 +120,21 @@ def parse_args(argv=None):
                    help="validated whole-point-system OOF exports (see docs/soft_environment_flow.md)")
     p.add_argument("--flow-anchor",choices=("A0","F03","R3","F03+R3"),default="F03+R3",
                    help="probability module combination; Flow, F03+Flow, R3+Flow or F03+R3+Flow")
-    p.add_argument("--flow-family", choices=("softenv","complementary","environment_mixture","environment_gaussian_prior"), default=None)
+    p.add_argument("--flow-family", choices=("softenv","complementary","environment_mixture","environment_gaussian_prior","factor_conditioned"), default=None)
+    # Optional shared-gradient-factor path; ignored by the historical default modes.
+    p.add_argument("--factor-dim", type=int, default=8)
+    p.add_argument("--factor-hidden", type=int, default=128)
+    p.add_argument("--factor-epochs", type=int, default=100)
+    p.add_argument("--factor-lr", type=float, default=0.001)
+    p.add_argument("--factor-weight-decay", type=float, default=1e-4)
+    p.add_argument("--factor-batch-size", type=int, default=256)
+    p.add_argument("--factor-ridge-alphas", default="0,0.01,0.1,1")
+    p.add_argument("--factor-pca-chunk-size", type=int, default=128)
+    p.add_argument("--factor-pca-oversample", type=int, default=8)
+    p.add_argument("--factor-pca-power-iterations", type=int, default=2)
+    p.add_argument("--factor-flow-dim", type=int, default=64)
+    p.add_argument("--factor-flow-hidden", type=int, default=64)
+    p.add_argument("--factor-flow-sigma0", type=float, default=0.1)
     p.add_argument("--flow-modes", nargs="+")
     p.add_argument("--flow-lrs", nargs="+", type=float, default=[.0001,.0003])
     p.add_argument("--flow-epochs", type=int, default=5)
@@ -181,11 +195,33 @@ def parse_args(argv=None):
             p.error("probability mode uses a fresh prefix-only A0, inner TRAIN/VAL selection and dataset-standardized units")
         if a.flow_family is None:
             a.flow_family = "environment_mixture" if a.flow_modes==["environment_mixture"] else "environment_gaussian_prior"
-        if a.flow_family not in ("environment_mixture","environment_gaussian_prior"):
-            p.error("strict probability mode supports environment_gaussian_prior or historical environment_mixture")
-        selected_mode="gaussian_prior" if a.flow_family=="environment_gaussian_prior" else "environment_mixture"
+        if a.flow_family not in ("environment_mixture","environment_gaussian_prior","factor_conditioned"):
+            p.error("strict probability mode supports environment_gaussian_prior, environment_mixture, or factor_conditioned")
+        selected_mode=("factor_conditioned" if a.flow_family=="factor_conditioned" else
+                       ("gaussian_prior" if a.flow_family=="environment_gaussian_prior" else "environment_mixture"))
         if a.flow_modes and a.flow_modes != [selected_mode]:
             p.error("probability mode requires a single matching Flow mode")
+        if a.flow_family=="factor_conditioned":
+            if a.f03_scope!="full" or a.selection_split!="val":
+                p.error("factor_conditioned requires full-model F03 and VAL selection")
+            if a.resume:
+                p.error("factor_conditioned currently requires a fresh run-id; resume is not enabled")
+            if a.flow_samples!=100 or a.flow_val_samples<2:
+                p.error("factor_conditioned requires exactly 100 TEST samples and at least 2 VAL samples")
+            if (min(a.factor_dim,a.factor_hidden,a.factor_epochs,a.factor_batch_size,
+                    a.factor_pca_chunk_size,a.factor_flow_dim,a.factor_flow_hidden,
+                    a.flow_epochs,a.flow_steps,a.flow_patch_len,a.flow_batch_size,
+                    a.flow_chunk_size)<1 or a.factor_pca_oversample<0
+                    or a.factor_pca_power_iterations<0
+                    or a.factor_lr<=0 or a.factor_weight_decay<0 or a.factor_flow_sigma0<=0
+                    or any(lr<=0 for lr in a.flow_lrs)):
+                p.error("invalid factor or factor-conditioned Flow configuration")
+            try:
+                ridge_values=[float(x) for x in a.factor_ridge_alphas.split(",")]
+            except ValueError:
+                p.error("--factor-ridge-alphas must be comma-separated nonnegative values")
+            if not ridge_values or any((not math.isfinite(x)) or x<0 for x in ridge_values):
+                p.error("--factor-ridge-alphas must be comma-separated nonnegative values")
         if min(a.flow_val_samples,a.flow_samples)<2 or min(a.flow_epochs,a.flow_steps,a.flow_patch_len,a.flow_batch_size,a.flow_chunk_size)<1 or any(lr<=0 for lr in a.flow_lrs):
             p.error("invalid probability training or sampling configuration")
     elif a.resume:
@@ -198,8 +234,8 @@ def parse_args(argv=None):
             p.error("Gaussian-prior Flow requires exactly 100 total TEST samples and at least 2 VAL samples")
         if not math.isfinite(a.flow_prior_variance_floor) or a.flow_prior_variance_floor<=0:
             p.error("Gaussian prior variance floor must be positive and finite")
-    elif a.save_flow_samples:
-        p.error("--save-flow-samples is only supported by environment_gaussian_prior")
+    elif a.save_flow_samples and not (a.mode=="probability" and a.flow_family=="factor_conditioned"):
+        p.error("--save-flow-samples is only supported by environment_gaussian_prior or factor_conditioned")
     if min(a.train_stride,a.val_stride,a.epochs,a.batch_size,a.router_epochs) < 1:
         p.error("strides, epoch counts and batch size must be positive")
     if a.gpu < -1:
