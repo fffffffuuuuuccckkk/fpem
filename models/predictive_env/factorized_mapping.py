@@ -349,7 +349,9 @@ def fit_shared_correction(
     weights, mass = _balanced_sample_weights(q)
     gram = a.T @ (weights[:, None] * a)
     rhs = a.T @ (weights[:, None] * r)
-    regularized = gram + float(ridge_alpha) * np.eye(a.shape[1])
+    ridge_scale = max(float(np.trace(gram)) / max(a.shape[1], 1), 1e-12)
+    effective_ridge = float(ridge_alpha) * ridge_scale
+    regularized = gram + effective_ridge * np.eye(a.shape[1])
     try:
         coefficients = np.linalg.solve(regularized, rhs)
     except np.linalg.LinAlgError:
@@ -360,6 +362,8 @@ def fit_shared_correction(
     weighted_mse = float(np.sum(weights[:, None] * np.square(error)) / r.shape[1])
     info = {
         "ridge_alpha": float(ridge_alpha),
+        "ridge_scale": ridge_scale,
+        "effective_ridge": effective_ridge,
         "environment_mass": mass.tolist(),
         "environment_balanced_weights": "mean_k(q_ik / sum_j q_jk)",
         "weighted_residual_mse": weighted_mse,
