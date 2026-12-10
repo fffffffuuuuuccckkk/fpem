@@ -16,8 +16,11 @@ import torch.nn.functional as F
 
 
 def _window_forecasts(record: dict[str, Any], channels: int):
-    prediction = np.asarray(record["a0_native"], dtype=np.float32)
-    target = np.asarray(record["truth_native"], dtype=np.float32)
+    shift = np.asarray(record.get("shift", 0.0), dtype=np.float32)
+    prediction_source = record.get("a0_native", np.asarray(record["a0"], dtype=np.float32) + shift)
+    target_source = record.get("truth_native", np.asarray(record["y"], dtype=np.float32) + shift)
+    prediction = np.asarray(prediction_source, dtype=np.float32)
+    target = np.asarray(target_source, dtype=np.float32)
     if prediction.ndim != 2 or target.shape != prediction.shape:
         raise ValueError("a0_native and truth_native must share [N*C,T]")
     if prediction.shape[0] % int(channels):
