@@ -200,8 +200,9 @@ def fit_full_model_f03(cli, a0_model, datasets, sample_ids, q, device, output,
     """Search full-model F03 on TRAIN only; protect A0 using real-forward scoring.
 
     datasets and sample_ids are keyed by A/val/test; only A and the explicitly
-    configured selection split are opened.  q is the frozen router output,
-    one probability vector per A window (not repeated by channel).
+    configured selection split are opened.  q is frozen TRAIN soft-environment
+    supervision, one probability vector per A window (not repeated by channel).
+    Callers may supply the EIIL teacher directly without fitting a history router.
     Returns the selected full A0Forecast CPU state_dict and selection metrics.
     Candidate model states are kept only in memory; no extra giant checkpoint.
     """
