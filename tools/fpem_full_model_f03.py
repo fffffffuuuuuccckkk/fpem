@@ -217,7 +217,7 @@ def fit_full_model_f03(cli, a0_model, datasets, sample_ids, q, device, output,
     if (q_train.ndim != 2 or len(q_train) != len(sample_ids["A"]) or q_train.shape[1] < 2
             or not torch.isfinite(q_train).all() or (q_train < 0).any()
             or not torch.allclose(q_train.sum(1), torch.ones(len(q_train)), rtol=1e-5, atol=1e-5)):
-        raise ValueError("TRAIN Router probabilities must be finite soft [N,K] rows summing to 1")
+        raise ValueError("TRAIN soft-environment probabilities must be finite [N,K] rows summing to 1")
 
     batch_size = int(getattr(cli, "f03_full_batch_size", None) or min(int(cli.batch_size),8))
     workers = int(getattr(cli, "num_workers", 0))
