@@ -214,8 +214,10 @@ def parse_args(argv=None):
                     a.flow_epochs,a.flow_steps,a.flow_patch_len,a.flow_batch_size,
                     a.flow_chunk_size)<1 or a.factor_pca_oversample<0
                     or a.factor_pca_power_iterations<0
-                    or a.factor_lr<=0 or a.factor_weight_decay<0 or a.factor_flow_sigma0<=0
-                    or any(lr<=0 for lr in a.flow_lrs)):
+                    or not math.isfinite(a.factor_lr) or a.factor_lr<=0
+                    or not math.isfinite(a.factor_weight_decay) or a.factor_weight_decay<0
+                    or not math.isfinite(a.factor_flow_sigma0) or a.factor_flow_sigma0<=0
+                    or any((not math.isfinite(lr)) or lr<=0 for lr in a.flow_lrs)):
                 p.error("invalid factor or factor-conditioned Flow configuration")
             try:
                 ridge_values=[float(x) for x in a.factor_ridge_alphas.split(",")]
@@ -227,6 +229,8 @@ def parse_args(argv=None):
             p.error("invalid probability training or sampling configuration")
     elif a.resume:
         p.error("--resume is only supported by --mode probability")
+    if a.flow_family=="factor_conditioned" and a.mode!="probability":
+        p.error("--flow-family factor_conditioned is only available with --mode probability")
     if a.flow_family is None:
         a.flow_family="environment_gaussian_prior" if a.point_protocol=="identity_entropy" else "complementary"
     if a.flow_family=="environment_gaussian_prior":
