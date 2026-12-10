@@ -7,7 +7,7 @@ point/Flow pipeline.
 
 Use the existing strict forward-holdout probability mode with:
 
-\`\`\`bash
+```bash
 python tools/run_fpem.py \
   --mode probability \
   --point-protocol identity_entropy \
@@ -19,25 +19,25 @@ python tools/run_fpem.py \
   --seed 2021 \
   --run-id fpem_factor_conditioned_etth1_96 \
   --a0-config <path-to-the-original-a0-config.json>
-\`\`\`
+```
 
 The run uses the normal strict probability prerequisites: a fresh run ID,
 an A0 config, dataset-standardized coordinates, VAL selection, and TEST
 report-only. TEST sampling is fixed at 100 trajectories. The new options are:
 
-- \`--factor-dim 8\`: number of gradient factors (reduced automatically if the
+- `--factor-dim 8`: number of gradient factors (reduced automatically if the
   TRAIN prefix has fewer independent sample/output dimensions).
-- \`--factor-epochs 100 --factor-lr 0.001 --factor-hidden 128\`: history-to-factor
+- `--factor-epochs 100 --factor-lr 0.001 --factor-hidden 128`: history-to-factor
   regressor.
-- \`--factor-ridge-alphas 0,0.01,0.1,1\`: selection grid for the single shared
+- `--factor-ridge-alphas 0,0.01,0.1,1`: selection grid for the single shared
   correction matrix.
-- \`--factor-flow-dim 64 --factor-flow-hidden 64 --factor-flow-sigma0 0.1\`:
+- `--factor-flow-dim 64 --factor-flow-hidden 64 --factor-flow-sigma0 0.1`:
   conditional velocity network and isotropic prior floor.
-- Existing \`--flow-epochs\`, \`--flow-lrs\`, \`--flow-batch-size\`,
-  \`--flow-val-samples\`, \`--flow-steps\`, \`--flow-chunk-size\`, and
-  \`--flow-patch-len\` configure the one Flow. \`--flow-samples\` must be 100.
-- \`--save-flow-samples\` writes TEST samples to
-  \`factor_conditioned/test_samples.npy\`.
+- Existing `--flow-epochs`, `--flow-lrs`, `--flow-batch-size`,
+  `--flow-val-samples`, `--flow-steps`, `--flow-chunk-size`, and
+  `--flow-patch-len` configure the one Flow. `--flow-samples` must be 100.
+- `--save-flow-samples` writes TEST samples to
+  `factor_conditioned/test_samples.npy`.
 
 ## Data flow
 
@@ -83,14 +83,14 @@ are fitted on their respective TRAIN blocks; neither is used at inference.
 
 The run writes:
 
-- \`factor_conditioned/metrics.json\`: invariant, factor, correction and
+- `factor_conditioned/metrics.json`: invariant, factor, correction and
   probabilistic metrics plus selection traces.
-- \`factor_conditioned/factorized_checkpoint.pt\`: F03 state, gradient center
+- `factor_conditioned/factorized_checkpoint.pt`: F03 state, gradient center
   and basis, factor predictor and normalizer, shared correction matrix, and
   the single Flow state/config.
-- \`factor_conditioned/test_samples.npy\`: optional \`[N,100,T,C]\` TEST draws.
-- \`factorized_summary.json\` and the top-level \`complete\` marker.
+- `factor_conditioned/test_samples.npy`: optional `[N,100,T,C]` TEST draws.
+- `factorized_summary.json` and the top-level `complete` marker.
 
-The existing \`environment_gaussian_prior\`, \`environment_mixture\`, and
+The existing `environment_gaussian_prior`, `environment_mixture`, and
 point-ablation paths remain unchanged. This option has not been run as part
 of the code insertion.
