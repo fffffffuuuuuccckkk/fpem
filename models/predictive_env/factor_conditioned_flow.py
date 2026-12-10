@@ -123,7 +123,7 @@ class FactorConditionedResidualFlow(nn.Module):
         loss = F.mse_loss(velocity, target_velocity)
         return loss, {
             "factor_conditioned_flow_matching": loss.detach(),
-            "prior_factor_noise_rms": (z0 - self.sigma0 * torch.zeros_like(z0)).square().mean().sqrt().detach(),
+            "prior_sample_rms": z0.square().mean().sqrt().detach(),
         }
 
     @torch.no_grad()
