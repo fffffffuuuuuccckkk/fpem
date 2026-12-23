@@ -1,0 +1,6 @@
+train 17981
+val 2297
+REUSE PHASE shared_F03 /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/experiments/Electricity/pred_336/exog_on/patchtst/seed_2021/fpem_degenerate_environment_point_20261212/shared_F03/checkpoint.pt
+REUSE PHASE SingleEnv /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/experiments/Electricity/pred_336/exog_on/patchtst/seed_2021/fpem_degenerate_environment_point_20261212/SingleEnv+F03+ConfidenceR3/checkpoint.pt
+test 4925
+COMPLETE patchtst_Electricity_336_exog_on_s2021 {'SingleEnv': {'f03_minus_real_f03': {'mse': -2.3453695430220023e-08, 'mae': 4.7484844722944786e-08}, 'combined_minus_real_combined': {'mse': -0.00023826036199581235, 'mae': 0.0004916039612744005}, 'r3_increment': {'mse': -0.007030686435524569, 'mae': -0.006399627955045006}}}

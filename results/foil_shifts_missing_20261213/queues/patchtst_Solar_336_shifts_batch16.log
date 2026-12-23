@@ -1,0 +1,11 @@
+{'phase': 'train', 'epoch': 1, 'loss': 0.8896301572563047, 'forecast_loss': 0.5673283211365703, 'aux_loss': 0.3223018354379391}
+{'phase': 'train', 'epoch': 2, 'loss': 0.7338873044384034, 'forecast_loss': 0.48000048401856077, 'aux_loss': 0.2538868200658336}
+{'phase': 'train', 'epoch': 3, 'loss': 0.6498115783318832, 'forecast_loss': 0.4189616340112959, 'aux_loss': 0.23084994392068806}
+{'phase': 'train', 'epoch': 4, 'loss': 0.6194194360053125, 'forecast_loss': 0.39668523377644244, 'aux_loss': 0.22273420196664107}
+{'phase': 'train', 'epoch': 5, 'loss': 0.6020140940273485, 'forecast_loss': 0.38473691189808307, 'aux_loss': 0.2172771822669356}
+{'phase': 'train', 'epoch': 6, 'loss': 0.5921439540003346, 'forecast_loss': 0.3776682452960419, 'aux_loss': 0.21447570844206368}
+{'phase': 'train', 'epoch': 7, 'loss': 0.5864099383852422, 'forecast_loss': 0.3736453532936601, 'aux_loss': 0.21276458500635764}
+{'phase': 'train', 'epoch': 8, 'loss': 0.5826140180643151, 'forecast_loss': 0.3710411097370891, 'aux_loss': 0.2115729081895558}
+{'phase': 'train', 'epoch': 9, 'loss': 0.5799740837158425, 'forecast_loss': 0.3691352349097541, 'aux_loss': 0.21083884883231127}
+{'phase': 'train', 'epoch': 10, 'loss': 0.5778185871011404, 'forecast_loss': 0.368044364533653, 'aux_loss': 0.2097742224363729}
+FINAL {"method": "shifts", "backbone": "patchtst", "dataset": "Solar", "pred_len": 336, "val": {"MSE": 0.2604734862131086, "MAE": 0.3729052797810065, "windows": 4921, "elements": 226523472}, "test": {"MSE": 0.29905184622605296, "MAE": 0.3721813383894251, "windows": 10177, "elements": 468467664}, "diagnostics": {"auxiliary_source_split": "TRAIN only"}}

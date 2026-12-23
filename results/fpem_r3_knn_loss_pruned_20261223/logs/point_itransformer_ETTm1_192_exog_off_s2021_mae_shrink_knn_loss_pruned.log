@@ -1,0 +1,17 @@
+train 34273
+val 11329
+estimating training confidence with earlier, non-overlapping historical windows
+KNN TRAIN diagnostics {'neighbors': 32, 'tau': 0.9832654595375061, 'supported_windows': 2857, 'zero_support_fraction': 0.0, 'future_spread': 'weighted_variance_of_quarter_mean_changes', 'shrink_scale': 'correction_divided_by_train_residual_std_without_centering'}
+replaying coarse OOF ridge 1
+replaying coarse OOF ridge 2
+replaying coarse OOF ridge 3
+replaying coarse OOF ridge 4
+R3 loss trial 1 {'trial': 1, 'fit_squared': False, 'shrink_squared': True, 'shrink_weight': 1.0, 'l2': 0.01, 'val': {'rows': 11329, 'mse': 0.4999564689833456, 'mae': 0.46531430175385247}, 'reused_val': True, 'seconds': 6.752999615855515e-05}
+R3 loss trial 2 {'trial': 2, 'fit_squared': True, 'shrink_squared': True, 'shrink_weight': 1.0, 'l2': 0.01, 'val': {'rows': 11329, 'mse': 0.49092607649637027, 'mae': 0.4622538586711555}, 'reused_val': True, 'seconds': 2.2647000150755048e-05}
+R3 loss trial 3 {'trial': 3, 'fit_squared': True, 'shrink_squared': False, 'shrink_weight': 1.0, 'l2': 0.01, 'val': {'rows': 11329, 'mse': 0.5116120312789928, 'mae': 0.47153496797095096}, 'reused_val': True, 'seconds': 1.2178003089502454e-05}
+R3 loss trial 4 {'trial': 4, 'fit_squared': True, 'shrink_squared': True, 'shrink_weight': 1.0, 'l2': 0.0, 'val': {'rows': 11329, 'mse': 0.4914649677113449, 'mae': 0.46281506720862886}, 'reused_val': True, 'seconds': 4.5310000132303685e-05}
+R3 loss trial 5 {'trial': 5, 'fit_squared': True, 'shrink_squared': True, 'shrink_weight': 0.0, 'l2': 0.01, 'val': {'rows': 11329, 'mse': 0.48149424209484154, 'mae': 0.459252405574193}, 'reused_val': True, 'seconds': 1.2263000826351345e-05}
+R3 loss trial 6 {'trial': 6, 'fit_squared': True, 'shrink_squared': True, 'shrink_weight': 0.3, 'l2': 0.01, 'val': {'rows': 11329, 'mse': 0.48346644353721385, 'mae': 0.459337318221859}, 'reused_val': True, 'seconds': 1.8936996639240533e-05}
+R3 loss trial 7 {'trial': 7, 'fit_squared': True, 'shrink_squared': True, 'shrink_weight': 0.1, 'l2': 0.01, 'val': {'rows': 11329, 'mse': 0.4816963868529493, 'mae': 0.4589558351987813}, 'reused_val': True, 'seconds': 1.6725003661122173e-05}
+test 11329
+COMPLETE itransformer_ETTm1_192_exog_off_s2021 mora {'rows': 11329, 'mae': 0.3815267833433286, 'mse': 0.353894970316921}

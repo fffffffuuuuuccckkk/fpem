@@ -1,0 +1,61 @@
+DATA Traffic (4169, 963) 24 3833 [np.int64(4001), np.int64(4025)]
+STAGE A0 /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/A0/Traffic/pred_24/exog_on/itransformer/seed_2021/fpem_k2vae_short_20261211
+STAGE EIIL/F03/R3 /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/experiments/Traffic/pred_24/exog_on/itransformer/seed_2021/fpem_k2vae_short_single_env_20261213
+F03 objective=foil_risk_variance A0_selection_val_mse=0.52215269 lr_candidates=[5e-05, 0.0001] epochs=15
+F03 FOIL lr=5e-05 epoch=1 w_avg=0.8 w_var=0.2 selection_val_mse=0.51963563
+F03 FOIL lr=5e-05 epoch=2 w_avg=0.8 w_var=0.2 selection_val_mse=0.5174553
+F03 FOIL lr=5e-05 epoch=3 w_avg=0.8 w_var=0.2 selection_val_mse=0.51754104
+F03 FOIL lr=5e-05 epoch=4 w_avg=0.8 w_var=0.2 selection_val_mse=0.51848563
+F03 FOIL lr=5e-05 epoch=5 w_avg=0.8 w_var=0.2 selection_val_mse=0.51911208
+F03 FOIL lr=5e-05 epoch=6 w_avg=0.8 w_var=0.2 selection_val_mse=0.51872969
+F03 FOIL lr=5e-05 epoch=7 w_avg=0.8 w_var=0.2 selection_val_mse=0.51799099
+F03 FOIL lr=5e-05 epoch=8 w_avg=0.8 w_var=0.2 selection_val_mse=0.518605
+F03 FOIL lr=5e-05 epoch=9 w_avg=0.8 w_var=0.2 selection_val_mse=0.51838545
+F03 FOIL lr=5e-05 epoch=10 w_avg=0.8 w_var=0.2 selection_val_mse=0.51717038
+F03 FOIL lr=5e-05 epoch=11 w_avg=0.8 w_var=0.2 selection_val_mse=0.51634466
+F03 FOIL lr=5e-05 epoch=12 w_avg=0.7 w_var=0.3 selection_val_mse=0.51678581
+F03 FOIL lr=5e-05 epoch=13 w_avg=0.7 w_var=0.3 selection_val_mse=0.51763242
+F03 FOIL lr=5e-05 epoch=14 w_avg=0.7 w_var=0.3 selection_val_mse=0.52113093
+F03 FOIL lr=5e-05 epoch=15 w_avg=0.7 w_var=0.3 selection_val_mse=0.51638167
+F03 FOIL lr=0.0001 epoch=1 w_avg=0.8 w_var=0.2 selection_val_mse=0.51857148
+F03 FOIL lr=0.0001 epoch=2 w_avg=0.8 w_var=0.2 selection_val_mse=0.51621662
+F03 FOIL lr=0.0001 epoch=3 w_avg=0.8 w_var=0.2 selection_val_mse=0.51597683
+F03 FOIL lr=0.0001 epoch=4 w_avg=0.8 w_var=0.2 selection_val_mse=0.51806088
+F03 FOIL lr=0.0001 epoch=5 w_avg=0.8 w_var=0.2 selection_val_mse=0.51874129
+F03 FOIL lr=0.0001 epoch=6 w_avg=0.8 w_var=0.2 selection_val_mse=0.51890588
+F03 FOIL lr=0.0001 epoch=7 w_avg=0.8 w_var=0.2 selection_val_mse=0.51710002
+F03 FOIL lr=0.0001 epoch=8 w_avg=0.8 w_var=0.2 selection_val_mse=0.51926305
+F03 FOIL lr=0.0001 epoch=9 w_avg=0.8 w_var=0.2 selection_val_mse=0.5186451
+F03 FOIL lr=0.0001 epoch=10 w_avg=0.8 w_var=0.2 selection_val_mse=0.51607489
+F03 FOIL lr=0.0001 epoch=11 w_avg=0.8 w_var=0.2 selection_val_mse=0.51598633
+F03 FOIL lr=0.0001 epoch=12 w_avg=0.7 w_var=0.3 selection_val_mse=0.51584353
+F03 FOIL lr=0.0001 epoch=13 w_avg=0.7 w_var=0.3 selection_val_mse=0.51764684
+F03 FOIL lr=0.0001 epoch=14 w_avg=0.7 w_var=0.3 selection_val_mse=0.52297799
+F03 FOIL lr=0.0001 epoch=15 w_avg=0.7 w_var=0.3 selection_val_mse=0.51420366
+STAGE FLOW /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/experiments/Traffic/pred_24/exog_on/itransformer/seed_2021/fpem_k2vae_short_single_env_20261213
+Flow {'mode': 'environment_guided', 'lr': 0.0001, 'epoch': 1, 'fit_loss': 1.2049081099033356, 'val_CRPS': 0.2783792743608557, 'val_ProbTS_CRPS': 0.22907137657914842, 'objective': {'balance': 0.1, 'mmd': 0.0, 'distill': 0.0, 'mmd_steps': 2, 'mmd_dim': 8, 'combination': 'convex'}, 'train_terms': {'cfm': 1.2683243572711944, 'environment_balanced_cfm': 0.6341621786355972}}
+Flow {'mode': 'environment_guided', 'lr': 0.0001, 'epoch': 2, 'fit_loss': 0.950422933101654, 'val_CRPS': 0.24656521270864884, 'val_ProbTS_CRPS': 0.20078877466065542, 'objective': {'balance': 0.1, 'mmd': 0.0, 'distill': 0.0, 'mmd_steps': 2, 'mmd_dim': 8, 'combination': 'convex'}, 'train_terms': {'cfm': 1.0004452228546143, 'environment_balanced_cfm': 0.5002226114273072}}
+Flow {'mode': 'environment_guided', 'lr': 0.0001, 'epoch': 3, 'fit_loss': 0.8913941091299057, 'val_CRPS': 0.23792020922784504, 'val_ProbTS_CRPS': 0.19288055172988347, 'objective': {'balance': 0.1, 'mmd': 0.0, 'distill': 0.0, 'mmd_steps': 2, 'mmd_dim': 8, 'combination': 'convex'}, 'train_terms': {'cfm': 0.9383096146583557, 'environment_balanced_cfm': 0.46915480732917786}}
+Flow {'mode': 'environment_guided', 'lr': 0.0001, 'epoch': 4, 'fit_loss': 0.8334869429469108, 'val_CRPS': 0.23838201376599105, 'val_ProbTS_CRPS': 0.19308322668075562, 'objective': {'balance': 0.1, 'mmd': 0.0, 'distill': 0.0, 'mmd_steps': 2, 'mmd_dim': 8, 'combination': 'convex'}, 'train_terms': {'cfm': 0.8773547020554543, 'environment_balanced_cfm': 0.43867735102772715}}
+Flow {'mode': 'environment_guided', 'lr': 0.0001, 'epoch': 5, 'fit_loss': 0.7211801227927208, 'val_CRPS': 0.2426517623334083, 'val_ProbTS_CRPS': 0.19649973937443324, 'objective': {'balance': 0.1, 'mmd': 0.0, 'distill': 0.0, 'mmd_steps': 2, 'mmd_dim': 8, 'combination': 'convex'}, 'train_terms': {'cfm': 0.7591369915008545, 'environment_balanced_cfm': 0.3795684957504272}}
+Flow {'mode': 'environment_guided', 'lr': 0.0001, 'epoch': 6, 'fit_loss': 0.7716260799765586, 'val_CRPS': 0.2384860316611387, 'val_ProbTS_CRPS': 0.19281301753861563, 'objective': {'balance': 0.1, 'mmd': 0.0, 'distill': 0.0, 'mmd_steps': 2, 'mmd_dim': 8, 'combination': 'convex'}, 'train_terms': {'cfm': 0.8122380033135415, 'environment_balanced_cfm': 0.40611900165677073}}
+Flow {'mode': 'environment_guided', 'lr': 0.0001, 'epoch': 7, 'fit_loss': 0.7792119294404983, 'val_CRPS': 0.24326620158607754, 'val_ProbTS_CRPS': 0.1965182615177972, 'objective': {'balance': 0.1, 'mmd': 0.0, 'distill': 0.0, 'mmd_steps': 2, 'mmd_dim': 8, 'combination': 'convex'}, 'train_terms': {'cfm': 0.8202231025695801, 'environment_balanced_cfm': 0.41011155128479004}}
+Flow {'mode': 'environment_guided', 'lr': 0.0001, 'epoch': 8, 'fit_loss': 0.7415513163805008, 'val_CRPS': 0.2276041384158084, 'val_ProbTS_CRPS': 0.18398113974503108, 'objective': {'balance': 0.1, 'mmd': 0.0, 'distill': 0.0, 'mmd_steps': 2, 'mmd_dim': 8, 'combination': 'convex'}, 'train_terms': {'cfm': 0.7805803450942039, 'environment_balanced_cfm': 0.39029017254710197}}
+Flow {'mode': 'environment_guided', 'lr': 0.0001, 'epoch': 9, 'fit_loss': 0.7345531034469605, 'val_CRPS': 0.2317664565931074, 'val_ProbTS_CRPS': 0.18731865073953355, 'objective': {'balance': 0.1, 'mmd': 0.0, 'distill': 0.0, 'mmd_steps': 2, 'mmd_dim': 8, 'combination': 'convex'}, 'train_terms': {'cfm': 0.7732138106226921, 'environment_balanced_cfm': 0.38660690531134606}}
+Flow {'mode': 'environment_guided', 'lr': 0.0001, 'epoch': 10, 'fit_loss': 0.7320414727926254, 'val_CRPS': 0.23301730716324137, 'val_ProbTS_CRPS': 0.1881341189146042, 'objective': {'balance': 0.1, 'mmd': 0.0, 'distill': 0.0, 'mmd_steps': 2, 'mmd_dim': 8, 'combination': 'convex'}, 'train_terms': {'cfm': 0.7705699869990349, 'environment_balanced_cfm': 0.38528499349951745}}
+Flow {'mode': 'environment_guided', 'lr': 0.0001, 'epoch': 11, 'fit_loss': 0.7242295983433723, 'val_CRPS': 0.22891081857894044, 'val_ProbTS_CRPS': 0.1852233282157353, 'objective': {'balance': 0.1, 'mmd': 0.0, 'distill': 0.0, 'mmd_steps': 2, 'mmd_dim': 8, 'combination': 'convex'}, 'train_terms': {'cfm': 0.7623469606041908, 'environment_balanced_cfm': 0.3811734803020954}}
+Flow {'mode': 'environment_guided', 'lr': 0.0001, 'epoch': 12, 'fit_loss': 0.7599064362049103, 'val_CRPS': 0.22965738844919345, 'val_ProbTS_CRPS': 0.1853437295981816, 'objective': {'balance': 0.1, 'mmd': 0.0, 'distill': 0.0, 'mmd_steps': 2, 'mmd_dim': 8, 'combination': 'convex'}, 'train_terms': {'cfm': 0.7999015349149704, 'environment_balanced_cfm': 0.3999507674574852}}
+Flow {'mode': 'environment_guided', 'lr': 0.0003, 'epoch': 1, 'fit_loss': 1.0271535122394562, 'val_CRPS': 0.2450351712495868, 'val_ProbTS_CRPS': 0.20026491156646184, 'objective': {'balance': 0.1, 'mmd': 0.0, 'distill': 0.0, 'mmd_steps': 2, 'mmd_dim': 8, 'combination': 'convex'}, 'train_terms': {'cfm': 1.0812142422795297, 'environment_balanced_cfm': 0.5406071211397648}}
+Flow {'mode': 'environment_guided', 'lr': 0.0003, 'epoch': 2, 'fit_loss': 0.8669064009189605, 'val_CRPS': 0.24270357683885133, 'val_ProbTS_CRPS': 0.19665667840412684, 'objective': {'balance': 0.1, 'mmd': 0.0, 'distill': 0.0, 'mmd_steps': 2, 'mmd_dim': 8, 'combination': 'convex'}, 'train_terms': {'cfm': 0.912533078789711, 'environment_balanced_cfm': 0.4562665393948555}}
+Flow {'mode': 'environment_guided', 'lr': 0.0003, 'epoch': 3, 'fit_loss': 0.8092722260951996, 'val_CRPS': 0.22898738814184807, 'val_ProbTS_CRPS': 0.18507140023367746, 'objective': {'balance': 0.1, 'mmd': 0.0, 'distill': 0.0, 'mmd_steps': 2, 'mmd_dim': 8, 'combination': 'convex'}, 'train_terms': {'cfm': 0.8518655267357826, 'environment_balanced_cfm': 0.4259327633678913}}
+Flow {'mode': 'environment_guided', 'lr': 0.0003, 'epoch': 4, 'fit_loss': 0.7584159153699875, 'val_CRPS': 0.22814235284922554, 'val_ProbTS_CRPS': 0.18454986384936742, 'objective': {'balance': 0.1, 'mmd': 0.0, 'distill': 0.0, 'mmd_steps': 2, 'mmd_dim': 8, 'combination': 'convex'}, 'train_terms': {'cfm': 0.7983325573801995, 'environment_balanced_cfm': 0.39916627869009974}}
+Flow {'mode': 'environment_guided', 'lr': 0.0003, 'epoch': 5, 'fit_loss': 0.6688928091526032, 'val_CRPS': 0.26743927602971673, 'val_ProbTS_CRPS': 0.2165443194764001, 'objective': {'balance': 0.1, 'mmd': 0.0, 'distill': 0.0, 'mmd_steps': 2, 'mmd_dim': 8, 'combination': 'convex'}, 'train_terms': {'cfm': 0.7040977063775062, 'environment_balanced_cfm': 0.3520488531887531}}
+Flow {'mode': 'environment_guided', 'lr': 0.0003, 'epoch': 6, 'fit_loss': 0.7305236732959748, 'val_CRPS': 0.23656547569173694, 'val_ProbTS_CRPS': 0.19135995847838266, 'objective': {'balance': 0.1, 'mmd': 0.0, 'distill': 0.0, 'mmd_steps': 2, 'mmd_dim': 8, 'combination': 'convex'}, 'train_terms': {'cfm': 0.7689723065495491, 'environment_balanced_cfm': 0.38448615327477453}}
+Flow {'mode': 'environment_guided', 'lr': 0.0003, 'epoch': 7, 'fit_loss': 0.7469133797287941, 'val_CRPS': 0.239608611816855, 'val_ProbTS_CRPS': 0.19394262347902572, 'objective': {'balance': 0.1, 'mmd': 0.0, 'distill': 0.0, 'mmd_steps': 2, 'mmd_dim': 8, 'combination': 'convex'}, 'train_terms': {'cfm': 0.7862246307730675, 'environment_balanced_cfm': 0.39311231538653374}}
+Flow {'mode': 'environment_guided', 'lr': 0.0003, 'epoch': 8, 'fit_loss': 0.7127185785770416, 'val_CRPS': 0.22752690633665512, 'val_ProbTS_CRPS': 0.18376246520451137, 'objective': {'balance': 0.1, 'mmd': 0.0, 'distill': 0.0, 'mmd_steps': 2, 'mmd_dim': 8, 'combination': 'convex'}, 'train_terms': {'cfm': 0.7502301020920277, 'environment_balanced_cfm': 0.37511505104601384}}
+Flow {'mode': 'environment_guided', 'lr': 0.0003, 'epoch': 9, 'fit_loss': 0.7196167507767677, 'val_CRPS': 0.23138352127036435, 'val_ProbTS_CRPS': 0.18697701607431685, 'objective': {'balance': 0.1, 'mmd': 0.0, 'distill': 0.0, 'mmd_steps': 2, 'mmd_dim': 8, 'combination': 'convex'}, 'train_terms': {'cfm': 0.7574913370609283, 'environment_balanced_cfm': 0.37874566853046415}}
+Flow {'mode': 'environment_guided', 'lr': 0.0003, 'epoch': 10, 'fit_loss': 0.6996880531311035, 'val_CRPS': 0.23668432661530128, 'val_ProbTS_CRPS': 0.19213453573840006, 'objective': {'balance': 0.1, 'mmd': 0.0, 'distill': 0.0, 'mmd_steps': 2, 'mmd_dim': 8, 'combination': 'convex'}, 'train_terms': {'cfm': 0.7365137591958046, 'environment_balanced_cfm': 0.3682568795979023}}
+Flow {'mode': 'environment_guided', 'lr': 0.0003, 'epoch': 11, 'fit_loss': 0.7022033551335335, 'val_CRPS': 0.23815711065277667, 'val_ProbTS_CRPS': 0.19401870667934418, 'objective': {'balance': 0.1, 'mmd': 0.0, 'distill': 0.0, 'mmd_steps': 2, 'mmd_dim': 8, 'combination': 'convex'}, 'train_terms': {'cfm': 0.7391614440083504, 'environment_balanced_cfm': 0.3695807220041752}}
+Flow {'mode': 'environment_guided', 'lr': 0.0003, 'epoch': 12, 'fit_loss': 0.7361194540560245, 'val_CRPS': 0.22835403372712335, 'val_ProbTS_CRPS': 0.18429802571024215, 'objective': {'balance': 0.1, 'mmd': 0.0, 'distill': 0.0, 'mmd_steps': 2, 'mmd_dim': 8, 'combination': 'convex'}, 'train_terms': {'cfm': 0.7748626026511193, 'environment_balanced_cfm': 0.38743130132555964}}
+STAGE TEST /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/experiments/Traffic/pred_24/exog_on/itransformer/seed_2021/fpem_k2vae_short_single_env_20261213
+COMPLETE /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/experiments/Traffic/pred_24/exog_on/itransformer/seed_2021/fpem_k2vae_short_single_env_20261213 0.18234183745724813

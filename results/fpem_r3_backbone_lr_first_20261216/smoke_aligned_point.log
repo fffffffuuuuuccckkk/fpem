@@ -1,0 +1,12 @@
+train 7825
+val 2161
+R3 SEARCH lr=0.0005 itransformer_ETTh1_720_exog_off_s2021
+F03+PairwiseR3 epoch=0 VAL MSE=1.5471936 (anchor=1.5471936)
+F03+PairwiseR3 TRAIN epoch=1 {'loss_total': 0.4881673753261566, 'loss_env_fit': 0.4868384599685669, 'loss_shrink': 0.0013289128546603024, 'delta_mean_norm': 33.47020626068115, 'environment_soft_mass': [31.942874431610107, 0.05712538957595825], 'environment_pairwise_mass_mean': 0.0035608841571956873}
+F03+PairwiseR3 epoch=1 VAL MSE=1.441898 (anchor=1.5471936)
+R3 STOP backbone LR improved frozen F03 on VAL
+test 2161
+COMPLETE itransformer_ETTh1_720_exog_off_s2021 lr 0.0005 epoch 1 test {'mse': 0.4613463823856349, 'mae': 0.5135783402273248, 'rows': 12}
+train 7825
+val 2161
+REUSE /data/OuXiaoyu/Time-Series-Library-FPEM/results/fpem_r3_backbone_lr_first_20261216/smoke_aligned_point

@@ -1,0 +1,12 @@
+train 7825
+val 2161
+Computing shared affine-loss TRAIN centers once: 7825 windows, 2 environments
+F03+ConfidenceR3 epoch=0 VAL MSE=1.5624573 (anchor=1.5624573)
+F03+ConfidenceR3 epoch=1 VAL MSE=1.375371 (anchor=1.5624573)
+F03+ConfidenceR3 epoch=2 VAL MSE=1.3645541 (anchor=1.5624573)
+F03+ConfidenceR3 epoch=3 VAL MSE=1.3642349 (anchor=1.5624573)
+F03+ConfidenceR3 epoch=4 VAL MSE=1.3717632 (anchor=1.5624573)
+F03+ConfidenceR3 epoch=5 VAL MSE=1.364928 (anchor=1.5624573)
+F03+ConfidenceR3 epoch=6 VAL MSE=1.3632488 (anchor=1.5624573)
+test 2161
+COMPLETE patchtst_ETTh1_720_exog_off_s2021 VAL choice SingleEnv+R3(trick) 0.49162970645197157

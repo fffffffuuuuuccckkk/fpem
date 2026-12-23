@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/data/OuXiaoyu/Time-Series-Library-FPEM/results/fpem_mapping_shift_20261213/code/tools/run_fpem_mapping_shift_probe.py", line 256, in <module>
+    main()
+  File "/data/OuXiaoyu/Time-Series-Library-FPEM/results/fpem_mapping_shift_20261213/code/tools/run_fpem_mapping_shift_probe.py", line 156, in main
+    a0, source, history, foil, args, _, _ = open_case(cli, device, load_environment=False)
+                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: open_case() got an unexpected keyword argument 'load_environment'

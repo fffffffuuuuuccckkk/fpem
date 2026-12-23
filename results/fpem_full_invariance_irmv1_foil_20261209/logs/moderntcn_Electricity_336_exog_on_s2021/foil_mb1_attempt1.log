@@ -1,0 +1,37 @@
+train 17981
+TRAIN-only EIIL: streaming 17981 windows from /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/A0/Electricity/pred_336/exog_on/moderntcn/seed_2021/fpem_periodic_token_a0_global_20261118/checkpoint.pt
+Environment artifact: /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/environments/Electricity/pred_336/exog_on/moderntcn/seed_2021/80ad37e824c89bbac6afd39977ed2fbb991e423c7b7ee98c7105f9cdea5475a6
+val 2297
+F03 objective=foil_risk_variance A0_selection_val_mse=0.16571179 lr_candidates=[0.0001] epochs=30
+F03 foil_risk_variance: first optimizer step completed (logical batch 8, microbatch 1, lr=0.0001)
+F03 FOIL lr=0.0001 epoch=1 w_avg=0.8 w_var=0.2 selection_val_mse=0.17250093
+F03 FOIL lr=0.0001 epoch=2 w_avg=0.8 w_var=0.2 selection_val_mse=0.16944284
+F03 FOIL lr=0.0001 epoch=3 w_avg=0.8 w_var=0.2 selection_val_mse=0.16652202
+F03 FOIL lr=0.0001 epoch=4 w_avg=0.8 w_var=0.2 selection_val_mse=0.17048427
+F03 FOIL lr=0.0001 epoch=5 w_avg=0.8 w_var=0.2 selection_val_mse=0.16586383
+F03 FOIL lr=0.0001 epoch=6 w_avg=0.8 w_var=0.2 selection_val_mse=0.16652437
+F03 FOIL lr=0.0001 epoch=7 w_avg=0.8 w_var=0.2 selection_val_mse=0.1621048
+F03 FOIL lr=0.0001 epoch=8 w_avg=0.8 w_var=0.2 selection_val_mse=0.15871006
+F03 FOIL lr=0.0001 epoch=9 w_avg=0.8 w_var=0.2 selection_val_mse=0.15957191
+F03 FOIL lr=0.0001 epoch=10 w_avg=0.8 w_var=0.2 selection_val_mse=0.15964699
+F03 FOIL lr=0.0001 epoch=11 w_avg=0.8 w_var=0.2 selection_val_mse=0.16042193
+F03 FOIL lr=0.0001 epoch=12 w_avg=0.7 w_var=0.3 selection_val_mse=0.15832362
+F03 FOIL lr=0.0001 epoch=13 w_avg=0.7 w_var=0.3 selection_val_mse=0.15922301
+F03 FOIL lr=0.0001 epoch=14 w_avg=0.7 w_var=0.3 selection_val_mse=0.16007446
+F03 FOIL lr=0.0001 epoch=15 w_avg=0.7 w_var=0.3 selection_val_mse=0.15876035
+F03 FOIL lr=0.0001 epoch=16 w_avg=0.7 w_var=0.3 selection_val_mse=0.15850983
+F03 FOIL lr=0.0001 epoch=17 w_avg=0.7 w_var=0.3 selection_val_mse=0.15714568
+F03 FOIL lr=0.0001 epoch=18 w_avg=0.7 w_var=0.3 selection_val_mse=0.15827439
+F03 FOIL lr=0.0001 epoch=19 w_avg=0.7 w_var=0.3 selection_val_mse=0.15824255
+F03 FOIL lr=0.0001 epoch=20 w_avg=0.7 w_var=0.3 selection_val_mse=0.157391
+F03 FOIL lr=0.0001 epoch=21 w_avg=0.7 w_var=0.3 selection_val_mse=0.15884867
+F03 FOIL lr=0.0001 epoch=22 w_avg=0.7 w_var=0.3 selection_val_mse=0.16123286
+F03 FOIL lr=0.0001 epoch=23 w_avg=0.7 w_var=0.3 selection_val_mse=0.15917899
+F03 FOIL lr=0.0001 epoch=24 w_avg=0.7 w_var=0.3 selection_val_mse=0.15921314
+F03 FOIL lr=0.0001 epoch=25 w_avg=0.7 w_var=0.3 selection_val_mse=0.15953356
+F03 FOIL lr=0.0001 epoch=26 w_avg=0.7 w_var=0.3 selection_val_mse=0.15913322
+F03 FOIL lr=0.0001 epoch=27 w_avg=0.7 w_var=0.3 selection_val_mse=0.15953881
+F03 early stop lr=0.0001 epoch=27
+val 2297
+test 4925
+F03 complete: /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/experiments/Electricity/pred_336/exog_on/moderntcn/seed_2021/fpem_full_invariance_irmv1_foil_20261209_foil_mb1

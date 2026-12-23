@@ -1,0 +1,14 @@
+train 8353
+val 2689
+history_plus_f03 ridge segment delta fold 1 475 174
+history_plus_f03 ridge segment delta fold 2 428 174
+history_plus_f03 ridge segment delta fold 3 428 174
+history_plus_f03 ridge segment delta fold 4 475 175
+history_plus_f03 adam segment delta fold 1 475 174
+history_plus_f03 adam segment delta fold 2 428 174
+history_plus_f03 adam segment delta fold 3 428 174
+history_plus_f03 adam segment delta fold 4 475 175
+ridge phase exchange calibration 348 TRAIN pairs
+adam phase exchange calibration 348 TRAIN pairs
+test 2689
+COMPLETE dlinear_ETTh2_192_exog_off_s2021 mora {'mae': 0.40795500766620146, 'mse': 0.3857227894259918, 'rows': 2689}

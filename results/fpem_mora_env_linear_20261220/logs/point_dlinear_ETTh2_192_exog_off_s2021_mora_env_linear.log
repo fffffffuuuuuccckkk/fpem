@@ -1,0 +1,12 @@
+train 8353
+val 2689
+replaying coarse OOF adam_coordinates 1
+replaying coarse OOF adam_coordinates 2
+replaying coarse OOF adam_coordinates 3
+replaying coarse OOF adam_coordinates 4
+environment loss arm preconditioned_mse lambda 0.01
+environment loss arm preconditioned_env_only lambda 0.01
+environment loss arm preconditioned_shrink_only lambda 0.01
+environment loss arm preconditioned_env_and_shrink lambda 0.01
+test 2689
+COMPLETE dlinear_ETTh2_192_exog_off_s2021 mora {'mae': 0.40795500766620146, 'mse': 0.3857227894259918, 'rows': 2689}

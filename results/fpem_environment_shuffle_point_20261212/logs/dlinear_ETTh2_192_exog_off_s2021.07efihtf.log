@@ -1,0 +1,40 @@
+train 8353
+val 2689
+STAGE SHUFFLE F03 dlinear_ETTh2_192_exog_off_s2021 1.0
+F03 objective=foil_risk_variance A0_selection_val_mse=0.32893183 lr_candidates=[0.0001] epochs=30
+F03 foil_risk_variance: first optimizer step completed (logical batch 32, microbatch 32, lr=0.0001)
+F03 FOIL lr=0.0001 epoch=1 w_avg=0.8 w_var=0.2 selection_val_mse=0.28388297
+F03 FOIL lr=0.0001 epoch=2 w_avg=0.8 w_var=0.2 selection_val_mse=0.28332688
+F03 FOIL lr=0.0001 epoch=3 w_avg=0.8 w_var=0.2 selection_val_mse=0.28988278
+F03 FOIL lr=0.0001 epoch=4 w_avg=0.8 w_var=0.2 selection_val_mse=0.2881475
+F03 FOIL lr=0.0001 epoch=5 w_avg=0.8 w_var=0.2 selection_val_mse=0.28572382
+F03 FOIL lr=0.0001 epoch=6 w_avg=0.8 w_var=0.2 selection_val_mse=0.28269683
+F03 FOIL lr=0.0001 epoch=7 w_avg=0.8 w_var=0.2 selection_val_mse=0.28324121
+F03 FOIL lr=0.0001 epoch=8 w_avg=0.8 w_var=0.2 selection_val_mse=0.28764604
+F03 FOIL lr=0.0001 epoch=9 w_avg=0.8 w_var=0.2 selection_val_mse=0.28089832
+F03 FOIL lr=0.0001 epoch=10 w_avg=0.8 w_var=0.2 selection_val_mse=0.28510566
+F03 FOIL lr=0.0001 epoch=11 w_avg=0.8 w_var=0.2 selection_val_mse=0.2855596
+F03 FOIL lr=0.0001 epoch=12 w_avg=0.7 w_var=0.3 selection_val_mse=0.28393275
+F03 FOIL lr=0.0001 epoch=13 w_avg=0.7 w_var=0.3 selection_val_mse=0.28214449
+F03 FOIL lr=0.0001 epoch=14 w_avg=0.7 w_var=0.3 selection_val_mse=0.27974359
+F03 FOIL lr=0.0001 epoch=15 w_avg=0.7 w_var=0.3 selection_val_mse=0.28551345
+F03 FOIL lr=0.0001 epoch=16 w_avg=0.7 w_var=0.3 selection_val_mse=0.27954336
+F03 FOIL lr=0.0001 epoch=17 w_avg=0.7 w_var=0.3 selection_val_mse=0.28116446
+F03 FOIL lr=0.0001 epoch=18 w_avg=0.7 w_var=0.3 selection_val_mse=0.28189083
+F03 FOIL lr=0.0001 epoch=19 w_avg=0.7 w_var=0.3 selection_val_mse=0.28462904
+F03 FOIL lr=0.0001 epoch=20 w_avg=0.7 w_var=0.3 selection_val_mse=0.28487969
+F03 FOIL lr=0.0001 epoch=21 w_avg=0.7 w_var=0.3 selection_val_mse=0.28034228
+F03 FOIL lr=0.0001 epoch=22 w_avg=0.7 w_var=0.3 selection_val_mse=0.28094918
+F03 FOIL lr=0.0001 epoch=23 w_avg=0.7 w_var=0.3 selection_val_mse=0.28217128
+F03 FOIL lr=0.0001 epoch=24 w_avg=0.7 w_var=0.3 selection_val_mse=0.28318744
+F03 FOIL lr=0.0001 epoch=25 w_avg=0.7 w_var=0.3 selection_val_mse=0.28196041
+F03 FOIL lr=0.0001 epoch=26 w_avg=0.7 w_var=0.3 selection_val_mse=0.28487861
+F03 early stop lr=0.0001 epoch=26
+STAGE SHUFFLE R3 dlinear_ETTh2_192_exog_off_s2021 1.0
+Computing shared affine-loss TRAIN centers once: 8353 windows, 2 environments
+Confidence R3 epoch=0 VAL MSE=0.27954336 (F03=0.27954336)
+Confidence R3 epoch=1 VAL MSE=0.33436253 (F03=0.27954336)
+Confidence R3 epoch=2 VAL MSE=0.34975379 (F03=0.27954336)
+Confidence R3 epoch=3 VAL MSE=0.35907367 (F03=0.27954336)
+test 2689
+COMPLETE dlinear_ETTh2_192_exog_off_s2021 {'effect_of_shuffle_on_f03': {'mse': -0.0011760524362859348, 'mae': -0.0007556134481156995}, 'effect_of_shuffle_on_full_method': {'mse': -0.0011760524362859348, 'mae': -0.0007556134481156995}, 'real_r3_increment': {'mse': 0.0, 'mae': 0.0}, 'shuffle_r3_increment': {'mse': 0.0, 'mae': 0.0}}

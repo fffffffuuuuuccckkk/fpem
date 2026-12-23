@@ -1,0 +1,23 @@
+METHOD patchtst_ExchangeRate_192_exog_off_s2021 scalar_eiil A0=046c55224a8a14ab922a5e7708c12623d2cd71399e05ee28e7af728a872d3fc2
+train 5024
+TRAIN-only EIIL: streaming 5024 windows from /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/A0/ExchangeRate/pred_192/exog_off/patchtst/seed_2021/fpem_a0_tslib10_20261208/checkpoint.pt
+val 569
+test 1326
+Extracting ExchangeRate train: 5024 history windows
+Extracting ExchangeRate val: 569 history windows
+Extracting ExchangeRate test: 1326 history windows
+Purged TRAIN soft q MAE {'M0': 0.1139776629783289, 'M1': 0.4850901160573806, 'M2': 0.502443873996772, 'M3': 0.48465840172146557, 'M5': 0.5054994682295442, 'M4': 0.48465840172146557, 'Fusion': 0.2556078958072334, 'M0_fit_only': 0.5663201280708001, 'TrainPrior': 0.5228522908304206}
+Complete environment matching: /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/experiments/ExchangeRate/pred_192/exog_off/patchtst/seed_2021/fpem_env_matrix_20261209_scalar_eiil/EnvironmentMatching
+METHOD_COMPLETE patchtst_ExchangeRate_192_exog_off_s2021 scalar_eiil
+METHOD patchtst_ExchangeRate_192_exog_off_s2021 tensor_eiil A0=046c55224a8a14ab922a5e7708c12623d2cd71399e05ee28e7af728a872d3fc2
+train 5024
+TRAIN-only tensor EIIL (5024, 192, 8); temporary gradient size 0.06 GiB
+Tensor EIIL solving (5024, 192, 8) for 100 steps
+val 569
+test 1326
+Extracting ExchangeRate train: 5024 history windows
+Extracting ExchangeRate val: 569 history windows
+Extracting ExchangeRate test: 1326 history windows
+Purged TRAIN soft q MAE {'M0': 0.005404151635670037, 'M1': 0.005279139516298051, 'M2': 0.005236008558737079, 'M3': 0.005327750792894187, 'M5': 0.005819583055046554, 'M4': 0.005327750792894187, 'Fusion': 0.005320301582508113, 'M0_fit_only': 0.0054932379878862075, 'TrainPrior': 0.005191464582632544}
+Complete environment matching: /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/experiments/ExchangeRate/pred_192/exog_off/patchtst/seed_2021/fpem_env_matrix_20261209_tensor_eiil/EnvironmentMatching
+METHOD_COMPLETE patchtst_ExchangeRate_192_exog_off_s2021 tensor_eiil

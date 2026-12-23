@@ -1,0 +1,20 @@
+train 36072
+val 4551
+test 9820
+FIT R3 Updated patchtst_Weather_720_exog_on_s2021
+F03+PairwiseR3 epoch=0 VAL MSE=0.720785 (anchor=0.720785)
+F03+PairwiseR3 TRAIN epoch=1 {'loss_total': 4.59259053297055, 'loss_env_fit': 0.2719419390280407, 'loss_shrink': 4.320648577228946, 'delta_mean_norm': 13.787263658271973, 'environment_soft_mass': [8011.339836596511, 28060.660138845444], 'environment_pairwise_mass_mean': 0.010653866829584403}
+F03+PairwiseR3 epoch=1 VAL MSE=0.72262764 (anchor=0.720785)
+F03+PairwiseR3 TRAIN epoch=2 {'loss_total': 4.0103164678119345, 'loss_env_fit': 0.27020570904803026, 'loss_shrink': 3.740110756756366, 'delta_mean_norm': 12.457314780901106, 'environment_soft_mass': [8011.339851316996, 28060.660150051117], 'environment_pairwise_mass_mean': 0.010653866843939451}
+F03+PairwiseR3 epoch=2 VAL MSE=0.74533506 (anchor=0.720785)
+F03+PairwiseR3 TRAIN epoch=3 {'loss_total': 6.212440086672829, 'loss_env_fit': 0.2752493444964848, 'loss_shrink': 5.9371907402583695, 'delta_mean_norm': 15.12093641577393, 'environment_soft_mass': [8011.339844195172, 28060.660152196884], 'environment_pairwise_mass_mean': 0.010653866847295848}
+F03+PairwiseR3 epoch=3 VAL MSE=0.72087911 (anchor=0.720785)
+FIT R3 NoA0 patchtst_Weather_720_exog_on_s2021
+F03+PairwiseR3 epoch=0 VAL MSE=0.71552946 (anchor=0.71552946)
+F03+PairwiseR3 TRAIN epoch=1 {'loss_total': 4.814803471214149, 'loss_env_fit': 0.2697234324801917, 'loss_shrink': 4.545080026957033, 'delta_mean_norm': 14.178122780346293, 'environment_soft_mass': [8011.339836596511, 28060.660138845444], 'environment_pairwise_mass_mean': 0.010653866829584403}
+F03+PairwiseR3 epoch=1 VAL MSE=0.71742144 (anchor=0.71552946)
+F03+PairwiseR3 TRAIN epoch=2 {'loss_total': 3.9872766146508622, 'loss_env_fit': 0.26731760009055816, 'loss_shrink': 3.7199590220207472, 'delta_mean_norm': 12.554592733968517, 'environment_soft_mass': [8011.339851316996, 28060.660150051117], 'environment_pairwise_mass_mean': 0.010653866843939451}
+F03+PairwiseR3 epoch=2 VAL MSE=0.72483725 (anchor=0.71552946)
+F03+PairwiseR3 TRAIN epoch=3 {'loss_total': 6.426509994569811, 'loss_env_fit': 0.27291279372565624, 'loss_shrink': 6.153597194864709, 'delta_mean_norm': 15.47690115232218, 'environment_soft_mass': [8011.339844195172, 28060.660152196884], 'environment_pairwise_mass_mean': 0.010653866847295848}
+F03+PairwiseR3 epoch=3 VAL MSE=0.71556031 (anchor=0.71552946)
+COMPLETE patchtst_Weather_720_exog_on_s2021 {'A0': 0.3542412162457366, 'A0+PlainR3': 0.3330441113979227, 'F03': 0.3530119577902219, 'F03+R3': 0.3530119577902219, 'NoA0+F03': 0.35058653067882056, 'NoA0+F03+R3': 0.35058653067882056}

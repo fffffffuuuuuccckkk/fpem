@@ -1,0 +1,38 @@
+train 11465
+val 1037
+STAGE SHARED F03 patchtst_Traffic_720_exog_off_s2021
+F03 objective=foil_risk_variance A0_selection_val_mse=0.47811143 lr_candidates=[0.0001] epochs=30
+F03 foil_risk_variance: first optimizer step completed (logical batch 8, microbatch 1, lr=0.0001)
+F03 FOIL lr=0.0001 epoch=1 w_avg=0.8 w_var=0.2 selection_val_mse=0.4962933
+F03 FOIL lr=0.0001 epoch=2 w_avg=0.8 w_var=0.2 selection_val_mse=0.49831101
+F03 FOIL lr=0.0001 epoch=3 w_avg=0.8 w_var=0.2 selection_val_mse=0.49794202
+F03 FOIL lr=0.0001 epoch=4 w_avg=0.8 w_var=0.2 selection_val_mse=0.49861683
+F03 FOIL lr=0.0001 epoch=5 w_avg=0.8 w_var=0.2 selection_val_mse=0.50286319
+F03 FOIL lr=0.0001 epoch=6 w_avg=0.8 w_var=0.2 selection_val_mse=0.50282407
+F03 FOIL lr=0.0001 epoch=7 w_avg=0.8 w_var=0.2 selection_val_mse=0.50148559
+F03 FOIL lr=0.0001 epoch=8 w_avg=0.8 w_var=0.2 selection_val_mse=0.50301157
+F03 FOIL lr=0.0001 epoch=9 w_avg=0.8 w_var=0.2 selection_val_mse=0.50793299
+F03 FOIL lr=0.0001 epoch=10 w_avg=0.8 w_var=0.2 selection_val_mse=0.51023403
+F03 FOIL lr=0.0001 epoch=11 w_avg=0.8 w_var=0.2 selection_val_mse=0.50921974
+F03 FOIL lr=0.0001 epoch=12 w_avg=0.7 w_var=0.3 selection_val_mse=0.51113908
+F03 early stop lr=0.0001 epoch=12
+STAGE SingleEnv R3 patchtst_Traffic_720_exog_off_s2021
+Computing shared affine-loss TRAIN centers once: 11465 windows, 2 environments
+F03+ConfidenceR3 epoch=0 VAL MSE=0.47811143 (F03=0.47811143)
+F03+ConfidenceR3 epoch=1 VAL MSE=0.47627258 (F03=0.47811143)
+F03+ConfidenceR3 epoch=2 VAL MSE=0.47796179 (F03=0.47811143)
+F03+ConfidenceR3 epoch=3 VAL MSE=0.47618528 (F03=0.47811143)
+F03+ConfidenceR3 epoch=4 VAL MSE=0.47657048 (F03=0.47811143)
+F03+ConfidenceR3 epoch=5 VAL MSE=0.47596602 (F03=0.47811143)
+F03+ConfidenceR3 epoch=6 VAL MSE=0.47595687 (F03=0.47811143)
+STAGE UniformEnv R3 patchtst_Traffic_720_exog_off_s2021
+Computing shared affine-loss TRAIN centers once: 11465 windows, 2 environments
+F03+ConfidenceR3 epoch=0 VAL MSE=0.47811143 (F03=0.47811143)
+F03+ConfidenceR3 epoch=1 VAL MSE=0.47695832 (F03=0.47811143)
+F03+ConfidenceR3 epoch=2 VAL MSE=0.47721076 (F03=0.47811143)
+F03+ConfidenceR3 epoch=3 VAL MSE=0.47690255 (F03=0.47811143)
+F03+ConfidenceR3 epoch=4 VAL MSE=0.47703756 (F03=0.47811143)
+F03+ConfidenceR3 epoch=5 VAL MSE=0.47715883 (F03=0.47811143)
+F03+ConfidenceR3 epoch=6 VAL MSE=0.4770248 (F03=0.47811143)
+test 2789
+COMPLETE patchtst_Traffic_720_exog_off_s2021 {'SingleEnv': {'f03_minus_real_f03': {'mse': 0.0, 'mae': 0.0}, 'combined_minus_real_combined': {'mse': 0.0011473424070768123, 'mae': 0.0013827076879096567}, 'r3_increment': {'mse': -0.00015379881482435742, 'mae': 0.0022409199680660796}}, 'UniformEnv': {'f03_minus_real_f03': {'mse': 0.0, 'mae': 0.0}, 'combined_minus_real_combined': {'mse': -0.0003112158818573407, 'mae': -0.002197931800532127}, 'r3_increment': {'mse': -0.0016123571037585105, 'mae': -0.001339719520375704}}}

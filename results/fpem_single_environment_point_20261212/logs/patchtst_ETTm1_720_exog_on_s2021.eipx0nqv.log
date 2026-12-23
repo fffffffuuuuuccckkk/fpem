@@ -1,0 +1,33 @@
+train 33745
+val 10801
+STAGE SHARED F03 patchtst_ETTm1_720_exog_on_s2021
+F03 objective=foil_risk_variance A0_selection_val_mse=0.97125469 lr_candidates=[0.0001] epochs=30
+F03 foil_risk_variance: first optimizer step completed (logical batch 8, microbatch 8, lr=0.0001)
+F03 FOIL lr=0.0001 epoch=1 w_avg=0.8 w_var=0.2 selection_val_mse=0.97292065
+F03 FOIL lr=0.0001 epoch=2 w_avg=0.8 w_var=0.2 selection_val_mse=0.97546311
+F03 FOIL lr=0.0001 epoch=3 w_avg=0.8 w_var=0.2 selection_val_mse=0.97273864
+F03 FOIL lr=0.0001 epoch=4 w_avg=0.8 w_var=0.2 selection_val_mse=0.97004372
+F03 FOIL lr=0.0001 epoch=5 w_avg=0.8 w_var=0.2 selection_val_mse=0.97366971
+F03 FOIL lr=0.0001 epoch=6 w_avg=0.8 w_var=0.2 selection_val_mse=0.9638605
+F03 FOIL lr=0.0001 epoch=7 w_avg=0.8 w_var=0.2 selection_val_mse=0.96465433
+F03 FOIL lr=0.0001 epoch=8 w_avg=0.8 w_var=0.2 selection_val_mse=0.9663685
+F03 FOIL lr=0.0001 epoch=9 w_avg=0.8 w_var=0.2 selection_val_mse=0.97262956
+F03 FOIL lr=0.0001 epoch=10 w_avg=0.8 w_var=0.2 selection_val_mse=0.97152442
+F03 FOIL lr=0.0001 epoch=11 w_avg=0.8 w_var=0.2 selection_val_mse=0.97285034
+F03 FOIL lr=0.0001 epoch=12 w_avg=0.7 w_var=0.3 selection_val_mse=0.97392042
+F03 FOIL lr=0.0001 epoch=13 w_avg=0.7 w_var=0.3 selection_val_mse=0.98908892
+F03 FOIL lr=0.0001 epoch=14 w_avg=0.7 w_var=0.3 selection_val_mse=0.98006685
+F03 FOIL lr=0.0001 epoch=15 w_avg=0.7 w_var=0.3 selection_val_mse=0.98532272
+F03 FOIL lr=0.0001 epoch=16 w_avg=0.7 w_var=0.3 selection_val_mse=0.98352858
+F03 early stop lr=0.0001 epoch=16
+STAGE SingleEnv R3 patchtst_ETTm1_720_exog_on_s2021
+Computing shared affine-loss TRAIN centers once: 33745 windows, 2 environments
+F03+ConfidenceR3 epoch=0 VAL MSE=0.9638605 (F03=0.9638605)
+F03+ConfidenceR3 epoch=1 VAL MSE=0.8831158 (F03=0.9638605)
+F03+ConfidenceR3 epoch=2 VAL MSE=0.88149733 (F03=0.9638605)
+F03+ConfidenceR3 epoch=3 VAL MSE=0.88490756 (F03=0.9638605)
+F03+ConfidenceR3 epoch=4 VAL MSE=0.88379023 (F03=0.9638605)
+F03+ConfidenceR3 epoch=5 VAL MSE=0.87798989 (F03=0.9638605)
+F03+ConfidenceR3 epoch=6 VAL MSE=0.87958023 (F03=0.9638605)
+test 10801
+COMPLETE patchtst_ETTm1_720_exog_on_s2021 {'SingleEnv': {'f03_minus_real_f03': {'mse': 2.2700389917418295e-05, 'mae': -7.771006504952993e-08}, 'combined_minus_real_combined': {'mse': 0.0008080997582990967, 'mae': 0.001303264373675117}, 'r3_increment': {'mse': 0.0008017126736554192, 'mae': 0.009575149919203885}}}

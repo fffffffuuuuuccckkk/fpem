@@ -1,0 +1,38 @@
+train 7825
+Environment artifact: /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/environments/ETTh1/pred_720/exog_off/dlinear/seed_2021/22206e0f92e49712885a2e07ccce9ccabee3c5204a52d182fa1d88d03020b8d7
+val 2161
+F03 objective=foil_risk_variance A0_selection_val_mse=1.2649922 lr_candidates=[0.0001] epochs=30
+F03 foil_risk_variance: first optimizer step completed (logical batch 32, microbatch 32, lr=0.0001)
+F03 FOIL lr=0.0001 epoch=1 w_avg=0.8 w_var=0.2 selection_val_mse=1.3208717
+F03 FOIL lr=0.0001 epoch=2 w_avg=0.8 w_var=0.2 selection_val_mse=1.3183992
+F03 FOIL lr=0.0001 epoch=3 w_avg=0.8 w_var=0.2 selection_val_mse=1.3063791
+F03 FOIL lr=0.0001 epoch=4 w_avg=0.8 w_var=0.2 selection_val_mse=1.3196952
+F03 FOIL lr=0.0001 epoch=5 w_avg=0.8 w_var=0.2 selection_val_mse=1.3090295
+F03 FOIL lr=0.0001 epoch=6 w_avg=0.8 w_var=0.2 selection_val_mse=1.3004865
+F03 FOIL lr=0.0001 epoch=7 w_avg=0.8 w_var=0.2 selection_val_mse=1.306154
+F03 FOIL lr=0.0001 epoch=8 w_avg=0.8 w_var=0.2 selection_val_mse=1.3168021
+F03 FOIL lr=0.0001 epoch=9 w_avg=0.8 w_var=0.2 selection_val_mse=1.3100415
+F03 FOIL lr=0.0001 epoch=10 w_avg=0.8 w_var=0.2 selection_val_mse=1.3037343
+F03 FOIL lr=0.0001 epoch=11 w_avg=0.8 w_var=0.2 selection_val_mse=1.3085028
+F03 FOIL lr=0.0001 epoch=12 w_avg=0.7 w_var=0.3 selection_val_mse=1.3067256
+F03 FOIL lr=0.0001 epoch=13 w_avg=0.7 w_var=0.3 selection_val_mse=1.3046077
+F03 FOIL lr=0.0001 epoch=14 w_avg=0.7 w_var=0.3 selection_val_mse=1.3066236
+F03 FOIL lr=0.0001 epoch=15 w_avg=0.7 w_var=0.3 selection_val_mse=1.2996903
+F03 FOIL lr=0.0001 epoch=16 w_avg=0.7 w_var=0.3 selection_val_mse=1.3206226
+F03 FOIL lr=0.0001 epoch=17 w_avg=0.7 w_var=0.3 selection_val_mse=1.318051
+F03 FOIL lr=0.0001 epoch=18 w_avg=0.7 w_var=0.3 selection_val_mse=1.3151062
+F03 FOIL lr=0.0001 epoch=19 w_avg=0.7 w_var=0.3 selection_val_mse=1.3118941
+F03 FOIL lr=0.0001 epoch=20 w_avg=0.7 w_var=0.3 selection_val_mse=1.3180339
+F03 FOIL lr=0.0001 epoch=21 w_avg=0.7 w_var=0.3 selection_val_mse=1.3016034
+F03 FOIL lr=0.0001 epoch=22 w_avg=0.7 w_var=0.3 selection_val_mse=1.313764
+F03 FOIL lr=0.0001 epoch=23 w_avg=0.7 w_var=0.3 selection_val_mse=1.301885
+F03 FOIL lr=0.0001 epoch=24 w_avg=0.7 w_var=0.3 selection_val_mse=1.2907296
+F03 FOIL lr=0.0001 epoch=25 w_avg=0.7 w_var=0.3 selection_val_mse=1.3171759
+F03 FOIL lr=0.0001 epoch=26 w_avg=0.7 w_var=0.3 selection_val_mse=1.3035732
+F03 FOIL lr=0.0001 epoch=27 w_avg=0.7 w_var=0.3 selection_val_mse=1.307477
+F03 FOIL lr=0.0001 epoch=28 w_avg=0.7 w_var=0.3 selection_val_mse=1.3192319
+F03 FOIL lr=0.0001 epoch=29 w_avg=0.7 w_var=0.3 selection_val_mse=1.2976069
+F03 FOIL lr=0.0001 epoch=30 w_avg=0.7 w_var=0.3 selection_val_mse=1.3189743
+val 2161
+test 2161
+F03 complete: /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/experiments/ETTh1/pred_720/exog_off/dlinear/seed_2021/fpem_full_invariance_irmv1_foil_20261209_foil_mb32

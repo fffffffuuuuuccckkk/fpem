@@ -1,0 +1,21 @@
+train 11993
+Environment artifact: /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/environments/Traffic/pred_192/exog_off/dlinear/seed_2021/b00c107c8a6e950703617182648e84de8e09377ba669168d9774eb4812ee67d9
+val 1565
+F03 objective=foil_risk_variance A0_selection_val_mse=0.49598517 lr_candidates=[0.0001] epochs=30
+F03 foil_risk_variance: first optimizer step completed (logical batch 32, microbatch 32, lr=0.0001)
+F03 FOIL lr=0.0001 epoch=1 w_avg=0.8 w_var=0.2 selection_val_mse=0.49339318
+F03 FOIL lr=0.0001 epoch=2 w_avg=0.8 w_var=0.2 selection_val_mse=0.49535277
+F03 FOIL lr=0.0001 epoch=3 w_avg=0.8 w_var=0.2 selection_val_mse=0.49675015
+F03 FOIL lr=0.0001 epoch=4 w_avg=0.8 w_var=0.2 selection_val_mse=0.49787424
+F03 FOIL lr=0.0001 epoch=5 w_avg=0.8 w_var=0.2 selection_val_mse=0.49877242
+F03 FOIL lr=0.0001 epoch=6 w_avg=0.8 w_var=0.2 selection_val_mse=0.49980287
+F03 FOIL lr=0.0001 epoch=7 w_avg=0.8 w_var=0.2 selection_val_mse=0.50089424
+F03 FOIL lr=0.0001 epoch=8 w_avg=0.8 w_var=0.2 selection_val_mse=0.50151073
+F03 FOIL lr=0.0001 epoch=9 w_avg=0.8 w_var=0.2 selection_val_mse=0.50209367
+F03 FOIL lr=0.0001 epoch=10 w_avg=0.8 w_var=0.2 selection_val_mse=0.50230837
+F03 FOIL lr=0.0001 epoch=11 w_avg=0.8 w_var=0.2 selection_val_mse=0.50268099
+F03 FOIL lr=0.0001 epoch=12 w_avg=0.7 w_var=0.3 selection_val_mse=0.50288526
+F03 early stop lr=0.0001 epoch=12
+val 1565
+test 3317
+F03 complete: /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/experiments/Traffic/pred_192/exog_off/dlinear/seed_2021/fpem_full_invariance_irmv1_foil_20261209_foil_mb32

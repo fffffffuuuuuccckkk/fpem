@@ -1,0 +1,23 @@
+METHOD itransformer_ExchangeRate_192_exog_on_s2021 scalar_eiil A0=0f318ae6223e3f6c80a6596880de7ba8a1e5c8872e18275d5a9c083977a90dff
+train 5024
+TRAIN-only EIIL: streaming 5024 windows from /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/A0/ExchangeRate/pred_192/exog_on/itransformer/seed_2021/fpem_a0_tslib10_20261208/checkpoint.pt
+val 569
+test 1326
+Extracting ExchangeRate train: 5024 history windows
+Extracting ExchangeRate val: 569 history windows
+Extracting ExchangeRate test: 1326 history windows
+Purged TRAIN soft q MAE {'M0': 0.10640219589631568, 'M1': 0.4939897458148154, 'M2': 0.49764017793849236, 'M3': 0.49238996394841267, 'M5': 0.5210006140204244, 'M4': 0.49238996394841267, 'Fusion': 0.2288945566093755, 'M0_fit_only': 0.5368385624724866, 'TrainPrior': 0.531755219646723}
+Complete environment matching: /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/experiments/ExchangeRate/pred_192/exog_on/itransformer/seed_2021/fpem_env_matrix_20261209_scalar_eiil/EnvironmentMatching
+METHOD_COMPLETE itransformer_ExchangeRate_192_exog_on_s2021 scalar_eiil
+METHOD itransformer_ExchangeRate_192_exog_on_s2021 tensor_eiil A0=0f318ae6223e3f6c80a6596880de7ba8a1e5c8872e18275d5a9c083977a90dff
+train 5024
+TRAIN-only tensor EIIL (5024, 192, 8); temporary gradient size 0.06 GiB
+Tensor EIIL solving (5024, 192, 8) for 100 steps
+val 569
+test 1326
+Extracting ExchangeRate train: 5024 history windows
+Extracting ExchangeRate val: 569 history windows
+Extracting ExchangeRate test: 1326 history windows
+Purged TRAIN soft q MAE {'M0': 0.003865576884273286, 'M1': 0.0037288789315306453, 'M2': 0.003728008489768892, 'M3': 0.0037430383878098526, 'M5': 0.003993916970864008, 'M4': 0.0037430383878098526, 'Fusion': 0.00374595121169326, 'M0_fit_only': 0.003963963079095334, 'TrainPrior': 0.003735638457291135}
+Complete environment matching: /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/experiments/ExchangeRate/pred_192/exog_on/itransformer/seed_2021/fpem_env_matrix_20261209_tensor_eiil/EnvironmentMatching
+METHOD_COMPLETE itransformer_ExchangeRate_192_exog_on_s2021 tensor_eiil

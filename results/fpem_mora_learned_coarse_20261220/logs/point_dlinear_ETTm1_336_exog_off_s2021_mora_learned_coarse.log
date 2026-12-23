@@ -1,0 +1,28 @@
+train 34129
+val 11185
+segment ridge coarse OOF fold 1
+segment ridge coarse OOF fold 2
+segment ridge coarse OOF fold 3
+segment ridge coarse OOF fold 4
+segment ridge mora full-horizon residual fitting
+segment ridge adam full-horizon residual fitting
+segment adam coarse OOF fold 1
+segment adam coarse OOF fold 2
+segment adam coarse OOF fold 3
+segment adam coarse OOF fold 4
+segment adam mora full-horizon residual fitting
+segment adam adam full-horizon residual fitting
+global ridge coarse OOF fold 1
+global ridge coarse OOF fold 2
+global ridge coarse OOF fold 3
+global ridge coarse OOF fold 4
+global ridge mora full-horizon residual fitting
+global ridge adam full-horizon residual fitting
+global adam coarse OOF fold 1
+global adam coarse OOF fold 2
+global adam coarse OOF fold 3
+global adam coarse OOF fold 4
+global adam mora full-horizon residual fitting
+global adam adam full-horizon residual fitting
+test 11185
+COMPLETE dlinear_ETTm1_336_exog_off_s2021 mora {'mae': 0.3916539098665276, 'mse': 0.3894714829951433, 'rows': 11185}

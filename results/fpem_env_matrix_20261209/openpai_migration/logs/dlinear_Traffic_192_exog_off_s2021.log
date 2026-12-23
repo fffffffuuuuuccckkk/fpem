@@ -1,0 +1,24 @@
+METHOD dlinear_Traffic_192_exog_off_s2021 scalar_eiil A0=bbb6b072cd045cb4558e6f14a04dfa58ed7e54015b4e6c66fae907b9fe0e6aca
+train 11993
+TRAIN-only EIIL: streaming 11993 windows from /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/A0/Traffic/pred_192/exog_off/dlinear/seed_2021/fpem_dlinear_a0_20261207/checkpoint.pt
+val 1565
+test 3317
+Extracting Traffic train: 11993 history windows
+Extracting Traffic val: 1565 history windows
+Extracting Traffic test: 3317 history windows
+Purged TRAIN soft q MAE {'M0': 0.3538475482545781, 'M1': 0.2853973727391008, 'M2': 0.16482888613586288, 'M3': 0.2581748693230518, 'M5': 0.1478586197619486, 'M4': 0.2581748693230518, 'Fusion': 0.31759422023245576, 'M0_fit_only': 0.4380531443464845, 'TrainPrior': 0.4527793981198576}
+Complete environment matching: /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/experiments/Traffic/pred_192/exog_off/dlinear/seed_2021/fpem_env_matrix_20261209_scalar_eiil/EnvironmentMatching
+METHOD_COMPLETE dlinear_Traffic_192_exog_off_s2021 scalar_eiil
+METHOD dlinear_Traffic_192_exog_off_s2021 tensor_eiil A0=bbb6b072cd045cb4558e6f14a04dfa58ed7e54015b4e6c66fae907b9fe0e6aca
+train 11993
+TRAIN-only tensor EIIL (11993, 192, 862); temporary gradient size 14.79 GiB
+Writing exact tensor gradients on /data/OuXiaoyu/Time-Series-Library-FPEM/results/fpem_env_matrix_20261209/openpai_migration/scratch
+Tensor EIIL solving (11993, 192, 862) for 100 steps
+val 1565
+test 3317
+Extracting Traffic train: 11993 history windows
+Extracting Traffic val: 1565 history windows
+Extracting Traffic test: 3317 history windows
+Purged TRAIN soft q MAE {'M0': 0.004032535743400356, 'M1': 0.0023055632777632773, 'M2': 0.002302185802655676, 'M3': 0.0023024077354742265, 'M5': 0.0023891243935761737, 'M4': 0.0023024077354742265, 'Fusion': 0.003258600457113772, 'M0_fit_only': 0.0026955625421369624, 'TrainPrior': 0.00230253586623027}
+Complete environment matching: /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/experiments/Traffic/pred_192/exog_off/dlinear/seed_2021/fpem_env_matrix_20261209_tensor_eiil/EnvironmentMatching
+METHOD_COMPLETE dlinear_Traffic_192_exog_off_s2021 tensor_eiil

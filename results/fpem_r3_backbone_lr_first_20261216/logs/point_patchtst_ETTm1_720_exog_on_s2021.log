@@ -1,0 +1,17 @@
+train 33745
+val 10801
+R3 SEARCH lr=0.0001 patchtst_ETTm1_720_exog_on_s2021
+F03+PairwiseR3 epoch=0 VAL MSE=0.96391403 (anchor=0.96391403)
+F03+PairwiseR3 TRAIN epoch=1 {'loss_total': 0.2285587802151783, 'loss_env_fit': 0.2283987876653212, 'loss_shrink': 0.00015999253968649777, 'delta_mean_norm': 6.999089683541759, 'environment_soft_mass': [21241.37471160479, 12503.625310063362], 'environment_pairwise_mass_mean': 0.016840934502158206}
+F03+PairwiseR3 epoch=1 VAL MSE=0.93453689 (anchor=0.96391403)
+F03+PairwiseR3 TRAIN epoch=2 {'loss_total': 0.22828599162447238, 'loss_env_fit': 0.2281139989564429, 'loss_shrink': 0.00017199262523749596, 'delta_mean_norm': 7.240486479180003, 'environment_soft_mass': [21241.37468628958, 12503.625302791595], 'environment_pairwise_mass_mean': 0.016840934498846345}
+F03+PairwiseR3 epoch=2 VAL MSE=0.89886713 (anchor=0.96391403)
+F03+PairwiseR3 TRAIN epoch=3 {'loss_total': 0.22837478771953693, 'loss_env_fit': 0.22820208238343662, 'loss_shrink': 0.0001727054018101316, 'delta_mean_norm': 7.265968915871787, 'environment_soft_mass': [21241.37471622415, 12503.62530529499], 'environment_pairwise_mass_mean': 0.016840934490069917}
+F03+PairwiseR3 epoch=3 VAL MSE=0.93325258 (anchor=0.96391403)
+F03+PairwiseR3 TRAIN epoch=4 {'loss_total': 0.22800841028910424, 'loss_env_fit': 0.22783343660193808, 'loss_shrink': 0.00017497359274752075, 'delta_mean_norm': 7.317922342828617, 'environment_soft_mass': [21241.374682694674, 12503.625300109386], 'environment_pairwise_mass_mean': 0.016840934486040487}
+F03+PairwiseR3 epoch=4 VAL MSE=0.93126428 (anchor=0.96391403)
+F03+PairwiseR3 TRAIN epoch=5 {'loss_total': 0.22798706851618117, 'loss_env_fit': 0.22781034251428, 'loss_shrink': 0.00017672612998075754, 'delta_mean_norm': 7.324763192125808, 'environment_soft_mass': [21241.374693721533, 12503.625293374062], 'environment_pairwise_mass_mean': 0.016840934486126734}
+F03+PairwiseR3 epoch=5 VAL MSE=0.9247266 (anchor=0.96391403)
+R3 STOP backbone LR improved frozen F03 on VAL
+test 10801
+COMPLETE patchtst_ETTm1_720_exog_on_s2021 lr 0.0001 epoch 2 test {'mse': 0.46083748952572545, 'mae': 0.4396322939671527, 'rows': 10801}

@@ -1,0 +1,38 @@
+QUEUE server1_openpai_migration worker=0 configs=18
+START dlinear_Traffic_336_exog_off_s2021 gpu=0 pid=1187
+START dlinear_Traffic_192_exog_off_s2021 gpu=1 pid=1188
+START dlinear_Solar_336_exog_off_s2021 gpu=2 pid=1189
+START dlinear_Solar_192_exog_off_s2021 gpu=3 pid=1190
+COMPLETE dlinear_Traffic_192_exog_off_s2021 gpu=1
+START dlinear_Weather_720_exog_off_s2021 gpu=1 pid=10191
+COMPLETE dlinear_Solar_192_exog_off_s2021 gpu=3
+START dlinear_Weather_336_exog_off_s2021 gpu=3 pid=10676
+COMPLETE dlinear_Traffic_336_exog_off_s2021 gpu=0
+START dlinear_ETTm1_336_exog_off_s2021 gpu=0 pid=12810
+COMPLETE dlinear_ETTm1_336_exog_off_s2021 gpu=0
+START dlinear_ETTm2_336_exog_off_s2021 gpu=0 pid=14887
+COMPLETE dlinear_Weather_336_exog_off_s2021 gpu=3
+START dlinear_ETTm1_192_exog_off_s2021 gpu=3 pid=15285
+COMPLETE dlinear_Solar_336_exog_off_s2021 gpu=2
+START dlinear_ETTh1_720_exog_off_s2021 gpu=2 pid=16563
+COMPLETE dlinear_ETTm2_336_exog_off_s2021 gpu=0
+START dlinear_ETTm1_96_exog_off_s2021 gpu=0 pid=16965
+COMPLETE dlinear_Weather_720_exog_off_s2021 gpu=1
+START dlinear_ETTm2_96_exog_off_s2021 gpu=1 pid=17089
+COMPLETE dlinear_ETTm1_192_exog_off_s2021 gpu=3
+START dlinear_ETTh2_336_exog_off_s2021 gpu=3 pid=17322
+COMPLETE dlinear_ETTh1_720_exog_off_s2021 gpu=2
+START patchtst_ExchangeRate_336_exog_on_s2021 gpu=2 pid=18022
+COMPLETE dlinear_ETTh2_336_exog_off_s2021 gpu=3
+START dlinear_ETTh2_192_exog_off_s2021 gpu=3 pid=19518
+COMPLETE dlinear_ETTm1_96_exog_off_s2021 gpu=0
+START patchtst_ETTh2_192_exog_on_s2021 gpu=0 pid=19817
+COMPLETE patchtst_ExchangeRate_336_exog_on_s2021 gpu=2
+START patchtst_ExchangeRate_192_exog_off_s2021 gpu=2 pid=20073
+COMPLETE dlinear_ETTm2_96_exog_off_s2021 gpu=1
+START patchtst_ETTh1_96_exog_off_s2021 gpu=1 pid=20295
+COMPLETE dlinear_ETTh2_192_exog_off_s2021 gpu=3
+COMPLETE patchtst_ETTh2_192_exog_on_s2021 gpu=0
+COMPLETE patchtst_ExchangeRate_192_exog_off_s2021 gpu=2
+COMPLETE patchtst_ETTh1_96_exog_off_s2021 gpu=1
+QUEUE_FINISHED worker=0 failed=0

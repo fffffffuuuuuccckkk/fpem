@@ -1,0 +1,46 @@
+train 36696
+val 5175
+STAGE SHARED F03 itransformer_Weather_96_exog_on_s2021
+F03 objective=foil_risk_variance A0_selection_val_mse=0.52889109 lr_candidates=[0.0001] epochs=30
+F03 foil_risk_variance: first optimizer step completed (logical batch 8, microbatch 8, lr=0.0001)
+F03 FOIL lr=0.0001 epoch=1 w_avg=0.8 w_var=0.2 selection_val_mse=0.5341321
+F03 FOIL lr=0.0001 epoch=2 w_avg=0.8 w_var=0.2 selection_val_mse=0.5331362
+F03 FOIL lr=0.0001 epoch=3 w_avg=0.8 w_var=0.2 selection_val_mse=0.54084123
+F03 FOIL lr=0.0001 epoch=4 w_avg=0.8 w_var=0.2 selection_val_mse=0.5182582
+F03 FOIL lr=0.0001 epoch=5 w_avg=0.8 w_var=0.2 selection_val_mse=0.52224572
+F03 FOIL lr=0.0001 epoch=6 w_avg=0.8 w_var=0.2 selection_val_mse=0.4875791
+F03 FOIL lr=0.0001 epoch=7 w_avg=0.8 w_var=0.2 selection_val_mse=0.4838843
+F03 FOIL lr=0.0001 epoch=8 w_avg=0.8 w_var=0.2 selection_val_mse=0.4804082
+F03 FOIL lr=0.0001 epoch=9 w_avg=0.8 w_var=0.2 selection_val_mse=0.47321316
+F03 FOIL lr=0.0001 epoch=10 w_avg=0.8 w_var=0.2 selection_val_mse=0.47413361
+F03 FOIL lr=0.0001 epoch=11 w_avg=0.8 w_var=0.2 selection_val_mse=0.4801558
+F03 FOIL lr=0.0001 epoch=12 w_avg=0.7 w_var=0.3 selection_val_mse=0.47804704
+F03 FOIL lr=0.0001 epoch=13 w_avg=0.7 w_var=0.3 selection_val_mse=0.47724295
+F03 FOIL lr=0.0001 epoch=14 w_avg=0.7 w_var=0.3 selection_val_mse=0.49110044
+F03 FOIL lr=0.0001 epoch=15 w_avg=0.7 w_var=0.3 selection_val_mse=0.46938688
+F03 FOIL lr=0.0001 epoch=16 w_avg=0.7 w_var=0.3 selection_val_mse=0.48111591
+F03 FOIL lr=0.0001 epoch=17 w_avg=0.7 w_var=0.3 selection_val_mse=0.47023335
+F03 FOIL lr=0.0001 epoch=18 w_avg=0.7 w_var=0.3 selection_val_mse=0.47095925
+F03 FOIL lr=0.0001 epoch=19 w_avg=0.7 w_var=0.3 selection_val_mse=0.47727089
+F03 FOIL lr=0.0001 epoch=20 w_avg=0.7 w_var=0.3 selection_val_mse=0.47114572
+F03 FOIL lr=0.0001 epoch=21 w_avg=0.7 w_var=0.3 selection_val_mse=0.47452347
+F03 FOIL lr=0.0001 epoch=22 w_avg=0.7 w_var=0.3 selection_val_mse=0.46981834
+F03 FOIL lr=0.0001 epoch=23 w_avg=0.7 w_var=0.3 selection_val_mse=0.46552952
+F03 FOIL lr=0.0001 epoch=24 w_avg=0.7 w_var=0.3 selection_val_mse=0.47796284
+F03 FOIL lr=0.0001 epoch=25 w_avg=0.7 w_var=0.3 selection_val_mse=0.47013057
+F03 FOIL lr=0.0001 epoch=26 w_avg=0.7 w_var=0.3 selection_val_mse=0.46847822
+F03 FOIL lr=0.0001 epoch=27 w_avg=0.7 w_var=0.3 selection_val_mse=0.47394904
+F03 FOIL lr=0.0001 epoch=28 w_avg=0.7 w_var=0.3 selection_val_mse=0.46480522
+F03 FOIL lr=0.0001 epoch=29 w_avg=0.7 w_var=0.3 selection_val_mse=0.46751203
+F03 FOIL lr=0.0001 epoch=30 w_avg=0.7 w_var=0.3 selection_val_mse=0.47241014
+STAGE SingleEnv R3 itransformer_Weather_96_exog_on_s2021
+Computing shared affine-loss TRAIN centers once: 36696 windows, 2 environments
+F03+ConfidenceR3 epoch=0 VAL MSE=0.46480522 (F03=0.46480522)
+F03+ConfidenceR3 epoch=1 VAL MSE=0.44471849 (F03=0.46480522)
+F03+ConfidenceR3 epoch=2 VAL MSE=0.44402267 (F03=0.46480522)
+F03+ConfidenceR3 epoch=3 VAL MSE=0.44277591 (F03=0.46480522)
+F03+ConfidenceR3 epoch=4 VAL MSE=0.44301682 (F03=0.46480522)
+F03+ConfidenceR3 epoch=5 VAL MSE=0.44251987 (F03=0.46480522)
+F03+ConfidenceR3 epoch=6 VAL MSE=0.44309548 (F03=0.46480522)
+test 10444
+COMPLETE itransformer_Weather_96_exog_on_s2021 {'SingleEnv': {'f03_minus_real_f03': {'mse': -0.0020689382096566733, 'mae': -0.002178862277628535}, 'combined_minus_real_combined': {'mse': -0.0027400091785470537, 'mae': -0.003874506794740551}, 'r3_increment': {'mse': -0.0048416868295725335, 'mae': 0.017241848010420002}}}

@@ -1,0 +1,17 @@
+reference warmup 1: 0.598811
+reference warmup 2: 0.573198
+reference warmup 3: 0.563616
+{'phase': 'environment_head', 'epoch': 1, 'loss': 0.7039290410759566}
+{'phase': 'environment_head', 'epoch': 2, 'loss': 0.7066732950091779}
+FOIL TRAIN-only environment counts [7647, 5914, 23039]
+{'phase': 'final', 'epoch': 1, 'loss': 2.886629774892976}
+{'phase': 'final', 'epoch': 2, 'loss': 2.6064777808928197}
+{'phase': 'final', 'epoch': 3, 'loss': 2.5757338642696297}
+{'phase': 'final', 'epoch': 4, 'loss': 2.5800004582070595}
+{'phase': 'final', 'epoch': 5, 'loss': 2.7190699753631558}
+{'phase': 'final', 'epoch': 6, 'loss': 3.592454109340906}
+{'phase': 'final', 'epoch': 7, 'loss': 7.048132020289769}
+{'phase': 'final', 'epoch': 8, 'loss': 4.596880201048419}
+{'phase': 'final', 'epoch': 9, 'loss': 5.404222326476934}
+{'phase': 'final', 'epoch': 10, 'loss': 3.2131169959902763}
+FINAL {"method": "foil", "backbone": "patchtst", "dataset": "Weather", "pred_len": 192, "val": {"MSE": 0.6925840649773356, "MAE": 0.4367821150499303, "windows": 5079, "elements": 20478528}, "test": {"MSE": 0.27657639530998346, "MAE": 0.3032706501040948, "windows": 10348, "elements": 41723136}, "diagnostics": {"source_split": "TRAIN only", "counts": [7647, 5914, 23039]}}

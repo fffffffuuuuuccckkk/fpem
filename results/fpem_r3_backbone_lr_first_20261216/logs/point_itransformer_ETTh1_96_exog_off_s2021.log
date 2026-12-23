@@ -1,0 +1,17 @@
+train 8449
+val 2785
+R3 SEARCH lr=0.0005 itransformer_ETTh1_96_exog_off_s2021
+F03+PairwiseR3 epoch=0 VAL MSE=0.72181307 (anchor=0.72181307)
+F03+PairwiseR3 TRAIN epoch=1 {'loss_total': 0.1494036023627937, 'loss_env_fit': 0.14930395165065688, 'loss_shrink': 9.965088507366947e-05, 'delta_mean_norm': 1.931410168088926, 'environment_soft_mass': [3356.1797162778676, 5092.820293903351], 'environment_pairwise_mass_mean': 0.017318373516793682}
+F03+PairwiseR3 epoch=1 VAL MSE=0.73941389 (anchor=0.72181307)
+F03+PairwiseR3 TRAIN epoch=2 {'loss_total': 0.14854099248863423, 'loss_env_fit': 0.14842328076137426, 'loss_shrink': 0.00011771188221571424, 'delta_mean_norm': 2.114050722091152, 'environment_soft_mass': [3356.179708726704, 5092.820290505886], 'environment_pairwise_mass_mean': 0.017318373374598614}
+F03+PairwiseR3 epoch=2 VAL MSE=0.70946318 (anchor=0.72181307)
+F03+PairwiseR3 TRAIN epoch=3 {'loss_total': 0.14813610345851827, 'loss_env_fit': 0.1480119656826536, 'loss_shrink': 0.00012413795303067594, 'delta_mean_norm': 2.182367403897495, 'environment_soft_mass': [3356.1797182713635, 5092.820283770561], 'environment_pairwise_mass_mean': 0.01731837342982321}
+F03+PairwiseR3 epoch=3 VAL MSE=0.7185367 (anchor=0.72181307)
+F03+PairwiseR3 TRAIN epoch=4 {'loss_total': 0.1477579620956373, 'loss_env_fit': 0.14762814807876326, 'loss_shrink': 0.00012981405252053508, 'delta_mean_norm': 2.2236509308164285, 'environment_soft_mass': [3356.179717287887, 5092.820287823677], 'environment_pairwise_mass_mean': 0.017318373434342588}
+F03+PairwiseR3 epoch=4 VAL MSE=0.71238051 (anchor=0.72181307)
+F03+PairwiseR3 TRAIN epoch=5 {'loss_total': 0.14778232036723035, 'loss_env_fit': 0.1476479901062806, 'loss_shrink': 0.00013433044234060536, 'delta_mean_norm': 2.253157093138621, 'environment_soft_mass': [3356.1797160815913, 5092.820285916328], 'environment_pairwise_mass_mean': 0.017318373445806376}
+F03+PairwiseR3 epoch=5 VAL MSE=0.73855402 (anchor=0.72181307)
+R3 STOP backbone LR improved frozen F03 on VAL
+test 2785
+COMPLETE itransformer_ETTh1_96_exog_off_s2021 lr 0.0005 epoch 2 test {'mse': 0.43152209334787567, 'mae': 0.42680652461026386, 'rows': 2785}

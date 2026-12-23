@@ -1,0 +1,16 @@
+train 36505
+val 5065
+R3 lr=0.0001 epoch=1 val_mse=0.259993607
+R3 lr=0.0001 epoch=2 val_mse=0.264168203
+R3 lr=0.0001 epoch=3 val_mse=0.262791944
+R3 lr=0.0003 epoch=1 val_mse=0.263194906
+R3 lr=0.0003 epoch=2 val_mse=0.267147595
+R3 lr=0.0003 epoch=3 val_mse=0.262913993
+R3 lr=0.001 epoch=1 val_mse=0.260768242
+R3 lr=0.001 epoch=2 val_mse=0.266221441
+R3 lr=0.001 epoch=3 val_mse=0.264233206
+R3 lr=0.003 epoch=1 val_mse=0.256771258
+R3 lr=0.003 epoch=2 val_mse=0.266681415
+R3 lr=0.003 epoch=3 val_mse=0.273264226
+test 10321
+COMPLETE dlinear_Solar_192_exog_off_s2021 {'mse': 0.3171600526506929, 'mae': 0.3950265730928476, 'rows': 10321}

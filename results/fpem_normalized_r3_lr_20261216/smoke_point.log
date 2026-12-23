@@ -1,0 +1,23 @@
+train 8353
+val 2689
+R3 SEARCH lr=0.0001 dlinear_ETTh2_192_exog_off_s2021
+F03+PairwiseR3 epoch=0 VAL MSE=0.16265211 (anchor=0.16265211)
+F03+PairwiseR3 TRAIN epoch=1 {'loss_total': 0.32836875319480896, 'loss_env_fit': 0.32836875319480896, 'loss_shrink': 0.0, 'delta_mean_norm': 0.0, 'environment_soft_mass': [31.92713165283203, 0.07286769151687622], 'environment_pairwise_mass_mean': 0.004540232475847006}
+F03+PairwiseR3 epoch=1 VAL MSE=0.16704421 (anchor=0.16265211)
+R3 SEARCH lr=0.0003 dlinear_ETTh2_192_exog_off_s2021
+F03+PairwiseR3 epoch=0 VAL MSE=0.16265211 (anchor=0.16265211)
+F03+PairwiseR3 TRAIN epoch=1 {'loss_total': 0.32836875319480896, 'loss_env_fit': 0.32836875319480896, 'loss_shrink': 0.0, 'delta_mean_norm': 0.0, 'environment_soft_mass': [31.92713165283203, 0.07286769151687622], 'environment_pairwise_mass_mean': 0.004540232475847006}
+F03+PairwiseR3 epoch=1 VAL MSE=0.17917184 (anchor=0.16265211)
+R3 SEARCH lr=0.001 dlinear_ETTh2_192_exog_off_s2021
+F03+PairwiseR3 epoch=0 VAL MSE=0.16265211 (anchor=0.16265211)
+F03+PairwiseR3 TRAIN epoch=1 {'loss_total': 0.32836875319480896, 'loss_env_fit': 0.32836875319480896, 'loss_shrink': 0.0, 'delta_mean_norm': 0.0, 'environment_soft_mass': [31.92713165283203, 0.07286769151687622], 'environment_pairwise_mass_mean': 0.004540232475847006}
+F03+PairwiseR3 epoch=1 VAL MSE=0.25672488 (anchor=0.16265211)
+R3 SEARCH lr=0.003 dlinear_ETTh2_192_exog_off_s2021
+F03+PairwiseR3 epoch=0 VAL MSE=0.16265211 (anchor=0.16265211)
+F03+PairwiseR3 TRAIN epoch=1 {'loss_total': 0.32836875319480896, 'loss_env_fit': 0.32836875319480896, 'loss_shrink': 0.0, 'delta_mean_norm': 0.0, 'environment_soft_mass': [31.92713165283203, 0.07286769151687622], 'environment_pairwise_mass_mean': 0.004540232475847006}
+F03+PairwiseR3 epoch=1 VAL MSE=0.77921615 (anchor=0.16265211)
+test 2689
+COMPLETE dlinear_ETTh2_192_exog_off_s2021 lr 0.0001 epoch 0 test {'mse': 0.1450562554613131, 'mae': 0.28286160396032395, 'rows': 12}
+train 8353
+val 2689
+REUSE /data/OuXiaoyu/Time-Series-Library-FPEM/results/fpem_normalized_r3_lr_20261216/smoke_point

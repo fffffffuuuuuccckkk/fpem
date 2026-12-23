@@ -1,0 +1,24 @@
+METHOD patchtst_Solar_192_exog_off_s2021 scalar_eiil A0=cab863a9468546579de198d7fc02d67198abbd2ac0d92ebd698c5e77bfea46b5
+train 36505
+TRAIN-only EIIL: streaming 36505 windows from /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/A0/Solar/pred_192/exog_off/patchtst/seed_2021/fpem_a0_tslib10_20261208/checkpoint.pt
+val 5065
+test 10321
+Extracting Solar train: 36505 history windows
+Extracting Solar val: 5065 history windows
+Extracting Solar test: 10321 history windows
+Purged TRAIN soft q MAE {'M0': 0.4022523878439698, 'M1': 0.44368748795753765, 'M2': 0.3310041908104391, 'M3': 0.3911066198149646, 'M5': 0.2926171041059324, 'M4': 0.3911066198149646, 'Fusion': 0.4006510914841543, 'M0_fit_only': 0.40150840675186317, 'TrainPrior': 0.45428828212879113}
+Complete environment matching: /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/experiments/Solar/pred_192/exog_off/patchtst/seed_2021/fpem_env_matrix_20261209_scalar_eiil/EnvironmentMatching
+METHOD_COMPLETE patchtst_Solar_192_exog_off_s2021 scalar_eiil
+METHOD patchtst_Solar_192_exog_off_s2021 tensor_eiil A0=cab863a9468546579de198d7fc02d67198abbd2ac0d92ebd698c5e77bfea46b5
+train 36505
+TRAIN-only tensor EIIL (36505, 192, 137); temporary gradient size 7.15 GiB
+Writing exact tensor gradients on /data/OuXiaoyu/Time-Series-Library-FPEM/results/fpem_env_matrix_20261209/scratch
+Tensor EIIL solving (36505, 192, 137) for 100 steps
+val 5065
+test 10321
+Extracting Solar train: 36505 history windows
+Extracting Solar val: 5065 history windows
+Extracting Solar test: 10321 history windows
+Purged TRAIN soft q MAE {'M0': 0.0022222106567666954, 'M1': 0.002222687492757083, 'M2': 0.002221290678832186, 'M3': 0.002222784157119988, 'M5': 0.002231514966057781, 'M4': 0.002222784157119988, 'Fusion': 0.002223207031603063, 'M0_fit_only': 0.002223474961652765, 'TrainPrior': 0.0022197980273881797}
+Complete environment matching: /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/experiments/Solar/pred_192/exog_off/patchtst/seed_2021/fpem_env_matrix_20261209_tensor_eiil/EnvironmentMatching
+METHOD_COMPLETE patchtst_Solar_192_exog_off_s2021 tensor_eiil

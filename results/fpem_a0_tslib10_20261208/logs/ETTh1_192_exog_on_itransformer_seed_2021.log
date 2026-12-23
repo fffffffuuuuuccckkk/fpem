@@ -1,0 +1,77 @@
+A0 ETTh1_192_exog_on_itransformer_seed_2021 epoch 1 through at most 10, lr=0.0005 batch=32 exog=True
+train 8353
+val 2689
+test 2689
+	iters: 100, epoch: 1 | loss: 0.4367167
+	speed: 0.0245s/iter; left time: 61.6754s
+	iters: 200, epoch: 1 | loss: 0.4712237
+	speed: 0.0199s/iter; left time: 48.0932s
+Epoch: 1 cost time: 5.708526849746704
+Epoch: 1, Steps: 262 | Train Loss: 0.4532322 Vali Loss: 1.0312889 Test Loss: 0.4481893
+Validation loss decreased (inf --> 1.031289).  Saving model ...
+Updating learning rate to 0.0005
+	iters: 100, epoch: 2 | loss: 0.4637603
+	speed: 0.0435s/iter; left time: 98.3591s
+	iters: 200, epoch: 2 | loss: 0.4523044
+	speed: 0.0193s/iter; left time: 41.7197s
+Epoch: 2 cost time: 5.084464073181152
+Epoch: 2, Steps: 262 | Train Loss: 0.4235781 Vali Loss: 1.0267287 Test Loss: 0.4457741
+Validation loss decreased (1.031289 --> 1.026729).  Saving model ...
+Updating learning rate to 0.00025
+	iters: 100, epoch: 3 | loss: 0.3550701
+	speed: 0.0427s/iter; left time: 85.3127s
+	iters: 200, epoch: 3 | loss: 0.4217001
+	speed: 0.0196s/iter; left time: 37.1393s
+Epoch: 3 cost time: 5.158476114273071
+Epoch: 3, Steps: 262 | Train Loss: 0.3864002 Vali Loss: 1.0374440 Test Loss: 0.4576433
+EarlyStopping counter: 1 out of 3
+Updating learning rate to 0.000125
+	iters: 100, epoch: 4 | loss: 0.3577372
+	speed: 0.0417s/iter; left time: 72.3702s
+	iters: 200, epoch: 4 | loss: 0.3283913
+	speed: 0.0192s/iter; left time: 31.4454s
+Epoch: 4 cost time: 5.038729190826416
+Epoch: 4, Steps: 262 | Train Loss: 0.3567310 Vali Loss: 1.0268499 Test Loss: 0.4559379
+EarlyStopping counter: 2 out of 3
+Updating learning rate to 6.25e-05
+	iters: 100, epoch: 5 | loss: 0.3630966
+	speed: 0.0414s/iter; left time: 61.0293s
+	iters: 200, epoch: 5 | loss: 0.3210365
+	speed: 0.0193s/iter; left time: 26.5248s
+Epoch: 5 cost time: 5.082895994186401
+Epoch: 5, Steps: 262 | Train Loss: 0.3394139 Vali Loss: 1.0235566 Test Loss: 0.4663171
+Validation loss decreased (1.026729 --> 1.023557).  Saving model ...
+Updating learning rate to 3.125e-05
+	iters: 100, epoch: 6 | loss: 0.3451112
+	speed: 0.0424s/iter; left time: 51.4018s
+	iters: 200, epoch: 6 | loss: 0.3351614
+	speed: 0.0198s/iter; left time: 22.0094s
+Epoch: 6 cost time: 5.104973554611206
+Epoch: 6, Steps: 262 | Train Loss: 0.3296654 Vali Loss: 1.0181476 Test Loss: 0.4606447
+Validation loss decreased (1.023557 --> 1.018148).  Saving model ...
+Updating learning rate to 1.5625e-05
+	iters: 100, epoch: 7 | loss: 0.3423386
+	speed: 0.0413s/iter; left time: 39.1560s
+	iters: 200, epoch: 7 | loss: 0.3476089
+	speed: 0.0191s/iter; left time: 16.1783s
+Epoch: 7 cost time: 4.9997239112854
+Epoch: 7, Steps: 262 | Train Loss: 0.3267000 Vali Loss: 1.0193841 Test Loss: 0.4613935
+EarlyStopping counter: 1 out of 3
+Updating learning rate to 7.8125e-06
+	iters: 100, epoch: 8 | loss: 0.2972432
+	speed: 0.0422s/iter; left time: 29.0008s
+	iters: 200, epoch: 8 | loss: 0.3703203
+	speed: 0.0195s/iter; left time: 11.4500s
+Epoch: 8 cost time: 5.128107309341431
+Epoch: 8, Steps: 262 | Train Loss: 0.3229826 Vali Loss: 1.0418767 Test Loss: 0.4603654
+EarlyStopping counter: 2 out of 3
+Updating learning rate to 3.90625e-06
+	iters: 100, epoch: 9 | loss: 0.3096880
+	speed: 0.0424s/iter; left time: 18.0120s
+	iters: 200, epoch: 9 | loss: 0.3514403
+	speed: 0.0199s/iter; left time: 6.4585s
+Epoch: 9 cost time: 5.210215330123901
+Epoch: 9, Steps: 262 | Train Loss: 0.3218139 Vali Loss: 1.0221147 Test Loss: 0.4614881
+EarlyStopping counter: 3 out of 3
+Early stopping
+PUBLISHED /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/A0/ETTh1/pred_192/exog_on/itransformer/seed_2021/fpem_a0_tslib10_20261208/checkpoint.pt 2a3ebd55a3d3cbb42445a974d1d1ae84b4ebe5327679caca11ac06f9f62f4e24

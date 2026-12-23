@@ -1,0 +1,20 @@
+train 34129
+val 11185
+history_plus_f03 ridge segment delta fold 1 2062 711
+history_plus_f03 ridge segment delta fold 2 1991 711
+history_plus_f03 ridge segment delta fold 3 1991 711
+history_plus_f03 ridge segment delta fold 4 2062 712
+ridge nested TRAIN scale fold 1 2062 711
+ridge nested TRAIN scale fold 2 1991 711
+ridge nested TRAIN scale fold 3 1991 711
+ridge nested TRAIN scale fold 4 2062 712
+history_plus_f03 adam segment delta fold 1 2062 711
+history_plus_f03 adam segment delta fold 2 1991 711
+history_plus_f03 adam segment delta fold 3 1991 711
+history_plus_f03 adam segment delta fold 4 2062 712
+adam nested TRAIN scale fold 1 2062 711
+adam nested TRAIN scale fold 2 1991 711
+adam nested TRAIN scale fold 3 1991 711
+adam nested TRAIN scale fold 4 2062 712
+test 11185
+COMPLETE dlinear_ETTm1_336_exog_off_s2021 mora {'mae': 0.3916539098665276, 'mse': 0.3894714829951433, 'rows': 11185}

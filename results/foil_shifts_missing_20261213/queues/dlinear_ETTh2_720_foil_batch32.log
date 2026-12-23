@@ -1,0 +1,17 @@
+reference warmup 1: 0.759486
+reference warmup 2: 0.728287
+reference warmup 3: 0.722191
+{'phase': 'environment_head', 'epoch': 1, 'loss': 0.9144991621679189}
+{'phase': 'environment_head', 'epoch': 2, 'loss': 0.9625522360509756}
+FOIL TRAIN-only environment counts [2936, 2207, 2682]
+{'phase': 'final', 'epoch': 1, 'loss': 0.3512362821369755}
+{'phase': 'final', 'epoch': 2, 'loss': 0.34926213026046754}
+{'phase': 'final', 'epoch': 3, 'loss': 0.348371435184868}
+{'phase': 'final', 'epoch': 4, 'loss': 0.34782859889828427}
+{'phase': 'final', 'epoch': 5, 'loss': 0.3474591761827469}
+{'phase': 'final', 'epoch': 6, 'loss': 0.3471872223275048}
+{'phase': 'final', 'epoch': 7, 'loss': 0.3469756948704622}
+{'phase': 'final', 'epoch': 8, 'loss': 0.34680493997067824}
+{'phase': 'final', 'epoch': 9, 'loss': 0.3466636266027178}
+{'phase': 'final', 'epoch': 10, 'loss': 0.34654466363848474}
+FINAL {"method": "foil", "backbone": "dlinear", "dataset": "ETTh2", "pred_len": 720, "val": {"MSE": 0.6490003043674666, "MAE": 0.5521950803509453, "windows": 2161, "elements": 10891440}, "test": {"MSE": 0.6404266733783596, "MAE": 0.5673825169697487, "windows": 2161, "elements": 10891440}, "diagnostics": {"source_split": "TRAIN only", "counts": [2936, 2207, 2682]}}

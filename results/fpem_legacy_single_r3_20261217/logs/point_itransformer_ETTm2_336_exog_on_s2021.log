@@ -1,0 +1,10 @@
+train 34129
+val 11185
+R3 lr=0.0005 epoch=1 val_mse=0.215225832
+R3 lr=0.0005 epoch=2 val_mse=0.2151581
+R3 lr=0.0005 epoch=3 val_mse=0.213328154
+R3 lr=0.0005 epoch=4 val_mse=0.214114951
+R3 lr=0.0005 epoch=5 val_mse=0.216001534
+R3 lr=0.0005 epoch=6 val_mse=0.21327743
+test 11185
+COMPLETE itransformer_ETTm2_336_exog_on_s2021 {'mse': 0.30399127496177625, 'mae': 0.3374816382324481, 'rows': 11185}

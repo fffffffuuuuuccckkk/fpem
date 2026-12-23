@@ -1,0 +1,18 @@
+train 17981
+val 2297
+R3 SEARCH lr=0.0001 patchtst_Electricity_336_exog_on_s2021
+F03+PairwiseR3 epoch=0 VAL MSE=0.15830302 (anchor=0.15830302)
+F03+PairwiseR3 TRAIN epoch=1 {'loss_total': 0.11628478403089708, 'loss_env_fit': 0.11628478403089708, 'loss_shrink': 0.000318970318583411, 'delta_mean_norm': 32.99057950093612, 'environment_soft_mass': [13479.263676381903, 4501.7363221645355], 'environment_pairwise_mass_mean': 0.030834920800392365}
+F03+PairwiseR3 epoch=1 VAL MSE=0.15449572 (anchor=0.15830302)
+F03+PairwiseR3 TRAIN epoch=2 {'loss_total': 0.11622262309278904, 'loss_env_fit': 0.11622262309278904, 'loss_shrink': 0.0003239717798169609, 'delta_mean_norm': 33.21849769938941, 'environment_soft_mass': [13479.263679779135, 4501.736321508884], 'environment_pairwise_mass_mean': 0.03083492077576393}
+F03+PairwiseR3 epoch=2 VAL MSE=0.15293117 (anchor=0.15830302)
+F03+PairwiseR3 TRAIN epoch=3 {'loss_total': 0.11624344327970763, 'loss_env_fit': 0.11624344327970763, 'loss_shrink': 0.00032671709281528256, 'delta_mean_norm': 33.2483979407556, 'environment_soft_mass': [13479.263680910924, 4501.736322581768], 'environment_pairwise_mass_mean': 0.030834920788531353}
+F03+PairwiseR3 epoch=3 VAL MSE=0.15286277 (anchor=0.15830302)
+F03+PairwiseR3 TRAIN epoch=4 {'loss_total': 0.1161614043645258, 'loss_env_fit': 0.1161614043645258, 'loss_shrink': 0.00032355701782679785, 'delta_mean_norm': 33.25399819924565, 'environment_soft_mass': [13479.263676919974, 4501.736320793629], 'environment_pairwise_mass_mean': 0.03083492080044416}
+F03+PairwiseR3 epoch=4 VAL MSE=0.15293574 (anchor=0.15830302)
+F03+PairwiseR3 TRAIN epoch=5 {'loss_total': 0.11615271416991182, 'loss_env_fit': 0.11615271416991182, 'loss_shrink': 0.0003229828157946649, 'delta_mean_norm': 33.118426793754374, 'environment_soft_mass': [13479.263674251502, 4501.736321985722], 'environment_pairwise_mass_mean': 0.03083492079365904}
+F03+PairwiseR3 epoch=5 VAL MSE=0.15356294 (anchor=0.15830302)
+F03+PairwiseR3 TRAIN epoch=6 {'loss_total': 0.11623244408217046, 'loss_env_fit': 0.11623244408217046, 'loss_shrink': 0.0003262219411552391, 'delta_mean_norm': 33.309511824859726, 'environment_soft_mass': [13479.263671993976, 4501.736318528652], 'environment_pairwise_mass_mean': 0.030834920799434163}
+F03+PairwiseR3 epoch=6 VAL MSE=0.15251092 (anchor=0.15830302)
+test 4925
+COMPLETE patchtst_Electricity_336_exog_on_s2021 lr 0.0001 epoch 6 test {'mse': 0.1781066401076066, 'mae': 0.27094538038065175, 'rows': 4925}

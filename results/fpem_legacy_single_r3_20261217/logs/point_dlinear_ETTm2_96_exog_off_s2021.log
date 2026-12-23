@@ -1,0 +1,10 @@
+train 34369
+val 11425
+R3 lr=0.0001 epoch=1 val_mse=0.123037335
+R3 lr=0.0001 epoch=2 val_mse=0.123037243
+R3 lr=0.0001 epoch=3 val_mse=0.122887866
+R3 lr=0.0001 epoch=4 val_mse=0.122830661
+R3 lr=0.0001 epoch=5 val_mse=0.122653131
+R3 lr=0.0001 epoch=6 val_mse=0.122670339
+test 11425
+COMPLETE dlinear_ETTm2_96_exog_off_s2021 {'mse': 0.18026972618194034, 'mae': 0.26177394464677556, 'rows': 11425}

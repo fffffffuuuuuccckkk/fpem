@@ -1,0 +1,19 @@
+train 36072
+val 4551
+R3 lr=0.0005 epoch=1 val_mse=0.936510916
+R3 lr=0.0005 epoch=2 val_mse=1.03187402
+R3 lr=0.0005 epoch=3 val_mse=1.09483772
+R3 lr=0.0001 epoch=1 val_mse=0.760943258
+R3 lr=0.0001 epoch=2 val_mse=0.784969719
+R3 lr=0.0001 epoch=3 val_mse=0.842464011
+R3 lr=0.0003 epoch=1 val_mse=0.839712376
+R3 lr=0.0003 epoch=2 val_mse=0.941194298
+R3 lr=0.0003 epoch=3 val_mse=1.00784259
+R3 lr=0.001 epoch=1 val_mse=1.09516828
+R3 lr=0.001 epoch=2 val_mse=1.20402162
+R3 lr=0.001 epoch=3 val_mse=1.29235897
+R3 lr=0.003 epoch=1 val_mse=1.25184532
+R3 lr=0.003 epoch=2 val_mse=1.37247627
+R3 lr=0.003 epoch=3 val_mse=1.5429975
+test 9820
+COMPLETE itransformer_Weather_720_exog_on_s2021 {'mse': 0.3630025328566974, 'mae': 0.3514818480273191, 'rows': 9820}

@@ -1,0 +1,24 @@
+METHOD itransformer_Electricity_336_exog_off_s2021 scalar_eiil A0=411d1b9d6c305593ce0eb97bae7adade975ea582a7d05919b615834dbc7878fa
+train 17981
+TRAIN-only EIIL: streaming 17981 windows from /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/A0/Electricity/pred_336/exog_off/itransformer/seed_2021/fpem_a0_tslib10_20261208/checkpoint.pt
+val 2297
+test 4925
+Extracting Electricity train: 17981 history windows
+Extracting Electricity val: 2297 history windows
+Extracting Electricity test: 4925 history windows
+Purged TRAIN soft q MAE {'M0': 0.19050532549218593, 'M1': 0.43749852934352346, 'M2': 0.4828739171472166, 'M3': 0.4385997839673939, 'M5': 0.42702954839715535, 'M4': 0.4385997839673939, 'Fusion': 0.3101052256037637, 'M0_fit_only': 0.12516849649682588, 'TrainPrior': 0.12886494670613893}
+Complete environment matching: /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/experiments/Electricity/pred_336/exog_off/itransformer/seed_2021/fpem_env_matrix_20261209_scalar_eiil/EnvironmentMatching
+METHOD_COMPLETE itransformer_Electricity_336_exog_off_s2021 scalar_eiil
+METHOD itransformer_Electricity_336_exog_off_s2021 tensor_eiil A0=411d1b9d6c305593ce0eb97bae7adade975ea582a7d05919b615834dbc7878fa
+train 17981
+TRAIN-only tensor EIIL (17981, 336, 321); temporary gradient size 14.45 GiB
+Writing exact tensor gradients on /data/OuXiaoyu/Time-Series-Library-FPEM/results/fpem_env_matrix_20261209/scratch
+Tensor EIIL solving (17981, 336, 321) for 100 steps
+val 2297
+test 4925
+Extracting Electricity train: 17981 history windows
+Extracting Electricity val: 2297 history windows
+Extracting Electricity test: 4925 history windows
+Purged TRAIN soft q MAE {'M0': 0.005454902721437515, 'M1': 0.002287791669639978, 'M2': 0.0022876378767609064, 'M3': 0.0022878276787091766, 'M5': 0.0024996894899662024, 'M4': 0.0022878276787091766, 'Fusion': 0.004122743166407694, 'M0_fit_only': 0.002716590786792356, 'TrainPrior': 0.002288451757454234}
+Complete environment matching: /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/experiments/Electricity/pred_336/exog_off/itransformer/seed_2021/fpem_env_matrix_20261209_tensor_eiil/EnvironmentMatching
+METHOD_COMPLETE itransformer_Electricity_336_exog_off_s2021 tensor_eiil

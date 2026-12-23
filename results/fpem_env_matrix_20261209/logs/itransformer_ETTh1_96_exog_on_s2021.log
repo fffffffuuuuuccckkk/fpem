@@ -1,0 +1,23 @@
+METHOD itransformer_ETTh1_96_exog_on_s2021 scalar_eiil A0=520e376622c02f164086ec9d8b63c6cf1cac906e8f1268183f3a32ff9d21d650
+train 8449
+TRAIN-only EIIL: streaming 8449 windows from /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/A0/ETTh1/pred_96/exog_on/itransformer/seed_2021/fpem_a0_tslib10_20261208/checkpoint.pt
+val 2785
+test 2785
+Extracting ETTh1 train: 8449 history windows
+Extracting ETTh1 val: 2785 history windows
+Extracting ETTh1 test: 2785 history windows
+Purged TRAIN soft q MAE {'M0': 0.4979417735337367, 'M1': 0.45788893159732513, 'M2': 0.48928213155576655, 'M3': 0.45759338235217434, 'M5': 0.399950077184702, 'M4': 0.45759338235217434, 'Fusion': 0.49008596464376164, 'M0_fit_only': 0.4328463442079388, 'TrainPrior': 0.4742279914548744}
+Complete environment matching: /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/experiments/ETTh1/pred_96/exog_on/itransformer/seed_2021/fpem_env_matrix_20261209_scalar_eiil/EnvironmentMatching
+METHOD_COMPLETE itransformer_ETTh1_96_exog_on_s2021 scalar_eiil
+METHOD itransformer_ETTh1_96_exog_on_s2021 tensor_eiil A0=520e376622c02f164086ec9d8b63c6cf1cac906e8f1268183f3a32ff9d21d650
+train 8449
+TRAIN-only tensor EIIL (8449, 96, 7); temporary gradient size 0.04 GiB
+Tensor EIIL solving (8449, 96, 7) for 100 steps
+val 2785
+test 2785
+Extracting ETTh1 train: 8449 history windows
+Extracting ETTh1 val: 2785 history windows
+Extracting ETTh1 test: 2785 history windows
+Purged TRAIN soft q MAE {'M0': 0.0051347921636664936, 'M1': 0.0022962018204241946, 'M2': 0.0022930019597504113, 'M3': 0.00229573600438684, 'M5': 0.0023379365310226274, 'M4': 0.00229573600438684, 'Fusion': 0.003924537870531992, 'M0_fit_only': 0.002436382293651932, 'TrainPrior': 0.0022926938430379608}
+Complete environment matching: /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/experiments/ETTh1/pred_96/exog_on/itransformer/seed_2021/fpem_env_matrix_20261209_tensor_eiil/EnvironmentMatching
+METHOD_COMPLETE itransformer_ETTh1_96_exog_on_s2021 tensor_eiil

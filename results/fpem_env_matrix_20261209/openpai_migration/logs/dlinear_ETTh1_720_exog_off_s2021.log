@@ -1,0 +1,23 @@
+METHOD dlinear_ETTh1_720_exog_off_s2021 scalar_eiil A0=17b7c0f6565e347d14df485bd2b4956621202ac81535767c0bc016e98d5e06f9
+train 7825
+TRAIN-only EIIL: streaming 7825 windows from /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/A0/ETTh1/pred_720/exog_off/dlinear/seed_2021/fpem_dlinear_a0_20261207/checkpoint.pt
+val 2161
+test 2161
+Extracting ETTh1 train: 7825 history windows
+Extracting ETTh1 val: 2161 history windows
+Extracting ETTh1 test: 2161 history windows
+Purged TRAIN soft q MAE {'M0': 0.22790767878981807, 'M1': 0.504527259831986, 'M2': 0.4808459933578556, 'M3': 0.4979922385337856, 'M5': 0.4663808586971809, 'M4': 0.4979922385337856, 'Fusion': 0.3021858414052951, 'M0_fit_only': 0.4923562721807913, 'TrainPrior': 0.49628492118055517}
+Complete environment matching: /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/experiments/ETTh1/pred_720/exog_off/dlinear/seed_2021/fpem_env_matrix_20261209_scalar_eiil/EnvironmentMatching
+METHOD_COMPLETE dlinear_ETTh1_720_exog_off_s2021 scalar_eiil
+METHOD dlinear_ETTh1_720_exog_off_s2021 tensor_eiil A0=17b7c0f6565e347d14df485bd2b4956621202ac81535767c0bc016e98d5e06f9
+train 7825
+TRAIN-only tensor EIIL (7825, 720, 7); temporary gradient size 0.29 GiB
+Tensor EIIL solving (7825, 720, 7) for 100 steps
+val 2161
+test 2161
+Extracting ETTh1 train: 7825 history windows
+Extracting ETTh1 val: 2161 history windows
+Extracting ETTh1 test: 2161 history windows
+Purged TRAIN soft q MAE {'M0': 0.0023637438112284054, 'M1': 0.0024789299150151053, 'M2': 0.0022852188136880188, 'M3': 0.0024003649027297407, 'M5': 0.004370466603177383, 'M4': 0.0024003649027297407, 'Fusion': 0.0023439726804433884, 'M0_fit_only': 0.0023364835940672245, 'TrainPrior': 0.0022788900087237006}
+Complete environment matching: /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/experiments/ETTh1/pred_720/exog_off/dlinear/seed_2021/fpem_env_matrix_20261209_tensor_eiil/EnvironmentMatching
+METHOD_COMPLETE dlinear_ETTh1_720_exog_off_s2021 tensor_eiil

@@ -1,0 +1,59 @@
+START TRAIN block-shuffled control patchtst_Weather_96_exog_on_s2021
+train 36696
+val 5175
+STAGE SHUFFLE F03 patchtst_Weather_96_exog_on_s2021 1.0
+F03 objective=foil_risk_variance A0_selection_val_mse=0.42819519 lr_candidates=[0.0001] epochs=30
+F03 foil_risk_variance: first optimizer step completed (logical batch 8, microbatch 8, lr=0.0001)
+F03 FOIL lr=0.0001 epoch=1 w_avg=0.8 w_var=0.2 selection_val_mse=0.42492548
+F03 FOIL lr=0.0001 epoch=2 w_avg=0.8 w_var=0.2 selection_val_mse=0.41715351
+F03 FOIL lr=0.0001 epoch=3 w_avg=0.8 w_var=0.2 selection_val_mse=0.41746319
+F03 FOIL lr=0.0001 epoch=4 w_avg=0.8 w_var=0.2 selection_val_mse=0.41350322
+F03 FOIL lr=0.0001 epoch=5 w_avg=0.8 w_var=0.2 selection_val_mse=0.4180712
+F03 FOIL lr=0.0001 epoch=6 w_avg=0.8 w_var=0.2 selection_val_mse=0.42189173
+F03 FOIL lr=0.0001 epoch=7 w_avg=0.8 w_var=0.2 selection_val_mse=0.41633331
+F03 FOIL lr=0.0001 epoch=8 w_avg=0.8 w_var=0.2 selection_val_mse=0.42710271
+F03 FOIL lr=0.0001 epoch=9 w_avg=0.8 w_var=0.2 selection_val_mse=0.42599108
+F03 FOIL lr=0.0001 epoch=10 w_avg=0.8 w_var=0.2 selection_val_mse=0.42523519
+F03 FOIL lr=0.0001 epoch=11 w_avg=0.8 w_var=0.2 selection_val_mse=0.42957193
+F03 FOIL lr=0.0001 epoch=12 w_avg=0.7 w_var=0.3 selection_val_mse=0.43357798
+F03 FOIL lr=0.0001 epoch=13 w_avg=0.7 w_var=0.3 selection_val_mse=0.43698703
+F03 FOIL lr=0.0001 epoch=14 w_avg=0.7 w_var=0.3 selection_val_mse=0.44558093
+F03 early stop lr=0.0001 epoch=14
+STAGE SHUFFLE R3 patchtst_Weather_96_exog_on_s2021 1.0
+Computing shared affine-loss TRAIN centers once: 36696 windows, 2 environments
+Confidence R3 epoch=0 VAL MSE=0.41350322 (F03=0.41350322)
+Confidence R3 epoch=1 VAL MSE=0.40043565 (F03=0.41350322)
+Confidence R3 epoch=2 VAL MSE=0.40108193 (F03=0.41350322)
+Confidence R3 epoch=3 VAL MSE=0.40028062 (F03=0.41350322)
+Confidence R3 epoch=4 VAL MSE=0.40102292 (F03=0.41350322)
+Confidence R3 epoch=5 VAL MSE=0.40022417 (F03=0.41350322)
+Confidence R3 epoch=6 VAL MSE=0.40039569 (F03=0.41350322)
+test 10444
+COMPLETE patchtst_Weather_96_exog_on_s2021 {'effect_of_shuffle_on_f03': {'mse': -4.02390166770461e-07, 'mae': -6.366581717787145e-05}, 'effect_of_shuffle_on_full_method': {'mse': -5.292142530421984e-06, 'mae': -0.00025094085450189096}, 'real_r3_increment': {'mse': -0.003911372632661114, 'mae': 0.012628498627617724}, 'shuffle_r3_increment': {'mse': -0.003916262385024766, 'mae': 0.012441223590293704}}
+train 36696
+val 5175
+test 10444
+START ERM full patchtst_Weather_96_exog_on_s2021
+F03 objective=erm_mse A0_selection_val_mse=0.42819519 lr_candidates=[0.0001] epochs=30
+F03 lambda=0 lr=0.0001 epoch=1 selection_val_mse=0.43454647
+F03 lambda=0 lr=0.0001 epoch=2 selection_val_mse=0.44091335
+F03 lambda=0 lr=0.0001 epoch=3 selection_val_mse=0.44435561
+F03 lambda=0 lr=0.0001 epoch=4 selection_val_mse=0.4305365
+F03 lambda=0 lr=0.0001 epoch=5 selection_val_mse=0.42552614
+F03 lambda=0 lr=0.0001 epoch=6 selection_val_mse=0.43347935
+F03 lambda=0 lr=0.0001 epoch=7 selection_val_mse=0.42315787
+F03 lambda=0 lr=0.0001 epoch=8 selection_val_mse=0.43140814
+F03 lambda=0 lr=0.0001 epoch=9 selection_val_mse=0.43238369
+F03 lambda=0 lr=0.0001 epoch=10 selection_val_mse=0.42984317
+F03 lambda=0 lr=0.0001 epoch=11 selection_val_mse=0.42909592
+F03 lambda=0 lr=0.0001 epoch=12 selection_val_mse=0.43170901
+F03 lambda=0 lr=0.0001 epoch=13 selection_val_mse=0.44106323
+F03 lambda=0 lr=0.0001 epoch=14 selection_val_mse=0.4348552
+F03 lambda=0 lr=0.0001 epoch=15 selection_val_mse=0.43552054
+F03 lambda=0 lr=0.0001 epoch=16 selection_val_mse=0.43845538
+F03 lambda=0 lr=0.0001 epoch=17 selection_val_mse=0.43440272
+F03 early stop lr=0.0001 epoch=17
+START MSE head ERM_FULL
+START MSE head FOIL_MSE
+START paired evaluation patchtst_Weather_96_exog_on_s2021
+COMPLETE /data/OuXiaoyu/Time-Series-Library-FPEM/results/fpem_mapping_shift_20261213/cases/patchtst_Weather_96_exog_on_s2021

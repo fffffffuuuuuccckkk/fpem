@@ -1,0 +1,47 @@
+train 7825
+val 2161
+Updating learning rate to 0.0001
+Updating learning rate to 5e-05
+Updating learning rate to 2.5e-05
+Updating learning rate to 1.25e-05
+Updating learning rate to 6.25e-06
+Updating learning rate to 3.125e-06
+Updating learning rate to 1.5625e-06
+Updating learning rate to 7.8125e-07
+Updating learning rate to 3.90625e-07
+Updating learning rate to 1.953125e-07
+MORA OOF 1 / 4 queries 163
+Updating learning rate to 0.0001
+Updating learning rate to 5e-05
+Updating learning rate to 2.5e-05
+Updating learning rate to 1.25e-05
+Updating learning rate to 6.25e-06
+Updating learning rate to 3.125e-06
+MORA OOF 2 / 4 queries 163
+Updating learning rate to 0.0001
+Updating learning rate to 5e-05
+Updating learning rate to 2.5e-05
+Updating learning rate to 1.25e-05
+Updating learning rate to 6.25e-06
+MORA OOF 3 / 4 queries 163
+Updating learning rate to 0.0001
+Updating learning rate to 5e-05
+Updating learning rate to 2.5e-05
+Updating learning rate to 1.25e-05
+Updating learning rate to 6.25e-06
+Updating learning rate to 3.125e-06
+Updating learning rate to 1.5625e-06
+Updating learning rate to 7.8125e-07
+Updating learning rate to 3.90625e-07
+Updating learning rate to 1.953125e-07
+MORA OOF 4 / 4 queries 164
+fitting channel-wise Ridge coarse forecast
+FROZEN val (2161, 720, 7) A0 /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/experiments/ETTh1/pred_720/exog_off/dlinear/seed_2021/fpem_mora_mae_shrink_full_20261220/predictions/val.npy
+replaying coarse OOF ridge 1
+replaying coarse OOF ridge 2
+replaying coarse OOF ridge 3
+replaying coarse OOF ridge 4
+environment loss arm preconditioned_mae_shrink_only lambda 0.01
+test 2161
+FROZEN test (2161, 720, 7) A0 /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/experiments/ETTh1/pred_720/exog_off/dlinear/seed_2021/fpem_mora_mae_shrink_full_20261220/predictions/test.npy
+COMPLETE dlinear_ETTh1_720_exog_off_s2021 mora {'rows': 2161, 'mae': 0.5096454689096687, 'mse': 0.5121711074953416}

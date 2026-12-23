@@ -1,0 +1,14 @@
+train 8353
+val 2689
+replaying coarse OOF ridge 1
+replaying coarse OOF ridge 2
+replaying coarse OOF ridge 3
+replaying coarse OOF ridge 4
+screening TRAIN OOF donors for oversized and opposite corrections
+targeted donor support 614/697 paired
+fitting exchange scale oversized_correction_segmented
+test 2689
+fitting exchange scale oversized_correction_full
+fitting exchange scale opposite_direction_segmented
+fitting exchange scale opposite_direction_full
+COMPLETE dlinear_ETTh2_192_exog_off_s2021 mora {'rows': 2689, 'mae': 0.40990401548226, 'mse': 0.3881764744299908}

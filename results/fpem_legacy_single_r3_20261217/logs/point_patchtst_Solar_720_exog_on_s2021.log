@@ -1,0 +1,19 @@
+train 35977
+val 4537
+R3 lr=0.0001 epoch=1 val_mse=0.188438988
+R3 lr=0.0001 epoch=2 val_mse=0.188914291
+R3 lr=0.0001 epoch=3 val_mse=0.1917843
+R3 lr=0.0003 epoch=1 val_mse=0.18777643
+R3 lr=0.0003 epoch=2 val_mse=0.18895167
+R3 lr=0.0003 epoch=3 val_mse=0.192226626
+R3 lr=0.001 epoch=1 val_mse=0.185420273
+R3 lr=0.001 epoch=2 val_mse=0.186064237
+R3 lr=0.001 epoch=3 val_mse=0.190401589
+R3 lr=0.001 epoch=4 val_mse=0.193886444
+R3 lr=0.003 epoch=1 val_mse=0.184992812
+R3 lr=0.003 epoch=2 val_mse=0.184574275
+R3 lr=0.003 epoch=3 val_mse=0.187564671
+R3 lr=0.003 epoch=4 val_mse=0.189095956
+R3 lr=0.003 epoch=5 val_mse=0.188746946
+test 9793
+COMPLETE patchtst_Solar_720_exog_on_s2021 {'mse': 0.2644508540736859, 'mae': 0.27861638444499476, 'rows': 9793}

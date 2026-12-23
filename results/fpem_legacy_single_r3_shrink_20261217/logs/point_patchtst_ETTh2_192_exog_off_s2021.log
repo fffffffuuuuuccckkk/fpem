@@ -1,0 +1,10 @@
+train 8353
+val 2689
+R3 lr=0.0001 epoch=1 val_mse=0.27293595
+R3 lr=0.0001 epoch=2 val_mse=0.272683856
+R3 lr=0.0001 epoch=3 val_mse=0.272541924
+R3 lr=0.0001 epoch=4 val_mse=0.272370063
+R3 lr=0.0001 epoch=5 val_mse=0.272329359
+R3 lr=0.0001 epoch=6 val_mse=0.27237018
+test 2689
+COMPLETE patchtst_ETTh2_192_exog_off_s2021 {'mse': 0.36414192198388523, 'mae': 0.3837360458429744, 'rows': 2689}

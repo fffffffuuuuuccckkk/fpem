@@ -1,0 +1,23 @@
+METHOD patchtst_Solar_720_exog_on_s2021 scalar_eiil A0=87117474cb9565038cadb8cd3b414ca0364e1826554af72cacdb2e0771bad63f
+train 35977
+TRAIN-only EIIL: streaming 35977 windows from /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/A0/Solar/pred_720/exog_on/patchtst/seed_2021/fpem_a0_tslib10_20261208/checkpoint.pt
+val 4537
+test 9793
+Extracting Solar train: 35977 history windows
+Extracting Solar val: 4537 history windows
+Extracting Solar test: 9793 history windows
+Purged TRAIN soft q MAE {'M0': 0.3733692551094576, 'M1': 0.43858452804245485, 'M2': 0.4788872897332324, 'M3': 0.43625808567261976, 'M5': 0.3137423747953648, 'M4': 0.43625808567261976, 'Fusion': 0.38081800486221845, 'M0_fit_only': 0.4134690472935299, 'TrainPrior': 0.439800644401387}
+Complete environment matching: /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/experiments/Solar/pred_720/exog_on/patchtst/seed_2021/fpem_env_matrix_20261209_scalar_eiil/EnvironmentMatching
+METHOD_COMPLETE patchtst_Solar_720_exog_on_s2021 scalar_eiil
+METHOD patchtst_Solar_720_exog_on_s2021 tensor_eiil A0=87117474cb9565038cadb8cd3b414ca0364e1826554af72cacdb2e0771bad63f
+train 35977
+TRAIN-only tensor EIIL (35977, 720, 137); temporary gradient size 26.44 GiB
+Tensor EIIL solving (35977, 720, 137) for 100 steps
+val 4537
+test 9793
+Extracting Solar train: 35977 history windows
+Extracting Solar val: 4537 history windows
+Extracting Solar test: 9793 history windows
+Purged TRAIN soft q MAE {'M0': 0.0022405026405543623, 'M1': 0.0022347072408493663, 'M2': 0.002234689020044187, 'M3': 0.002234730079840073, 'M5': 0.0022383841434162354, 'M4': 0.002234730079840073, 'Fusion': 0.0022369676589214607, 'M0_fit_only': 0.0022339147424767286, 'TrainPrior': 0.0022325538622991717}
+Complete environment matching: /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/experiments/Solar/pred_720/exog_on/patchtst/seed_2021/fpem_env_matrix_20261209_tensor_eiil/EnvironmentMatching
+METHOD_COMPLETE patchtst_Solar_720_exog_on_s2021 tensor_eiil

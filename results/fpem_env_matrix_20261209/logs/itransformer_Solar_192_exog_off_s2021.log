@@ -1,0 +1,24 @@
+METHOD itransformer_Solar_192_exog_off_s2021 scalar_eiil A0=f4547c9fbb61a38aa109ea9150315190f3f72599548c8cfc96356802d6316e4c
+train 36505
+TRAIN-only EIIL: streaming 36505 windows from /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/A0/Solar/pred_192/exog_off/itransformer/seed_2021/fpem_a0_tslib10_20261208/checkpoint.pt
+val 5065
+test 10321
+Extracting Solar train: 36505 history windows
+Extracting Solar val: 5065 history windows
+Extracting Solar test: 10321 history windows
+Purged TRAIN soft q MAE {'M0': 0.3436368154776433, 'M1': 0.41069464458996197, 'M2': 0.40194145841622, 'M3': 0.406183145282616, 'M5': 0.2341562977062096, 'M4': 0.406183145282616, 'Fusion': 0.3583802205287533, 'M0_fit_only': 0.3314023070539812, 'TrainPrior': 0.39419897537313797}
+Complete environment matching: /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/experiments/Solar/pred_192/exog_off/itransformer/seed_2021/fpem_env_matrix_20261209_scalar_eiil/EnvironmentMatching
+METHOD_COMPLETE itransformer_Solar_192_exog_off_s2021 scalar_eiil
+METHOD itransformer_Solar_192_exog_off_s2021 tensor_eiil A0=f4547c9fbb61a38aa109ea9150315190f3f72599548c8cfc96356802d6316e4c
+train 36505
+TRAIN-only tensor EIIL (36505, 192, 137); temporary gradient size 7.15 GiB
+Writing exact tensor gradients on /data/OuXiaoyu/Time-Series-Library-FPEM/results/fpem_env_matrix_20261209/scratch
+Tensor EIIL solving (36505, 192, 137) for 100 steps
+val 5065
+test 10321
+Extracting Solar train: 36505 history windows
+Extracting Solar val: 5065 history windows
+Extracting Solar test: 10321 history windows
+Purged TRAIN soft q MAE {'M0': 0.0022222048762689343, 'M1': 0.002223666544580933, 'M2': 0.002221307518685915, 'M3': 0.0022228273944442764, 'M5': 0.0022464267377678955, 'M4': 0.0022228273944442764, 'Fusion': 0.0022216727696045117, 'M0_fit_only': 0.0022234678694160333, 'TrainPrior': 0.0022197927970190913}
+Complete environment matching: /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/experiments/Solar/pred_192/exog_off/itransformer/seed_2021/fpem_env_matrix_20261209_tensor_eiil/EnvironmentMatching
+METHOD_COMPLETE itransformer_Solar_192_exog_off_s2021 tensor_eiil

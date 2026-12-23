@@ -1,0 +1,35 @@
+
+START 2026-12-09T08:13:28.715053+00:00
+train 36072
+train 36072
+Extracting train: 36072 windows, 720 steps, 21 channels
+val 4551
+Extracting val: 4551 windows, 720 steps, 21 channels
+test 9820
+Extracting test: 9820 windows, 720 steps, 21 channels
+Fitting TRAIN-only feature preprocessing
+Fitting history probes B (7 inputs)
+Fitting history probes C (24 inputs)
+Fitting history probes D (26 inputs)
+Fitting history probes E (48 inputs)
+Fitting history probes G (72 inputs)
+Fitting history probes All (105 inputs)
+Fitting history probes All-no-hidden (57 inputs)
+Fitting history probes All-no-stats (79 inputs)
+Evaluating A/constant
+Evaluating B/linear
+Evaluating B/mlp
+Evaluating C/linear
+Evaluating C/mlp
+Evaluating D/linear
+Evaluating D/mlp
+Evaluating E/linear
+Evaluating E/mlp
+Evaluating G/linear
+Evaluating G/mlp
+Fitting complete calibration-gradient probe A
+Fitting complete calibration-gradient probe C
+Fitting complete calibration-gradient probe D
+Fitting complete calibration-gradient probe E
+Fitting complete calibration-gradient probe G
+COMPLETE /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/experiments/Weather/pred_720/exog_off/itransformer/seed_2021/fpem_weather_history_bias_matrix_20261209/HistoryBiasProbe

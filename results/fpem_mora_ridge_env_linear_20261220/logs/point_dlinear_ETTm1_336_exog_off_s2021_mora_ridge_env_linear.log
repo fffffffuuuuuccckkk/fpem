@@ -1,0 +1,12 @@
+train 34129
+val 11185
+replaying coarse OOF ridge 1
+replaying coarse OOF ridge 2
+replaying coarse OOF ridge 3
+replaying coarse OOF ridge 4
+environment loss arm preconditioned_mse lambda 0.01
+environment loss arm preconditioned_env_only lambda 0.01
+environment loss arm preconditioned_shrink_only lambda 0.01
+environment loss arm preconditioned_env_and_shrink lambda 0.01
+test 11185
+COMPLETE dlinear_ETTm1_336_exog_off_s2021 mora {'mae': 0.3916539098665276, 'mse': 0.3894714829951433, 'rows': 11185}

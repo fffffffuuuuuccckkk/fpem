@@ -1,0 +1,20 @@
+train 4496
+val 41
+R3 lr=0.0005 epoch=1 val_mse=0.669293854
+R3 lr=0.0005 epoch=2 val_mse=0.675210748
+R3 lr=0.0005 epoch=3 val_mse=0.705837526
+R3 lr=0.0001 epoch=1 val_mse=0.6395512
+R3 lr=0.0001 epoch=2 val_mse=0.644562784
+R3 lr=0.0001 epoch=3 val_mse=0.653334978
+R3 lr=0.0001 epoch=4 val_mse=0.652192369
+R3 lr=0.0003 epoch=1 val_mse=0.660892409
+R3 lr=0.0003 epoch=2 val_mse=0.663721905
+R3 lr=0.0003 epoch=3 val_mse=0.679390177
+R3 lr=0.001 epoch=1 val_mse=0.675499196
+R3 lr=0.001 epoch=2 val_mse=0.71532896
+R3 lr=0.001 epoch=3 val_mse=0.785918573
+R3 lr=0.003 epoch=1 val_mse=0.687163486
+R3 lr=0.003 epoch=2 val_mse=0.76702584
+R3 lr=0.003 epoch=3 val_mse=0.852680281
+test 798
+COMPLETE itransformer_ExchangeRate_720_exog_off_s2021 {'mse': 1.113965654711298, 'mae': 0.7917804973209621, 'rows': 798}

@@ -1,0 +1,16 @@
+train 4880
+val 425
+R3 lr=0.0001 epoch=1 val_mse=0.375818575
+R3 lr=0.0001 epoch=2 val_mse=0.381921438
+R3 lr=0.0001 epoch=3 val_mse=0.388533787
+R3 lr=0.0003 epoch=1 val_mse=0.388918911
+R3 lr=0.0003 epoch=2 val_mse=0.40032254
+R3 lr=0.0003 epoch=3 val_mse=0.409246055
+R3 lr=0.001 epoch=1 val_mse=0.408779908
+R3 lr=0.001 epoch=2 val_mse=0.420789728
+R3 lr=0.001 epoch=3 val_mse=0.422407483
+R3 lr=0.003 epoch=1 val_mse=0.396941404
+R3 lr=0.003 epoch=2 val_mse=0.41957702
+R3 lr=0.003 epoch=3 val_mse=0.449048599
+test 1182
+COMPLETE patchtst_ExchangeRate_336_exog_on_s2021 {'mse': 0.34886000353474395, 'mae': 0.42736627046640224, 'rows': 1182}

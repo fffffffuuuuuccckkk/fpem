@@ -1,0 +1,28 @@
+train 8209
+val 2545
+FIT F03 Log-MSE only dlinear_ETTh2_336_exog_off_s2021
+F03 objective=calibration_gradient A0_selection_val_mse=0.43419754 lr_candidates=[0.0001] epochs=30
+F03 calibration_gradient: first optimizer step completed (logical batch 32, microbatch 32, lr=0.0001)
+F03 calibration_gradient lr=0.0001 epoch=1 {'epoch': 1, 'selection_mse': 0.3793199391243036, 'train_mse': 0.6035544001412807, 'train_penalty': 0.0, 'L_avg': 0.2554554392779145, 'L_deltaR': 0.0, 'environment_gradient_norms': [0.0, 0.0], 'train_loss': 0.2043643514223316, 'w_avg': 0.8, 'w_grad': 0.0}
+F03 calibration_gradient lr=0.0001 epoch=2 {'epoch': 2, 'selection_mse': 0.37579725319472534, 'train_mse': 0.6019143164048955, 'train_penalty': 0.0, 'L_avg': 0.25264719496372773, 'L_deltaR': 0.0, 'environment_gradient_norms': [0.0, 0.0], 'train_loss': 0.2021177559709822, 'w_avg': 0.8, 'w_grad': 0.0}
+F03 calibration_gradient lr=0.0001 epoch=3 {'epoch': 3, 'selection_mse': 0.38404796835748983, 'train_mse': 0.6016821034033909, 'train_penalty': 0.0, 'L_avg': 0.2513954899519889, 'L_deltaR': 0.0, 'environment_gradient_norms': [0.0, 0.0], 'train_loss': 0.20111639196159112, 'w_avg': 0.8, 'w_grad': 0.0}
+F03 calibration_gradient lr=0.0001 epoch=4 {'epoch': 4, 'selection_mse': 0.3762631527332292, 'train_mse': 0.6009117716092665, 'train_penalty': 0.0, 'L_avg': 0.250674989332684, 'L_deltaR': 0.0, 'environment_gradient_norms': [0.0, 0.0], 'train_loss': 0.2005399914661472, 'w_avg': 0.8, 'w_grad': 0.0}
+F03 calibration_gradient lr=0.0001 epoch=5 {'epoch': 5, 'selection_mse': 0.37960194980785894, 'train_mse': 0.6004083076171338, 'train_penalty': 0.0, 'L_avg': 0.25020169114126967, 'L_deltaR': 0.0, 'environment_gradient_norms': [0.0, 0.0], 'train_loss': 0.20016135291301576, 'w_avg': 0.8, 'w_grad': 0.0}
+F03 calibration_gradient lr=0.0001 epoch=6 {'epoch': 6, 'selection_mse': 0.3789285230545754, 'train_mse': 0.5996170967457892, 'train_penalty': 0.0, 'L_avg': 0.24985524526081243, 'L_deltaR': 0.0, 'environment_gradient_norms': [0.0, 0.0], 'train_loss': 0.19988419620864994, 'w_avg': 0.8, 'w_grad': 0.0}
+F03 calibration_gradient lr=0.0001 epoch=7 {'epoch': 7, 'selection_mse': 0.3765944324497229, 'train_mse': 0.5995843897770261, 'train_penalty': 0.0, 'L_avg': 0.2495921465558828, 'L_deltaR': 0.0, 'environment_gradient_norms': [0.0, 0.0], 'train_loss': 0.19967371724470626, 'w_avg': 0.8, 'w_grad': 0.0}
+F03 calibration_gradient lr=0.0001 epoch=8 {'epoch': 8, 'selection_mse': 0.38541483397952875, 'train_mse': 0.5995370712767043, 'train_penalty': 0.0, 'L_avg': 0.24942860743903347, 'L_deltaR': 0.0, 'environment_gradient_norms': [0.0, 0.0], 'train_loss': 0.1995428859512268, 'w_avg': 0.8, 'w_grad': 0.0}
+F03 calibration_gradient lr=0.0001 epoch=9 {'epoch': 9, 'selection_mse': 0.38146173960255325, 'train_mse': 0.5979417700514257, 'train_penalty': 0.0, 'L_avg': 0.24923391100520673, 'L_deltaR': 0.0, 'environment_gradient_norms': [0.0, 0.0], 'train_loss': 0.1993871288041654, 'w_avg': 0.8, 'w_grad': 0.0}
+F03 calibration_gradient lr=0.0001 epoch=10 {'epoch': 10, 'selection_mse': 0.37781171226149574, 'train_mse': 0.5990117718102015, 'train_penalty': 0.0, 'L_avg': 0.24913251058732075, 'L_deltaR': 0.0, 'environment_gradient_norms': [0.0, 0.0], 'train_loss': 0.19930600846985658, 'w_avg': 0.8, 'w_grad': 0.0}
+F03 calibration_gradient lr=0.0001 epoch=11 {'epoch': 11, 'selection_mse': 0.3838955752461722, 'train_mse': 0.5992459870383864, 'train_penalty': 0.0, 'L_avg': 0.24903889962483708, 'L_deltaR': 0.0, 'environment_gradient_norms': [0.0, 0.0], 'train_loss': 0.19923111969986967, 'w_avg': 0.8, 'w_grad': 0.0}
+F03 calibration_gradient lr=0.0001 epoch=12 {'epoch': 12, 'selection_mse': 0.37906312650682356, 'train_mse': 0.5983591965141126, 'train_penalty': 0.0, 'L_avg': 0.24902332736137708, 'L_deltaR': 0.0, 'environment_gradient_norms': [0.0, 0.0], 'train_loss': 0.17431632915296397, 'w_avg': 0.7, 'w_grad': 0.0}
+F03 early stop lr=0.0001 epoch=12
+R3 SEARCH lr=0.0001 dlinear_ETTh2_336_exog_off_s2021
+F03+PairwiseR3 epoch=0 VAL MSE=0.37579725 (anchor=0.37579725)
+F03+PairwiseR3 TRAIN epoch=1 {'loss_total': 0.2947845968444711, 'loss_env_fit': 0.2947845968444711, 'loss_shrink': 4.115547375217117e-05, 'delta_mean_norm': 3.3497620328565594, 'environment_soft_mass': [2577.7011280059814, 5631.298845291138], 'environment_pairwise_mass_mean': 0.008356728118102699}
+F03+PairwiseR3 epoch=1 VAL MSE=0.40007377 (anchor=0.37579725)
+F03+PairwiseR3 TRAIN epoch=2 {'loss_total': 0.29759879019812524, 'loss_env_fit': 0.29759879019812524, 'loss_shrink': 4.721202798501224e-05, 'delta_mean_norm': 3.535000935151496, 'environment_soft_mass': [2577.70112657547, 5631.298860549927], 'environment_pairwise_mass_mean': 0.008356728079585946}
+F03+PairwiseR3 epoch=2 VAL MSE=0.38897171 (anchor=0.37579725)
+F03+PairwiseR3 TRAIN epoch=3 {'loss_total': 0.29310849391741733, 'loss_env_fit': 0.29310849391741733, 'loss_shrink': 4.975888368470956e-05, 'delta_mean_norm': 3.663067880073554, 'environment_soft_mass': [2577.701144218445, 5631.298881530762], 'environment_pairwise_mass_mean': 0.008356728062341334}
+F03+PairwiseR3 epoch=3 VAL MSE=0.39908733 (anchor=0.37579725)
+test 2545
+COMPLETE dlinear_ETTh2_336_exog_off_s2021 {'F03_no_env_gradient': {'mse': 0.45256671706351814, 'mae': 0.4564025582289874, 'rows': 2545}, 'F03_no_env_gradient+R3': {'mse': 0.45256671706351814, 'mae': 0.4564025582289874, 'rows': 2545}, 'A0': {'mse': 0.5929315363362574, 'mae': 0.5421717083405598, 'rows': 2545}, 'F03': {'mse': 0.4528800275323243, 'mae': 0.4566529587491276, 'rows': 2545}, 'F03+R3': {'mse': 0.4528800275323243, 'mae': 0.4566529587491276, 'rows': 2545}}

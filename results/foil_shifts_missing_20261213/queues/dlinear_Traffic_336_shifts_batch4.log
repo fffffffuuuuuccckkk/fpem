@@ -1,0 +1,11 @@
+{'phase': 'train', 'epoch': 1, 'loss': 0.6817251322360366, 'forecast_loss': 0.4776238539192349, 'aux_loss': 0.20410127817598742}
+{'phase': 'train', 'epoch': 2, 'loss': 0.5561881223080571, 'forecast_loss': 0.43031395821405594, 'aux_loss': 0.1258741640437104}
+{'phase': 'train', 'epoch': 3, 'loss': 0.5243219243607085, 'forecast_loss': 0.40827452889013405, 'aux_loss': 0.11604739563653407}
+{'phase': 'train', 'epoch': 4, 'loss': 0.5170868952210755, 'forecast_loss': 0.40245698505545485, 'aux_loss': 0.11462991081185732}
+{'phase': 'train', 'epoch': 5, 'loss': 0.5138636047961621, 'forecast_loss': 0.3989213210000326, 'aux_loss': 0.11494228380367316}
+{'phase': 'train', 'epoch': 6, 'loss': 0.5126856220480642, 'forecast_loss': 0.3969616662538659, 'aux_loss': 0.11572395609845755}
+{'phase': 'train', 'epoch': 7, 'loss': 0.512271651174022, 'forecast_loss': 0.3959909038208966, 'aux_loss': 0.11628074680244121}
+{'phase': 'train', 'epoch': 8, 'loss': 0.5121038323654905, 'forecast_loss': 0.39553598773427157, 'aux_loss': 0.11656784446777382}
+{'phase': 'train', 'epoch': 9, 'loss': 0.5120297944449188, 'forecast_loss': 0.39527894620391674, 'aux_loss': 0.11675084829129281}
+{'phase': 'train', 'epoch': 10, 'loss': 0.5120011412168007, 'forecast_loss': 0.3951086251771092, 'aux_loss': 0.11689251614781677}
+FINAL {"method": "shifts", "backbone": "dlinear", "dataset": "Traffic", "pred_len": 336, "val": {"MSE": 0.518999728114182, "MAE": 0.3565725809419224, "windows": 1421, "elements": 411567072}, "test": {"MSE": 0.6376952894791118, "MAE": 0.398962613871963, "windows": 3173, "elements": 919002336}, "diagnostics": {"auxiliary_source_split": "TRAIN only"}}

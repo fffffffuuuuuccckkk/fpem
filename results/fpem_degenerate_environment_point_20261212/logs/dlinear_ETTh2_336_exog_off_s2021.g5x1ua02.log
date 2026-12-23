@@ -1,0 +1,32 @@
+train 8209
+val 2545
+STAGE SHARED F03 dlinear_ETTh2_336_exog_off_s2021
+F03 objective=foil_risk_variance A0_selection_val_mse=0.43419754 lr_candidates=[0.0001] epochs=30
+F03 foil_risk_variance: first optimizer step completed (logical batch 32, microbatch 32, lr=0.0001)
+F03 FOIL lr=0.0001 epoch=1 w_avg=0.8 w_var=0.2 selection_val_mse=0.37931994
+F03 FOIL lr=0.0001 epoch=2 w_avg=0.8 w_var=0.2 selection_val_mse=0.37579725
+F03 FOIL lr=0.0001 epoch=3 w_avg=0.8 w_var=0.2 selection_val_mse=0.38404797
+F03 FOIL lr=0.0001 epoch=4 w_avg=0.8 w_var=0.2 selection_val_mse=0.37626315
+F03 FOIL lr=0.0001 epoch=5 w_avg=0.8 w_var=0.2 selection_val_mse=0.37960195
+F03 FOIL lr=0.0001 epoch=6 w_avg=0.8 w_var=0.2 selection_val_mse=0.37892852
+F03 FOIL lr=0.0001 epoch=7 w_avg=0.8 w_var=0.2 selection_val_mse=0.37659443
+F03 FOIL lr=0.0001 epoch=8 w_avg=0.8 w_var=0.2 selection_val_mse=0.38541483
+F03 FOIL lr=0.0001 epoch=9 w_avg=0.8 w_var=0.2 selection_val_mse=0.38146174
+F03 FOIL lr=0.0001 epoch=10 w_avg=0.8 w_var=0.2 selection_val_mse=0.37781171
+F03 FOIL lr=0.0001 epoch=11 w_avg=0.8 w_var=0.2 selection_val_mse=0.38389558
+F03 FOIL lr=0.0001 epoch=12 w_avg=0.7 w_var=0.3 selection_val_mse=0.37906313
+F03 early stop lr=0.0001 epoch=12
+STAGE SingleEnv R3 dlinear_ETTh2_336_exog_off_s2021
+Computing shared affine-loss TRAIN centers once: 8209 windows, 2 environments
+F03+ConfidenceR3 epoch=0 VAL MSE=0.37579725 (F03=0.37579725)
+F03+ConfidenceR3 epoch=1 VAL MSE=0.45294969 (F03=0.37579725)
+F03+ConfidenceR3 epoch=2 VAL MSE=0.46530389 (F03=0.37579725)
+F03+ConfidenceR3 epoch=3 VAL MSE=0.46858155 (F03=0.37579725)
+STAGE UniformEnv R3 dlinear_ETTh2_336_exog_off_s2021
+Computing shared affine-loss TRAIN centers once: 8209 windows, 2 environments
+F03+ConfidenceR3 epoch=0 VAL MSE=0.37579725 (F03=0.37579725)
+F03+ConfidenceR3 epoch=1 VAL MSE=0.37942033 (F03=0.37579725)
+F03+ConfidenceR3 epoch=2 VAL MSE=0.37987539 (F03=0.37579725)
+F03+ConfidenceR3 epoch=3 VAL MSE=0.37986061 (F03=0.37579725)
+test 2545
+COMPLETE dlinear_ETTh2_336_exog_off_s2021 {'SingleEnv': {'f03_minus_real_f03': {'mse': -0.0008834982964071036, 'mae': -0.0007464544889506097}, 'combined_minus_real_combined': {'mse': -0.0008834982964071036, 'mae': -0.0007464544889506097}, 'r3_increment': {'mse': 0.0, 'mae': 0.0}}, 'UniformEnv': {'f03_minus_real_f03': {'mse': -0.0008834982964071036, 'mae': -0.0007464544889506097}, 'combined_minus_real_combined': {'mse': -0.0008834982964071036, 'mae': -0.0007464544889506097}, 'r3_increment': {'mse': 0.0, 'mae': 0.0}}}

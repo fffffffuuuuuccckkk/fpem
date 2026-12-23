@@ -1,0 +1,17 @@
+reference warmup 1: 0.459154
+reference warmup 2: 0.407325
+reference warmup 3: 0.395430
+{'phase': 'environment_head', 'epoch': 1, 'loss': 0.1338191259552325}
+{'phase': 'environment_head', 'epoch': 2, 'loss': 0.19879764755573845}
+FOIL TRAIN-only environment counts [9595, 0, 1870]
+{'phase': 'final', 'epoch': 1, 'loss': 0.1549242346969514}
+{'phase': 'final', 'epoch': 2, 'loss': 0.15175333293236046}
+{'phase': 'final', 'epoch': 3, 'loss': 0.14965030397891083}
+{'phase': 'final', 'epoch': 4, 'loss': 0.14820940824784923}
+{'phase': 'final', 'epoch': 5, 'loss': 0.14718108060553717}
+{'phase': 'final', 'epoch': 6, 'loss': 0.14641738645043736}
+{'phase': 'final', 'epoch': 7, 'loss': 0.14579031143219245}
+{'phase': 'final', 'epoch': 8, 'loss': 0.14528512518124004}
+{'phase': 'final', 'epoch': 9, 'loss': 0.14485891884238952}
+{'phase': 'final', 'epoch': 10, 'loss': 0.1444876369778853}
+FINAL {"method": "foil", "backbone": "itransformer", "dataset": "Traffic", "pred_len": 720, "val": {"MSE": 0.44479115523974316, "MAE": 0.27803246146662025, "windows": 1037, "elements": 643603680}, "test": {"MSE": 0.49584415955623967, "MAE": 0.31554742370766997, "windows": 2789, "elements": 1730964960}, "diagnostics": {"source_split": "TRAIN only", "counts": [9595, 0, 1870]}}

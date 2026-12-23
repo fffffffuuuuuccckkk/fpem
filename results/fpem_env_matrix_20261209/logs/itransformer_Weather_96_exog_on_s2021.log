@@ -1,0 +1,24 @@
+METHOD itransformer_Weather_96_exog_on_s2021 scalar_eiil A0=512d91a7983c3a5a097ab38c067d04a175e8416850d4e76616f6efaa1d5a4479
+train 36696
+TRAIN-only EIIL: streaming 36696 windows from /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/A0/Weather/pred_96/exog_on/itransformer/seed_2021/fpem_a0_tslib10_20261208/checkpoint.pt
+val 5175
+test 10444
+Extracting Weather train: 36696 history windows
+Extracting Weather val: 5175 history windows
+Extracting Weather test: 10444 history windows
+Purged TRAIN soft q MAE {'M0': 0.4330998842073141, 'M1': 0.49726820269968675, 'M2': 0.5226504771541399, 'M3': 0.5162317907658345, 'M5': 0.5103817831514544, 'M4': 0.5162317907658345, 'Fusion': 0.46330812105134184, 'M0_fit_only': 0.46792754926928914, 'TrainPrior': 0.4587886791883459}
+Complete environment matching: /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/experiments/Weather/pred_96/exog_on/itransformer/seed_2021/fpem_env_matrix_20261209_scalar_eiil/EnvironmentMatching
+METHOD_COMPLETE itransformer_Weather_96_exog_on_s2021 scalar_eiil
+METHOD itransformer_Weather_96_exog_on_s2021 tensor_eiil A0=512d91a7983c3a5a097ab38c067d04a175e8416850d4e76616f6efaa1d5a4479
+train 36696
+TRAIN-only tensor EIIL (36696, 96, 21); temporary gradient size 0.55 GiB
+Writing exact tensor gradients on /data/OuXiaoyu/Time-Series-Library-FPEM/results/fpem_env_matrix_20261209/scratch
+Tensor EIIL solving (36696, 96, 21) for 100 steps
+val 5175
+test 10444
+Extracting Weather train: 36696 history windows
+Extracting Weather val: 5175 history windows
+Extracting Weather test: 10444 history windows
+Purged TRAIN soft q MAE {'M0': 0.009360894623573045, 'M1': 0.010505316970253392, 'M2': 0.012405243959510832, 'M3': 0.012801001507255627, 'M5': 0.01637508762307999, 'M4': 0.012801001507255627, 'Fusion': 0.010246198748726357, 'M0_fit_only': 0.016077492513138118, 'TrainPrior': 0.009707270884701249}
+Complete environment matching: /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/experiments/Weather/pred_96/exog_on/itransformer/seed_2021/fpem_env_matrix_20261209_tensor_eiil/EnvironmentMatching
+METHOD_COMPLETE itransformer_Weather_96_exog_on_s2021 tensor_eiil

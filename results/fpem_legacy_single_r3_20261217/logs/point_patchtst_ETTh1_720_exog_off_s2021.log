@@ -1,0 +1,16 @@
+train 7825
+val 2161
+R3 lr=0.0001 epoch=1 val_mse=1.56275925
+R3 lr=0.0001 epoch=2 val_mse=1.56322374
+R3 lr=0.0001 epoch=3 val_mse=1.5629953
+R3 lr=0.0003 epoch=1 val_mse=1.56960712
+R3 lr=0.0003 epoch=2 val_mse=1.57014713
+R3 lr=0.0003 epoch=3 val_mse=1.56264057
+R3 lr=0.001 epoch=1 val_mse=1.57340184
+R3 lr=0.001 epoch=2 val_mse=1.56552657
+R3 lr=0.001 epoch=3 val_mse=1.55581338
+R3 lr=0.003 epoch=1 val_mse=1.5784677
+R3 lr=0.003 epoch=2 val_mse=1.55533528
+R3 lr=0.003 epoch=3 val_mse=1.54573739
+test 2161
+COMPLETE patchtst_ETTh1_720_exog_off_s2021 {'mse': 0.4881974141235313, 'mae': 0.4728021688824019, 'rows': 2161}

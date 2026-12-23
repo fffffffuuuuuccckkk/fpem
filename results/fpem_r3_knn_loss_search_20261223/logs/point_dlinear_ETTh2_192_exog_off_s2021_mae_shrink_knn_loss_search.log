@@ -1,0 +1,46 @@
+train 8353
+val 2689
+estimating training confidence with earlier, non-overlapping historical windows
+KNN TRAIN diagnostics {'neighbors': 32, 'tau': 0.9868530035018921, 'supported_windows': 697, 'zero_support_fraction': 0.0, 'future_spread': 'weighted_variance_of_quarter_mean_changes', 'shrink_scale': 'correction_divided_by_train_residual_std_without_centering'}
+replaying coarse OOF ridge 1
+replaying coarse OOF ridge 2
+replaying coarse OOF ridge 3
+replaying coarse OOF ridge 4
+R3 loss trial 1/36 {'fit_squared': False, 'shrink_squared': True, 'shrink_weight': 0.0, 'l2': 0.0} VAL {'rows': 2689, 'mse': 0.2795574349299487, 'mae': 0.3616666623829212}
+R3 loss trial 2/36 {'fit_squared': False, 'shrink_squared': True, 'shrink_weight': 0.0, 'l2': 0.01} VAL {'rows': 2689, 'mse': 0.2795999695628866, 'mae': 0.3616716576054099}
+R3 loss trial 3/36 {'fit_squared': False, 'shrink_squared': False, 'shrink_weight': 0.1, 'l2': 0.0} VAL {'rows': 2689, 'mse': 0.279495044356479, 'mae': 0.36163169576224846}
+R3 loss trial 4/36 {'fit_squared': False, 'shrink_squared': True, 'shrink_weight': 0.1, 'l2': 0.0} VAL {'rows': 2689, 'mse': 0.27946459671528173, 'mae': 0.3616198395486133}
+R3 loss trial 5/36 {'fit_squared': False, 'shrink_squared': False, 'shrink_weight': 0.1, 'l2': 0.01} VAL {'rows': 2689, 'mse': 0.27952448144164577, 'mae': 0.3616491187585943}
+R3 loss trial 6/36 {'fit_squared': False, 'shrink_squared': True, 'shrink_weight': 0.1, 'l2': 0.01} VAL {'rows': 2689, 'mse': 0.27949518070616947, 'mae': 0.3616275477079892}
+R3 loss trial 7/36 {'fit_squared': False, 'shrink_squared': False, 'shrink_weight': 0.3, 'l2': 0.0} VAL {'rows': 2689, 'mse': 0.2795958080556732, 'mae': 0.36171033058412444}
+R3 loss trial 8/36 {'fit_squared': False, 'shrink_squared': True, 'shrink_weight': 0.3, 'l2': 0.0} VAL {'rows': 2689, 'mse': 0.2794876782230131, 'mae': 0.36163801987215694}
+R3 loss trial 9/36 {'fit_squared': False, 'shrink_squared': False, 'shrink_weight': 0.3, 'l2': 0.01} VAL {'rows': 2689, 'mse': 0.27961482749292094, 'mae': 0.3617282426852307}
+R3 loss trial 10/36 {'fit_squared': False, 'shrink_squared': True, 'shrink_weight': 0.3, 'l2': 0.01} VAL {'rows': 2689, 'mse': 0.27951102205542866, 'mae': 0.36164984987197496}
+R3 loss trial 11/36 {'fit_squared': False, 'shrink_squared': False, 'shrink_weight': 1.0, 'l2': 0.0} VAL {'rows': 2689, 'mse': 0.2796418458078595, 'mae': 0.36176649470676675}
+R3 loss trial 12/36 {'fit_squared': False, 'shrink_squared': True, 'shrink_weight': 1.0, 'l2': 0.0} VAL {'rows': 2689, 'mse': 0.2795532317177975, 'mae': 0.36169293864352875}
+R3 loss trial 13/36 {'fit_squared': False, 'shrink_squared': False, 'shrink_weight': 1.0, 'l2': 0.01} VAL {'rows': 2689, 'mse': 0.2796418388545645, 'mae': 0.36176662886181127}
+R3 loss trial 14/36 {'fit_squared': False, 'shrink_squared': True, 'shrink_weight': 1.0, 'l2': 0.01} VAL {'rows': 2689, 'mse': 0.27956511621144614, 'mae': 0.36170037319139264}
+R3 loss trial 15/36 {'fit_squared': False, 'shrink_squared': False, 'shrink_weight': 3.0, 'l2': 0.0} VAL {'rows': 2689, 'mse': 0.279643383609454, 'mae': 0.36176772371867544}
+R3 loss trial 16/36 {'fit_squared': False, 'shrink_squared': True, 'shrink_weight': 3.0, 'l2': 0.0} VAL {'rows': 2689, 'mse': 0.2796029668390532, 'mae': 0.36173524632260473}
+R3 loss trial 17/36 {'fit_squared': False, 'shrink_squared': False, 'shrink_weight': 3.0, 'l2': 0.01} VAL {'rows': 2689, 'mse': 0.2796434722708945, 'mae': 0.3617673896233817}
+R3 loss trial 18/36 {'fit_squared': False, 'shrink_squared': True, 'shrink_weight': 3.0, 'l2': 0.01} VAL {'rows': 2689, 'mse': 0.2796069959505262, 'mae': 0.3617374706844196}
+R3 loss trial 19/36 {'fit_squared': True, 'shrink_squared': True, 'shrink_weight': 0.0, 'l2': 0.0} VAL {'rows': 2689, 'mse': 0.27939538649513823, 'mae': 0.36163406306311424}
+R3 loss trial 20/36 {'fit_squared': True, 'shrink_squared': True, 'shrink_weight': 0.0, 'l2': 0.01} VAL {'rows': 2689, 'mse': 0.2795258861443624, 'mae': 0.36164632390608237}
+R3 loss trial 21/36 {'fit_squared': True, 'shrink_squared': False, 'shrink_weight': 0.1, 'l2': 0.0} VAL {'rows': 2689, 'mse': 0.2794158949407772, 'mae': 0.36161971539251486}
+R3 loss trial 22/36 {'fit_squared': True, 'shrink_squared': True, 'shrink_weight': 0.1, 'l2': 0.0} VAL {'rows': 2689, 'mse': 0.2793463426205301, 'mae': 0.3615880652757699}
+R3 loss trial 23/36 {'fit_squared': True, 'shrink_squared': False, 'shrink_weight': 0.1, 'l2': 0.01} VAL {'rows': 2689, 'mse': 0.27953488146257083, 'mae': 0.36165906228306316}
+R3 loss trial 24/36 {'fit_squared': True, 'shrink_squared': True, 'shrink_weight': 0.1, 'l2': 0.01} VAL {'rows': 2689, 'mse': 0.2794498793695213, 'mae': 0.36161433639084806}
+R3 loss trial 25/36 {'fit_squared': True, 'shrink_squared': False, 'shrink_weight': 0.3, 'l2': 0.0} VAL {'rows': 2689, 'mse': 0.27951138885398885, 'mae': 0.3616529679787353}
+R3 loss trial 26/36 {'fit_squared': True, 'shrink_squared': True, 'shrink_weight': 0.3, 'l2': 0.0} VAL {'rows': 2689, 'mse': 0.27937081994344326, 'mae': 0.36159097467041157}
+R3 loss trial 27/36 {'fit_squared': True, 'shrink_squared': False, 'shrink_weight': 0.3, 'l2': 0.01} VAL {'rows': 2689, 'mse': 0.27957471376125337, 'mae': 0.36169604429572316}
+R3 loss trial 28/36 {'fit_squared': True, 'shrink_squared': True, 'shrink_weight': 0.3, 'l2': 0.01} VAL {'rows': 2689, 'mse': 0.2794517770379251, 'mae': 0.3616231565819513}
+R3 loss trial 29/36 {'fit_squared': True, 'shrink_squared': False, 'shrink_weight': 1.0, 'l2': 0.0} VAL {'rows': 2689, 'mse': 0.2796312269681238, 'mae': 0.3617586655417488}
+R3 loss trial 30/36 {'fit_squared': True, 'shrink_squared': True, 'shrink_weight': 1.0, 'l2': 0.0} VAL {'rows': 2689, 'mse': 0.2794682528149118, 'mae': 0.3616442965345182}
+R3 loss trial 31/36 {'fit_squared': True, 'shrink_squared': False, 'shrink_weight': 1.0, 'l2': 0.01} VAL {'rows': 2689, 'mse': 0.2796347095429318, 'mae': 0.3617557703379238}
+R3 loss trial 32/36 {'fit_squared': True, 'shrink_squared': True, 'shrink_weight': 1.0, 'l2': 0.01} VAL {'rows': 2689, 'mse': 0.2795146792684793, 'mae': 0.3616704805392373}
+R3 loss trial 33/36 {'fit_squared': True, 'shrink_squared': False, 'shrink_weight': 3.0, 'l2': 0.0} VAL {'rows': 2689, 'mse': 0.2796422467406726, 'mae': 0.36176700707895904}
+R3 loss trial 34/36 {'fit_squared': True, 'shrink_squared': True, 'shrink_weight': 3.0, 'l2': 0.0} VAL {'rows': 2689, 'mse': 0.2795597698484568, 'mae': 0.3617050484992314}
+R3 loss trial 35/36 {'fit_squared': True, 'shrink_squared': False, 'shrink_weight': 3.0, 'l2': 0.01} VAL {'rows': 2689, 'mse': 0.279642106439914, 'mae': 0.3617672870725206}
+R3 loss trial 36/36 {'fit_squared': True, 'shrink_squared': True, 'shrink_weight': 3.0, 'l2': 0.01} VAL {'rows': 2689, 'mse': 0.27957862218005775, 'mae': 0.3617177679908631}
+test 2689
+COMPLETE dlinear_ETTh2_192_exog_off_s2021 mora {'rows': 2689, 'mae': 0.40991148801561, 'mse': 0.38821670221009286}

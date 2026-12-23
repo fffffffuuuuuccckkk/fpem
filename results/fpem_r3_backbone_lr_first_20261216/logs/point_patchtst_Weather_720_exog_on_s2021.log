@@ -1,0 +1,17 @@
+train 36072
+val 4551
+R3 SEARCH lr=0.0001 patchtst_Weather_720_exog_on_s2021
+F03+PairwiseR3 epoch=0 VAL MSE=0.720785 (anchor=0.720785)
+F03+PairwiseR3 TRAIN epoch=1 {'loss_total': 0.2534136639800138, 'loss_env_fit': 0.2532212193728974, 'loss_shrink': 0.0001924447039226729, 'delta_mean_norm': 17.19066710227819, 'environment_soft_mass': [8011.339836596511, 28060.660138845444], 'environment_pairwise_mass_mean': 0.010653866829584403}
+F03+PairwiseR3 epoch=1 VAL MSE=0.67644497 (anchor=0.720785)
+F03+PairwiseR3 TRAIN epoch=2 {'loss_total': 0.25314932869923673, 'loss_env_fit': 0.25294408325769335, 'loss_shrink': 0.00020524545351666495, 'delta_mean_norm': 17.75773329025204, 'environment_soft_mass': [8011.339851316996, 28060.660150051117], 'environment_pairwise_mass_mean': 0.010653866843939451}
+F03+PairwiseR3 epoch=2 VAL MSE=0.65036017 (anchor=0.720785)
+F03+PairwiseR3 TRAIN epoch=3 {'loss_total': 0.2527502691416604, 'loss_env_fit': 0.2525456899330499, 'loss_shrink': 0.00020457911232870182, 'delta_mean_norm': 17.806828226422386, 'environment_soft_mass': [8011.339844195172, 28060.660152196884], 'environment_pairwise_mass_mean': 0.010653866847295848}
+F03+PairwiseR3 epoch=3 VAL MSE=0.68550767 (anchor=0.720785)
+F03+PairwiseR3 TRAIN epoch=4 {'loss_total': 0.25251333412533983, 'loss_env_fit': 0.2523119216696019, 'loss_shrink': 0.00020141240881130264, 'delta_mean_norm': 17.71047423128596, 'environment_soft_mass': [8011.339853331447, 28060.66015100479], 'environment_pairwise_mass_mean': 0.010653866846056563}
+F03+PairwiseR3 epoch=4 VAL MSE=0.66945027 (anchor=0.720785)
+F03+PairwiseR3 TRAIN epoch=5 {'loss_total': 0.2528363337278049, 'loss_env_fit': 0.2526302129744056, 'loss_shrink': 0.0002061207727457882, 'delta_mean_norm': 17.858099640697986, 'environment_soft_mass': [8011.33984263055, 28060.660136818886], 'environment_pairwise_mass_mean': 0.010653866825401816}
+F03+PairwiseR3 epoch=5 VAL MSE=0.67289143 (anchor=0.720785)
+R3 STOP backbone LR improved frozen F03 on VAL
+test 9820
+COMPLETE patchtst_Weather_720_exog_on_s2021 lr 0.0001 epoch 2 test {'mse': 0.329219594259055, 'mae': 0.35571466100629046, 'rows': 9820}

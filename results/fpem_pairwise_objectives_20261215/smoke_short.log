@@ -1,0 +1,6 @@
+START pairwise R3 ETTm2 dlinear
+R3 {'lr': 0.0003, 'epoch': 0, 'inner_TRAIN_mse': 0.19514939163656986, 'next_epoch_train': {'loss': 0.17329391837120056, 'env_fit': 0.17329391837120056, 'shrink': 0.0, 'pairwise_mass_mean': 0.005567374173551798}}
+TRAIN width weight {'mean': 0.2541713679239868, 'quantiles': [0.25014379130685827, 0.2504175303864583, 0.2535049345789713, 0.2556767159388822, 0.26006734376653595], 'q_mass': [7.962799906730652, 8.037200093269348], 'rows': 16}
+FLOW env_cfm {'lr': 0.0001, 'epoch': 1, 'VAL_ProbTS_CRPS': 0.09071667492389679, 'train': {'cfm': 194.87774658203125, 'cfm_mean_per_coordinate': 1.1599866151809692, 'environment_balanced_cfm': 194.85174560546875, 'width': 0.0, 'total': 194.85174560546875}}
+FLOW env_cfm_q_width {'lr': 0.0001, 'epoch': 1, 'VAL_ProbTS_CRPS': 0.09057702869176865, 'train': {'cfm': 194.87774658203125, 'cfm_mean_per_coordinate': 1.1599866151809692, 'environment_balanced_cfm': 194.85174560546875, 'width': 89.38813018798828, 'total': 284.2398681640625}}
+COMPLETE /data/OuXiaoyu/Time-Series-Library-FPEM/results/fpem_pairwise_objectives_20261215/smoke_short_dlinear {'env_cfm': 0.13527239859104156, 'env_cfm_q_width': 0.1352556347846985}

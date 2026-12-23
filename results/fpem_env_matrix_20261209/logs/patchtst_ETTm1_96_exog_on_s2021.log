@@ -1,0 +1,23 @@
+METHOD patchtst_ETTm1_96_exog_on_s2021 scalar_eiil A0=85485925ed4a3afa928daf81bc3bd5a7f6e27dad2a167efec5351a2ef4e74c50
+train 34369
+TRAIN-only EIIL: streaming 34369 windows from /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/A0/ETTm1/pred_96/exog_on/patchtst/seed_2021/fpem_a0_tslib10_20261208/checkpoint.pt
+val 11425
+test 11425
+Extracting ETTm1 train: 34369 history windows
+Extracting ETTm1 val: 11425 history windows
+Extracting ETTm1 test: 11425 history windows
+Purged TRAIN soft q MAE {'M0': 0.4817042400991346, 'M1': 0.49868903361976846, 'M2': 0.49813841254443264, 'M3': 0.5050487235255837, 'M5': 0.46900081049709325, 'M4': 0.5050487235255837, 'Fusion': 0.486999859106867, 'M0_fit_only': 0.5016148002290881, 'TrainPrior': 0.49415376803772093}
+Complete environment matching: /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/experiments/ETTm1/pred_96/exog_on/patchtst/seed_2021/fpem_env_matrix_20261209_scalar_eiil/EnvironmentMatching
+METHOD_COMPLETE patchtst_ETTm1_96_exog_on_s2021 scalar_eiil
+METHOD patchtst_ETTm1_96_exog_on_s2021 tensor_eiil A0=85485925ed4a3afa928daf81bc3bd5a7f6e27dad2a167efec5351a2ef4e74c50
+train 34369
+TRAIN-only tensor EIIL (34369, 96, 7); temporary gradient size 0.17 GiB
+Tensor EIIL solving (34369, 96, 7) for 100 steps
+val 11425
+test 11425
+Extracting ETTm1 train: 34369 history windows
+Extracting ETTm1 val: 11425 history windows
+Extracting ETTm1 test: 11425 history windows
+Purged TRAIN soft q MAE {'M0': 0.0022964337602297187, 'M1': 0.0022539102204359477, 'M2': 0.002241169701161402, 'M3': 0.002246674893773874, 'M5': 0.0024007915170730664, 'M4': 0.002246674893773874, 'Fusion': 0.0022662111777827566, 'M0_fit_only': 0.002518035881341854, 'TrainPrior': 0.0022390863673762036}
+Complete environment matching: /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/experiments/ETTm1/pred_96/exog_on/patchtst/seed_2021/fpem_env_matrix_20261209_tensor_eiil/EnvironmentMatching
+METHOD_COMPLETE patchtst_ETTm1_96_exog_on_s2021 tensor_eiil

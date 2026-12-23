@@ -1,0 +1,43 @@
+train 36072
+val 4551
+Updating learning rate to 0.0001
+Updating learning rate to 5e-05
+Updating learning rate to 2.5e-05
+Updating learning rate to 1.25e-05
+Updating learning rate to 6.25e-06
+Updating learning rate to 3.125e-06
+Updating learning rate to 1.5625e-06
+Updating learning rate to 7.8125e-07
+MORA OOF 1 / 4 queries 752
+Updating learning rate to 0.0001
+Updating learning rate to 5e-05
+Updating learning rate to 2.5e-05
+Updating learning rate to 1.25e-05
+Updating learning rate to 6.25e-06
+Updating learning rate to 3.125e-06
+Updating learning rate to 1.5625e-06
+Updating learning rate to 7.8125e-07
+MORA OOF 2 / 4 queries 751
+Updating learning rate to 0.0001
+Updating learning rate to 5e-05
+Updating learning rate to 2.5e-05
+Updating learning rate to 1.25e-05
+Updating learning rate to 6.25e-06
+MORA OOF 3 / 4 queries 752
+Updating learning rate to 0.0001
+Updating learning rate to 5e-05
+Updating learning rate to 2.5e-05
+Updating learning rate to 1.25e-05
+Updating learning rate to 6.25e-06
+Updating learning rate to 3.125e-06
+MORA OOF 4 / 4 queries 751
+fitting channel-wise Ridge coarse forecast
+FROZEN val (4551, 720, 21) A0 /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/experiments/Weather/pred_720/exog_off/dlinear/seed_2021/fpem_mora_mae_shrink_full_20261220/predictions/val.npy
+replaying coarse OOF ridge 1
+replaying coarse OOF ridge 2
+replaying coarse OOF ridge 3
+replaying coarse OOF ridge 4
+environment loss arm preconditioned_mae_shrink_only lambda 0.01
+test 9820
+FROZEN test (9820, 720, 21) A0 /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/experiments/Weather/pred_720/exog_off/dlinear/seed_2021/fpem_mora_mae_shrink_full_20261220/predictions/test.npy
+COMPLETE dlinear_Weather_720_exog_off_s2021 mora {'rows': 9820, 'mae': 0.3792745085919303, 'mse': 0.34729950955029276}

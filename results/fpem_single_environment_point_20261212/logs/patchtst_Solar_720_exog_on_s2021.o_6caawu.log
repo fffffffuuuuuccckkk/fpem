@@ -1,0 +1,6 @@
+train 35977
+val 4537
+REUSE PHASE shared_F03 /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/experiments/Solar/pred_720/exog_on/patchtst/seed_2021/fpem_degenerate_environment_point_20261212/shared_F03/checkpoint.pt
+REUSE PHASE SingleEnv /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/experiments/Solar/pred_720/exog_on/patchtst/seed_2021/fpem_degenerate_environment_point_20261212/SingleEnv+F03+ConfidenceR3/checkpoint.pt
+test 9793
+COMPLETE patchtst_Solar_720_exog_on_s2021 {'SingleEnv': {'f03_minus_real_f03': {'mse': 0.00014279680069995138, 'mae': 7.728727323680351e-05}, 'combined_minus_real_combined': {'mse': 0.0002665111487286653, 'mae': 0.0010430399219131248}, 'r3_increment': {'mse': -0.01197533453232047, 'mae': -0.007735841643273678}}}

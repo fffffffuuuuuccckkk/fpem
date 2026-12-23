@@ -1,0 +1,38 @@
+train 8353
+val 2689
+test 2689
+Matched A0 VAL {'mse': 1.019869393894618, 'mae': 0.676366236525353, 'rows': 2689} TRAIN/VAL/TEST {'train': 8353, 'val': 2689, 'test': 2689}
+PostProcessingNet delta: 0.01
+PostProcessingNet delta: 0.01
+epoch=1 step=1/522 loss=0.338557
+epoch=1 step=100/522 loss=0.286517
+epoch=1 step=200/522 loss=0.287122
+epoch=1 step=300/522 loss=0.289264
+epoch=1 step=400/522 loss=0.28963
+epoch=1 step=500/522 loss=0.289979
+epoch=1 VAL {'mse': 1.0187807846766341, 'mae': 0.6760088548533904, 'rows': 2689}
+Updating learning rate to 0.0001
+epoch=2 step=1/522 loss=0.293608
+epoch=2 step=100/522 loss=0.28905
+epoch=2 step=200/522 loss=0.288638
+epoch=2 step=300/522 loss=0.288229
+epoch=2 step=400/522 loss=0.288722
+epoch=2 step=500/522 loss=0.288875
+epoch=2 VAL {'mse': 1.019086909317556, 'mae': 0.6760848572549626, 'rows': 2689}
+Updating learning rate to 5e-05
+epoch=3 step=1/522 loss=0.254094
+epoch=3 step=100/522 loss=0.292371
+epoch=3 step=200/522 loss=0.290644
+epoch=3 step=300/522 loss=0.28832
+epoch=3 step=400/522 loss=0.287792
+epoch=3 step=500/522 loss=0.288092
+epoch=3 VAL {'mse': 1.0189162441767523, 'mae': 0.6760420571035521, 'rows': 2689}
+Updating learning rate to 2.5e-05
+epoch=4 step=1/522 loss=0.273665
+epoch=4 step=100/522 loss=0.289582
+epoch=4 step=200/522 loss=0.287236
+epoch=4 step=300/522 loss=0.286672
+epoch=4 step=400/522 loss=0.287748
+epoch=4 step=500/522 loss=0.287134
+epoch=4 VAL {'mse': 1.0189155641669005, 'mae': 0.6760034064132783, 'rows': 2689}
+TEST {'mse': 0.4486337900161743, 'mae': 0.44315528869628906, 'rows': 2689}

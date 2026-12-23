@@ -1,0 +1,23 @@
+METHOD itransformer_ETTh2_336_exog_off_s2021 scalar_eiil A0=68cd974a14d5cb2e4c8cf7309a3a324f0866357247aa6a7b3dd45127a68d54f1
+train 8209
+TRAIN-only EIIL: streaming 8209 windows from /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/A0/ETTh2/pred_336/exog_off/itransformer/seed_2021/fpem_a0_tslib10_20261208/checkpoint.pt
+val 2545
+test 2545
+Extracting ETTh2 train: 8209 history windows
+Extracting ETTh2 val: 2545 history windows
+Extracting ETTh2 test: 2545 history windows
+Purged TRAIN soft q MAE {'M0': 0.22853157371026186, 'M1': 0.4706836644608531, 'M2': 0.48701145511966454, 'M3': 0.49666897691935613, 'M5': 0.4949488197426283, 'M4': 0.49666897691935613, 'Fusion': 0.31017260520544854, 'M0_fit_only': 0.3698107618419612, 'TrainPrior': 0.41149211433613364}
+Complete environment matching: /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/experiments/ETTh2/pred_336/exog_off/itransformer/seed_2021/fpem_env_matrix_20261209_scalar_eiil/EnvironmentMatching
+METHOD_COMPLETE itransformer_ETTh2_336_exog_off_s2021 scalar_eiil
+METHOD itransformer_ETTh2_336_exog_off_s2021 tensor_eiil A0=68cd974a14d5cb2e4c8cf7309a3a324f0866357247aa6a7b3dd45127a68d54f1
+train 8209
+TRAIN-only tensor EIIL (8209, 336, 7); temporary gradient size 0.14 GiB
+Tensor EIIL solving (8209, 336, 7) for 100 steps
+val 2545
+test 2545
+Extracting ETTh2 train: 8209 history windows
+Extracting ETTh2 val: 2545 history windows
+Extracting ETTh2 test: 2545 history windows
+Purged TRAIN soft q MAE {'M0': 0.004719097442637766, 'M1': 0.002384674651068428, 'M2': 0.0023365756347851967, 'M3': 0.0023727099200865224, 'M5': 0.00413137945503171, 'M4': 0.0023727099200865224, 'Fusion': 0.0039821044731181586, 'M0_fit_only': 0.0026794248089498404, 'TrainPrior': 0.002328813542314127}
+Complete environment matching: /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/experiments/ETTh2/pred_336/exog_off/itransformer/seed_2021/fpem_env_matrix_20261209_tensor_eiil/EnvironmentMatching
+METHOD_COMPLETE itransformer_ETTh2_336_exog_off_s2021 tensor_eiil

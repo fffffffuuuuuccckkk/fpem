@@ -1,0 +1,27 @@
+train 7825
+val 2161
+STAGE SHARED F03 patchtst_ETTh2_720_exog_off_s2021
+F03 objective=foil_risk_variance A0_selection_val_mse=0.59486191 lr_candidates=[0.0001] epochs=30
+F03 foil_risk_variance: first optimizer step completed (logical batch 8, microbatch 8, lr=0.0001)
+F03 FOIL lr=0.0001 epoch=1 w_avg=0.8 w_var=0.2 selection_val_mse=0.61300817
+F03 FOIL lr=0.0001 epoch=2 w_avg=0.8 w_var=0.2 selection_val_mse=0.62275287
+F03 FOIL lr=0.0001 epoch=3 w_avg=0.8 w_var=0.2 selection_val_mse=0.61195166
+F03 FOIL lr=0.0001 epoch=4 w_avg=0.8 w_var=0.2 selection_val_mse=0.63138929
+F03 FOIL lr=0.0001 epoch=5 w_avg=0.8 w_var=0.2 selection_val_mse=0.61810818
+F03 FOIL lr=0.0001 epoch=6 w_avg=0.8 w_var=0.2 selection_val_mse=0.62920231
+F03 FOIL lr=0.0001 epoch=7 w_avg=0.8 w_var=0.2 selection_val_mse=0.63848225
+F03 FOIL lr=0.0001 epoch=8 w_avg=0.8 w_var=0.2 selection_val_mse=0.63096058
+F03 FOIL lr=0.0001 epoch=9 w_avg=0.8 w_var=0.2 selection_val_mse=0.63319115
+F03 FOIL lr=0.0001 epoch=10 w_avg=0.8 w_var=0.2 selection_val_mse=0.63909884
+F03 FOIL lr=0.0001 epoch=11 w_avg=0.8 w_var=0.2 selection_val_mse=0.6395413
+F03 FOIL lr=0.0001 epoch=12 w_avg=0.7 w_var=0.3 selection_val_mse=0.66938555
+F03 FOIL lr=0.0001 epoch=13 w_avg=0.7 w_var=0.3 selection_val_mse=0.66781608
+F03 early stop lr=0.0001 epoch=13
+STAGE SingleEnv R3 patchtst_ETTh2_720_exog_off_s2021
+Computing shared affine-loss TRAIN centers once: 7825 windows, 2 environments
+F03+ConfidenceR3 epoch=0 VAL MSE=0.59486191 (F03=0.59486191)
+F03+ConfidenceR3 epoch=1 VAL MSE=0.6376826 (F03=0.59486191)
+F03+ConfidenceR3 epoch=2 VAL MSE=0.65134861 (F03=0.59486191)
+F03+ConfidenceR3 epoch=3 VAL MSE=0.6470839 (F03=0.59486191)
+test 2161
+COMPLETE patchtst_ETTh2_720_exog_off_s2021 {'SingleEnv': {'f03_minus_real_f03': {'mse': 0.0, 'mae': 0.0}, 'combined_minus_real_combined': {'mse': 0.0, 'mae': 0.0}, 'r3_increment': {'mse': 0.0, 'mae': 0.0}}}

@@ -1,0 +1,48 @@
+2026-12-13T04:51:55+00:00 WAIT GPU=3 used=5129MiB dlinear_ETTh2_96
+2026-12-13T04:56:55+00:00 WAIT GPU=3 used=5129MiB dlinear_ETTh2_96
+2026-12-13T05:01:56+00:00 WAIT GPU=3 used=5123MiB dlinear_ETTh2_96
+2026-12-13T05:06:56+00:00 WAIT GPU=3 used=4955MiB dlinear_ETTh2_96
+2026-12-13T05:11:56+00:00 WAIT GPU=3 used=4955MiB dlinear_ETTh2_96
+2026-12-13T05:16:57+00:00 WAIT GPU=3 used=4955MiB dlinear_ETTh2_96
+2026-12-13T05:21:57+00:00 WAIT GPU=3 used=4955MiB dlinear_ETTh2_96
+2026-12-13T05:26:57+00:00 WAIT GPU=3 used=4955MiB dlinear_ETTh2_96
+2026-12-13T05:31:58+00:00 WAIT GPU=3 used=4955MiB dlinear_ETTh2_96
+2026-12-13T05:36:58+00:00 WAIT GPU=3 used=4955MiB dlinear_ETTh2_96
+2026-12-13T05:41:58+00:00 WAIT GPU=3 used=4955MiB dlinear_ETTh2_96
+2026-12-13T05:43:55+00:00 START GPU=3 dlinear_ETTh2_96 foil batch=32
+2026-12-13T05:44:41+00:00 DONE dlinear_ETTh2_96 foil
+2026-12-13T05:44:42+00:00 START GPU=3 dlinear_ETTh2_96 shifts batch=32
+2026-12-13T05:45:23+00:00 DONE dlinear_ETTh2_96 shifts
+2026-12-13T05:45:23+00:00 START GPU=3 dlinear_ETTm2_192 foil batch=32
+2026-12-13T05:48:13+00:00 DONE dlinear_ETTm2_192 foil
+2026-12-13T05:48:13+00:00 START GPU=3 dlinear_ETTm2_192 shifts batch=32
+2026-12-13T05:50:57+00:00 DONE dlinear_ETTm2_192 shifts
+2026-12-13T06:28:52+00:00 START GPU=3 dlinear_Weather_336 foil batch=16
+2026-12-13T06:34:58+00:00 DONE dlinear_Weather_336 foil
+2026-12-13T07:06:23+00:00 START GPU=3 dlinear_Weather_336 shifts batch=16
+2026-12-13T07:12:09+00:00 DONE dlinear_Weather_336 shifts
+2026-12-13T07:46:08+00:00 START GPU=3 itransformer_ETTm2_96 foil batch=32
+2026-12-13T07:50:46+00:00 DONE itransformer_ETTm2_96 foil
+2026-12-13T08:00:36+00:00 START GPU=3 itransformer_ETTm2_96 shifts batch=32
+2026-12-13T08:04:34+00:00 DONE itransformer_ETTm2_96 shifts
+2026-12-13T08:21:49+00:00 START GPU=3 dlinear_Electricity_720 foil batch=4
+2026-12-13T08:39:59+00:00 DONE dlinear_Electricity_720 foil
+2026-12-13T08:45:06+00:00 START GPU=3 dlinear_Electricity_720 shifts batch=4
+2026-12-13T08:58:37+00:00 DONE dlinear_Electricity_720 shifts
+2026-12-13T09:02:19+00:00 START GPU=3 itransformer_Weather_720 foil batch=16
+2026-12-13T09:11:57+00:00 DONE itransformer_Weather_720 foil
+2026-12-13T09:13:27+00:00 START GPU=3 itransformer_Weather_720 shifts batch=16
+2026-12-13T09:21:34+00:00 DONE itransformer_Weather_720 shifts
+2026-12-13T09:24:09+00:00 START GPU=3 itransformer_Solar_336 foil batch=16
+2026-12-13T09:43:18+00:00 DONE itransformer_Solar_336 foil
+2026-12-13T09:44:23+00:00 START GPU=3 itransformer_Solar_336 shifts batch=16
+2026-12-13T09:55:34+00:00 DONE itransformer_Solar_336 shifts
+2026-12-13T09:57:04+00:00 START GPU=3 itransformer_Electricity_192 foil batch=4
+2026-12-13T10:19:46+00:00 DONE itransformer_Electricity_192 foil
+2026-12-13T10:21:13+00:00 START GPU=3 itransformer_Electricity_192 shifts batch=4
+2026-12-13T10:39:08+00:00 DONE itransformer_Electricity_192 shifts
+2026-12-13T10:39:36+00:00 START GPU=3 itransformer_Traffic_336 foil batch=4
+2026-12-13T11:10:42+00:00 DONE itransformer_Traffic_336 foil
+2026-12-13T11:10:42+00:00 START GPU=3 itransformer_Traffic_336 shifts batch=4
+2026-12-13T11:32:49+00:00 DONE itransformer_Traffic_336 shifts
+2026-12-13T11:32:49+00:00 QUEUE_END GPU=3

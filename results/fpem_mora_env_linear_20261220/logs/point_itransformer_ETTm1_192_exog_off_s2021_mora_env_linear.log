@@ -1,0 +1,12 @@
+train 34273
+val 11329
+replaying coarse OOF adam_coordinates 1
+replaying coarse OOF adam_coordinates 2
+replaying coarse OOF adam_coordinates 3
+replaying coarse OOF adam_coordinates 4
+environment loss arm preconditioned_mse lambda 0.01
+environment loss arm preconditioned_env_only lambda 0.01
+environment loss arm preconditioned_shrink_only lambda 0.01
+environment loss arm preconditioned_env_and_shrink lambda 0.01
+test 11329
+COMPLETE itransformer_ETTm1_192_exog_off_s2021 mora {'mae': 0.37058055438053067, 'mse': 0.3479768854408554, 'rows': 11329}

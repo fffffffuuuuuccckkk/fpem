@@ -1,0 +1,29 @@
+A0 ExchangeRate_720_exog_on_itransformer_seed_2021 epoch 1 through at most 10, lr=0.0005 batch=32 exog=True
+train 4496
+val 41
+test 798
+	iters: 100, epoch: 1 | loss: 0.7671225
+	speed: 0.0281s/iter; left time: 36.7971s
+Epoch: 1 cost time: 3.7761197090148926
+Epoch: 1, Steps: 141 | Train Loss: 0.8272352 Vali Loss: 1.0719948 Test Loss: 0.8481390
+Validation loss decreased (inf --> 1.071995).  Saving model ...
+Updating learning rate to 0.0005
+	iters: 100, epoch: 2 | loss: 0.8346100
+	speed: 0.0348s/iter; left time: 40.6761s
+Epoch: 2 cost time: 3.1217710971832275
+Epoch: 2, Steps: 141 | Train Loss: 0.8104916 Vali Loss: 1.2324439 Test Loss: 0.8370463
+EarlyStopping counter: 1 out of 3
+Updating learning rate to 0.00025
+	iters: 100, epoch: 3 | loss: 0.8587154
+	speed: 0.0331s/iter; left time: 34.0760s
+Epoch: 3 cost time: 3.230591297149658
+Epoch: 3, Steps: 141 | Train Loss: 0.8056244 Vali Loss: 1.2388845 Test Loss: 0.8067245
+EarlyStopping counter: 2 out of 3
+Updating learning rate to 0.000125
+	iters: 100, epoch: 4 | loss: 0.7766862
+	speed: 0.0343s/iter; left time: 30.4383s
+Epoch: 4 cost time: 3.152324676513672
+Epoch: 4, Steps: 141 | Train Loss: 0.7674576 Vali Loss: 1.2855987 Test Loss: 0.9104996
+EarlyStopping counter: 3 out of 3
+Early stopping
+PUBLISHED /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/A0/ExchangeRate/pred_720/exog_on/itransformer/seed_2021/fpem_a0_tslib10_20261208/checkpoint.pt 58afda1a6bb0a6332177dec3f61d3df3347198fe8aa5f105d9144274e3e229cb

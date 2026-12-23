@@ -1,0 +1,23 @@
+METHOD patchtst_ETTh1_192_exog_off_s2021 scalar_eiil A0=44b0ba40d4e681c8c5da9946bce77907de72ce5041a7a9bd1619b90e25532bcf
+train 8353
+TRAIN-only EIIL: streaming 8353 windows from /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/A0/ETTh1/pred_192/exog_off/patchtst/seed_2021/fpem_a0_tslib10_20261208/checkpoint.pt
+val 2689
+test 2689
+Extracting ETTh1 train: 8353 history windows
+Extracting ETTh1 val: 2689 history windows
+Extracting ETTh1 test: 2689 history windows
+Purged TRAIN soft q MAE {'M0': 0.32111001122691785, 'M1': 0.5024576585681226, 'M2': 0.5056037628783343, 'M3': 0.5145062785507897, 'M5': 0.450362521216927, 'M4': 0.5145062785507897, 'Fusion': 0.3927959952220556, 'M0_fit_only': 0.4634763731798651, 'TrainPrior': 0.4890137366692204}
+Complete environment matching: /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/experiments/ETTh1/pred_192/exog_off/patchtst/seed_2021/fpem_env_matrix_20261209_scalar_eiil/EnvironmentMatching
+METHOD_COMPLETE patchtst_ETTh1_192_exog_off_s2021 scalar_eiil
+METHOD patchtst_ETTh1_192_exog_off_s2021 tensor_eiil A0=44b0ba40d4e681c8c5da9946bce77907de72ce5041a7a9bd1619b90e25532bcf
+train 8353
+TRAIN-only tensor EIIL (8353, 192, 7); temporary gradient size 0.08 GiB
+Tensor EIIL solving (8353, 192, 7) for 100 steps
+val 2689
+test 2689
+Extracting ETTh1 train: 8353 history windows
+Extracting ETTh1 val: 2689 history windows
+Extracting ETTh1 test: 2689 history windows
+Purged TRAIN soft q MAE {'M0': 0.0029089206215963197, 'M1': 0.0023259584866120687, 'M2': 0.0022976206622668987, 'M3': 0.002321637643578776, 'M5': 0.002391097313458289, 'M4': 0.002321637643578776, 'Fusion': 0.0025223301780363475, 'M0_fit_only': 0.0025729618039842693, 'TrainPrior': 0.0022929360245872274}
+Complete environment matching: /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/experiments/ETTh1/pred_192/exog_off/patchtst/seed_2021/fpem_env_matrix_20261209_tensor_eiil/EnvironmentMatching
+METHOD_COMPLETE patchtst_ETTh1_192_exog_off_s2021 tensor_eiil

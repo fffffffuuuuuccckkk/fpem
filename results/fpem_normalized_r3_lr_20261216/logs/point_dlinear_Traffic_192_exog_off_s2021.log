@@ -1,0 +1,6 @@
+train 11993
+val 1565
+R3 SEARCH lr=0.0001 dlinear_Traffic_192_exog_off_s2021
+F03+PairwiseR3 epoch=0 VAL MSE=0.49301019 (anchor=0.49301019)
+F03+PairwiseR3 TRAIN epoch=1 {'loss_total': 0.15982201179312594, 'loss_env_fit': 0.15979961474524482, 'loss_shrink': 2.2396965487425272e-05, 'delta_mean_norm': 15.777029324858141, 'environment_soft_mass': [4557.888551235199, 7435.111458778381], 'environment_pairwise_mass_mean': 0.013865184942942976}
+F03+PairwiseR3 epoch=1 VAL MSE=0.49310397 (anchor=0.49301019)

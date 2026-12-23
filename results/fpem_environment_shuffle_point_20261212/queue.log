@@ -1,0 +1,12 @@
+START dlinear_ETTh2_192_exog_off_s2021 gpu=3 pid=2462 attempt=1
+START dlinear_ETTh2_336_exog_off_s2021 gpu=2 pid=2463 attempt=1
+START dlinear_ETTh2_720_exog_off_s2021 gpu=1 pid=2464 attempt=1
+START patchtst_ETTh1_720_exog_off_s2021 gpu=0 pid=2465 attempt=1
+COMPLETE dlinear_ETTh2_720_exog_off_s2021 gpu=1 exit=0
+START patchtst_Solar_192_exog_on_s2021 gpu=1 pid=4212 attempt=1
+COMPLETE dlinear_ETTh2_336_exog_off_s2021 gpu=2 exit=0
+START patchtst_Solar_96_exog_on_s2021 gpu=2 pid=4255 attempt=1
+COMPLETE dlinear_ETTh2_192_exog_off_s2021 gpu=3 exit=0
+START patchtst_Solar_720_exog_on_s2021 gpu=3 pid=5383 attempt=1
+COMPLETE patchtst_ETTh1_720_exog_off_s2021 gpu=0 exit=0
+START patchtst_Traffic_720_exog_off_s2021 gpu=0 pid=15140 attempt=1

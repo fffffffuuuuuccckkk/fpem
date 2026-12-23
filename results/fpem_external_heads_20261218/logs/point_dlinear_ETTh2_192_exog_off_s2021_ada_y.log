@@ -1,0 +1,12 @@
+train 8353
+val 2689
+PostProcessingNet delta: 0.1
+Ada-Y epoch=1 VAL MSE=0.30334498
+Updating learning rate to 0.0001
+Ada-Y epoch=2 VAL MSE=0.30568381
+Updating learning rate to 5e-05
+Ada-Y epoch=3 VAL MSE=0.30449577
+Updating learning rate to 2.5e-05
+Ada-Y epoch=4 VAL MSE=0.30508393
+test 2689
+COMPLETE dlinear_ETTh2_192_exog_off_s2021 ada_y {'base': {'mse': 0.38831272412726625, 'mae': 0.410030464384823, 'rows': 2689}, 'candidate': {'mse': 0.44473217673028426, 'mae': 0.456550604427166, 'rows': 2689}, 'selected': {'mse': 0.38831272412726625, 'mae': 0.410030464384823, 'rows': 2689}}

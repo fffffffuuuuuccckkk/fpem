@@ -1,0 +1,10 @@
+train 7825
+val 2161
+fitting channel-wise Ridge coarse forecast
+replaying coarse OOF ridge 1
+replaying coarse OOF ridge 2
+replaying coarse OOF ridge 3
+replaying coarse OOF ridge 4
+environment loss arm preconditioned_mae_shrink_only lambda 0.01
+test 2161
+COMPLETE patchtst_ETTh2_720_exog_off_s2021 mora {'rows': 2161, 'mae': 0.4452298148290824, 'mse': 0.4212726831782278}

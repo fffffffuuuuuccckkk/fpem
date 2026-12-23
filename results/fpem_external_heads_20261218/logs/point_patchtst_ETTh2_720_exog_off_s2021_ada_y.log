@@ -1,0 +1,16 @@
+train 7825
+val 2161
+PostProcessingNet delta: 0.1
+Ada-Y epoch=1 VAL MSE=0.62831490
+Updating learning rate to 0.0001
+Ada-Y epoch=2 VAL MSE=0.62794266
+Updating learning rate to 5e-05
+Ada-Y epoch=3 VAL MSE=0.62792165
+Updating learning rate to 2.5e-05
+Ada-Y epoch=4 VAL MSE=0.62843417
+Updating learning rate to 1.25e-05
+Ada-Y epoch=5 VAL MSE=0.62819122
+Updating learning rate to 6.25e-06
+Ada-Y epoch=6 VAL MSE=0.62835703
+test 2161
+COMPLETE patchtst_ETTh2_720_exog_off_s2021 ada_y {'base': {'mse': 0.4232358994137808, 'mae': 0.44421491118115586, 'rows': 2161}, 'candidate': {'mse': 0.44459734768363424, 'mae': 0.4684911477532119, 'rows': 2161}, 'selected': {'mse': 0.4232358994137808, 'mae': 0.44421491118115586, 'rows': 2161}}

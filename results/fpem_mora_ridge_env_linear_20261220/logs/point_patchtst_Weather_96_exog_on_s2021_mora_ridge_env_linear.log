@@ -1,0 +1,12 @@
+train 36696
+val 5175
+replaying coarse OOF ridge 1
+replaying coarse OOF ridge 2
+replaying coarse OOF ridge 3
+replaying coarse OOF ridge 4
+environment loss arm preconditioned_mse lambda 0.01
+environment loss arm preconditioned_env_only lambda 0.01
+environment loss arm preconditioned_shrink_only lambda 0.01
+environment loss arm preconditioned_env_and_shrink lambda 0.01
+test 10444
+COMPLETE patchtst_Weather_96_exog_on_s2021 mora {'mae': 0.2012709239236676, 'mse': 0.1492503401156884, 'rows': 10444}

@@ -1,0 +1,30 @@
+train 36072
+Environment artifact: /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/environments/Weather/pred_720/exog_on/itransformer/seed_2021/c0d104308d80ffd82b06009446d9db1a3120f9bf6977d366a9677ef183680194
+val 4551
+F03 objective=irmv1 A0_selection_val_mse=0.79056154 lr_candidates=[0.0001] epochs=30
+F03 irmv1: first optimizer step completed (logical batch 8, microbatch 8, lr=0.0001)
+F03 IRMv1 lambda=1 lr=0.0001 epoch=1 selection_val_mse=0.81602613
+F03 IRMv1 lambda=1 lr=0.0001 epoch=2 selection_val_mse=0.83984062
+F03 IRMv1 lambda=1 lr=0.0001 epoch=3 selection_val_mse=0.82294975
+F03 IRMv1 lambda=1 lr=0.0001 epoch=4 selection_val_mse=0.81525838
+F03 IRMv1 lambda=1 lr=0.0001 epoch=5 selection_val_mse=0.83177629
+F03 IRMv1 lambda=1 lr=0.0001 epoch=6 selection_val_mse=0.81756912
+F03 IRMv1 lambda=1 lr=0.0001 epoch=7 selection_val_mse=0.83015193
+F03 IRMv1 lambda=1 lr=0.0001 epoch=8 selection_val_mse=0.82132
+F03 IRMv1 lambda=1 lr=0.0001 epoch=9 selection_val_mse=0.81804233
+F03 IRMv1 lambda=1 lr=0.0001 epoch=10 selection_val_mse=0.82781998
+F03 IRMv1 lambda=1 lr=0.0001 epoch=11 selection_val_mse=0.81104699
+F03 IRMv1 lambda=1 lr=0.0001 epoch=12 selection_val_mse=0.81584481
+F03 IRMv1 lambda=1 lr=0.0001 epoch=13 selection_val_mse=0.81794005
+F03 IRMv1 lambda=1 lr=0.0001 epoch=14 selection_val_mse=0.81457675
+F03 IRMv1 lambda=1 lr=0.0001 epoch=15 selection_val_mse=0.82445561
+F03 IRMv1 lambda=1 lr=0.0001 epoch=16 selection_val_mse=0.82191663
+F03 IRMv1 lambda=1 lr=0.0001 epoch=17 selection_val_mse=0.82549231
+F03 IRMv1 lambda=1 lr=0.0001 epoch=18 selection_val_mse=0.81462345
+F03 IRMv1 lambda=1 lr=0.0001 epoch=19 selection_val_mse=0.8178671
+F03 IRMv1 lambda=1 lr=0.0001 epoch=20 selection_val_mse=0.81797473
+F03 IRMv1 lambda=1 lr=0.0001 epoch=21 selection_val_mse=0.82310881
+F03 early stop lr=0.0001 epoch=21
+val 4551
+test 9820
+F03 complete: /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/experiments/Weather/pred_720/exog_on/itransformer/seed_2021/fpem_full_invariance_irmv1_foil_20261209_irmv1_mb8

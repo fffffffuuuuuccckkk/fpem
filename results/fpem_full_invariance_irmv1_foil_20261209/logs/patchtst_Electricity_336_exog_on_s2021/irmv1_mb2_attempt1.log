@@ -1,0 +1,38 @@
+train 17981
+Environment artifact: /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/environments/Electricity/pred_336/exog_on/patchtst/seed_2021/459efc9257ad9b3865e3413303b067b68c98bc93426eadd875d03d46db907428
+val 2297
+F03 objective=irmv1 A0_selection_val_mse=0.17167085 lr_candidates=[0.0001] epochs=30
+F03 irmv1: first optimizer step completed (logical batch 8, microbatch 2, lr=0.0001)
+F03 IRMv1 lambda=1 lr=0.0001 epoch=1 selection_val_mse=0.17713075
+F03 IRMv1 lambda=1 lr=0.0001 epoch=2 selection_val_mse=0.17324442
+F03 IRMv1 lambda=1 lr=0.0001 epoch=3 selection_val_mse=0.17407463
+F03 IRMv1 lambda=1 lr=0.0001 epoch=4 selection_val_mse=0.17498251
+F03 IRMv1 lambda=1 lr=0.0001 epoch=5 selection_val_mse=0.17581074
+F03 IRMv1 lambda=1 lr=0.0001 epoch=6 selection_val_mse=0.16953976
+F03 IRMv1 lambda=1 lr=0.0001 epoch=7 selection_val_mse=0.17109229
+F03 IRMv1 lambda=1 lr=0.0001 epoch=8 selection_val_mse=0.16914662
+F03 IRMv1 lambda=1 lr=0.0001 epoch=9 selection_val_mse=0.17966041
+F03 IRMv1 lambda=1 lr=0.0001 epoch=10 selection_val_mse=0.17393351
+F03 IRMv1 lambda=1 lr=0.0001 epoch=11 selection_val_mse=0.1704444
+F03 IRMv1 lambda=1 lr=0.0001 epoch=12 selection_val_mse=0.16718712
+F03 IRMv1 lambda=1 lr=0.0001 epoch=13 selection_val_mse=0.16903466
+F03 IRMv1 lambda=1 lr=0.0001 epoch=14 selection_val_mse=0.169623
+F03 IRMv1 lambda=1 lr=0.0001 epoch=15 selection_val_mse=0.16809967
+F03 IRMv1 lambda=1 lr=0.0001 epoch=16 selection_val_mse=0.17159275
+F03 IRMv1 lambda=1 lr=0.0001 epoch=17 selection_val_mse=0.16769847
+F03 IRMv1 lambda=1 lr=0.0001 epoch=18 selection_val_mse=0.16524063
+F03 IRMv1 lambda=1 lr=0.0001 epoch=19 selection_val_mse=0.16599138
+F03 IRMv1 lambda=1 lr=0.0001 epoch=20 selection_val_mse=0.16860748
+F03 IRMv1 lambda=1 lr=0.0001 epoch=21 selection_val_mse=0.16529927
+F03 IRMv1 lambda=1 lr=0.0001 epoch=22 selection_val_mse=0.16747228
+F03 IRMv1 lambda=1 lr=0.0001 epoch=23 selection_val_mse=0.16549431
+F03 IRMv1 lambda=1 lr=0.0001 epoch=24 selection_val_mse=0.16453979
+F03 IRMv1 lambda=1 lr=0.0001 epoch=25 selection_val_mse=0.1653715
+F03 IRMv1 lambda=1 lr=0.0001 epoch=26 selection_val_mse=0.16491282
+F03 IRMv1 lambda=1 lr=0.0001 epoch=27 selection_val_mse=0.16341476
+F03 IRMv1 lambda=1 lr=0.0001 epoch=28 selection_val_mse=0.16630766
+F03 IRMv1 lambda=1 lr=0.0001 epoch=29 selection_val_mse=0.16475633
+F03 IRMv1 lambda=1 lr=0.0001 epoch=30 selection_val_mse=0.16407606
+val 2297
+test 4925
+F03 complete: /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/experiments/Electricity/pred_336/exog_on/patchtst/seed_2021/fpem_full_invariance_irmv1_foil_20261209_irmv1_mb2

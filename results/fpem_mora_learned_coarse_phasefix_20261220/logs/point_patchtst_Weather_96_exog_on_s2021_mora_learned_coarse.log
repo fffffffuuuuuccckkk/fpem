@@ -1,0 +1,28 @@
+train 36696
+val 5175
+segment ridge coarse OOF fold 1
+segment ridge coarse OOF fold 2
+segment ridge coarse OOF fold 3
+segment ridge coarse OOF fold 4
+segment ridge mora full-horizon residual fitting
+segment ridge adam full-horizon residual fitting
+segment adam coarse OOF fold 1
+segment adam coarse OOF fold 2
+segment adam coarse OOF fold 3
+segment adam coarse OOF fold 4
+segment adam mora full-horizon residual fitting
+segment adam adam full-horizon residual fitting
+global ridge coarse OOF fold 1
+global ridge coarse OOF fold 2
+global ridge coarse OOF fold 3
+global ridge coarse OOF fold 4
+global ridge mora full-horizon residual fitting
+global ridge adam full-horizon residual fitting
+global adam coarse OOF fold 1
+global adam coarse OOF fold 2
+global adam coarse OOF fold 3
+global adam coarse OOF fold 4
+global adam mora full-horizon residual fitting
+global adam adam full-horizon residual fitting
+test 10444
+COMPLETE patchtst_Weather_96_exog_on_s2021 mora {'mae': 0.2012709239236676, 'mse': 0.1492503401156884, 'rows': 10444}

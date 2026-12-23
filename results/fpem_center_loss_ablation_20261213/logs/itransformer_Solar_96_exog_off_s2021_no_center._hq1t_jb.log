@@ -1,0 +1,10 @@
+train 36601
+val 5161
+Computing shared affine-loss TRAIN centers once: 36601 windows, 2 environments
+Confidence R3 epoch=0 VAL MSE=0.15764777 (F03=0.15764777)
+Confidence R3 epoch=1 VAL MSE=0.1462503 (F03=0.15764777)
+Confidence R3 epoch=2 VAL MSE=0.14664071 (F03=0.15764777)
+Confidence R3 epoch=3 VAL MSE=0.14629505 (F03=0.15764777)
+Confidence R3 epoch=4 VAL MSE=0.14647319 (F03=0.15764777)
+test 10417
+Confidence R3 complete: /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/experiments/Solar/pred_96/exog_off/itransformer/seed_2021/fpem_center_loss_ablation_20261213/F03+ConfidenceR3; TEST MSE 0.200394 -> 0.192885

@@ -1,0 +1,17 @@
+train 8353
+val 2689
+estimating training confidence with earlier, non-overlapping historical windows
+KNN TRAIN diagnostics {'neighbors': 32, 'tau': 0.9868530035018921, 'supported_windows': 697, 'zero_support_fraction': 0.0, 'future_spread': 'weighted_variance_of_quarter_mean_changes', 'shrink_scale': 'correction_divided_by_train_residual_std_without_centering'}
+replaying coarse OOF ridge 1
+replaying coarse OOF ridge 2
+replaying coarse OOF ridge 3
+replaying coarse OOF ridge 4
+R3 loss trial 1 {'trial': 1, 'fit_squared': False, 'shrink_squared': True, 'shrink_weight': 1.0, 'l2': 0.01, 'val': {'rows': 2689, 'mse': 0.27956511621144614, 'mae': 0.36170037319139264}, 'reused_val': True, 'seconds': 6.742100231349468e-05}
+R3 loss trial 2 {'trial': 2, 'fit_squared': True, 'shrink_squared': True, 'shrink_weight': 1.0, 'l2': 0.01, 'val': {'rows': 2689, 'mse': 0.2795146792684793, 'mae': 0.3616704805392373}, 'reused_val': True, 'seconds': 2.4075998226180673e-05}
+R3 loss trial 3 {'trial': 3, 'fit_squared': True, 'shrink_squared': False, 'shrink_weight': 1.0, 'l2': 0.01, 'val': {'rows': 2689, 'mse': 0.2796347095429318, 'mae': 0.3617557703379238}, 'reused_val': True, 'seconds': 1.180500112241134e-05}
+R3 loss trial 4 {'trial': 4, 'fit_squared': True, 'shrink_squared': True, 'shrink_weight': 1.0, 'l2': 0.0, 'val': {'rows': 2689, 'mse': 0.2794682528149118, 'mae': 0.3616442965345182}, 'reused_val': True, 'seconds': 1.2010998034384102e-05}
+R3 loss trial 5 {'trial': 5, 'fit_squared': True, 'shrink_squared': True, 'shrink_weight': 0.0, 'l2': 0.0, 'val': {'rows': 2689, 'mse': 0.27939538649513823, 'mae': 0.36163406306311424}, 'reused_val': True, 'seconds': 1.2792996130883694e-05}
+R3 loss trial 6 {'trial': 6, 'fit_squared': True, 'shrink_squared': True, 'shrink_weight': 0.3, 'l2': 0.0, 'val': {'rows': 2689, 'mse': 0.27937081994344326, 'mae': 0.36159097467041157}, 'reused_val': True, 'seconds': 1.92299994523637e-05}
+R3 loss trial 7 {'trial': 7, 'fit_squared': True, 'shrink_squared': True, 'shrink_weight': 0.1, 'l2': 0.0, 'val': {'rows': 2689, 'mse': 0.2793463426205301, 'mae': 0.3615880652757699}, 'reused_val': True, 'seconds': 1.7680002201814204e-05}
+test 2689
+COMPLETE dlinear_ETTh2_192_exog_off_s2021 mora {'rows': 2689, 'mae': 0.40991148801561, 'mse': 0.38821670221009286}

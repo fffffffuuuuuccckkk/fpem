@@ -1,0 +1,21 @@
+train 36505
+val 5065
+R3 lr=0.0005 epoch=1 val_mse=0.176755389
+R3 lr=0.0005 epoch=2 val_mse=0.183359671
+R3 lr=0.0005 epoch=3 val_mse=0.178230487
+R3 lr=0.0001 epoch=1 val_mse=0.174707071
+R3 lr=0.0001 epoch=2 val_mse=0.17934967
+R3 lr=0.0001 epoch=3 val_mse=0.176981016
+R3 lr=0.0001 epoch=4 val_mse=0.178023651
+R3 lr=0.0003 epoch=1 val_mse=0.176696874
+R3 lr=0.0003 epoch=2 val_mse=0.182528173
+R3 lr=0.0003 epoch=3 val_mse=0.1783017
+R3 lr=0.001 epoch=1 val_mse=0.175168487
+R3 lr=0.001 epoch=2 val_mse=0.184308595
+R3 lr=0.001 epoch=3 val_mse=0.178116809
+R3 lr=0.003 epoch=1 val_mse=0.170657729
+R3 lr=0.003 epoch=2 val_mse=0.18711682
+R3 lr=0.003 epoch=3 val_mse=0.178925967
+R3 lr=0.003 epoch=4 val_mse=0.173564583
+test 10321
+COMPLETE itransformer_Solar_192_exog_off_s2021 {'mse': 0.24569924045962074, 'mae': 0.2629566757158476, 'rows': 10321}

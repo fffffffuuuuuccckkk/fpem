@@ -1,0 +1,19 @@
+train 36696
+val 5175
+level_change ridge coarse OOF fold 1
+level_change ridge coarse OOF fold 2
+level_change ridge coarse OOF fold 3
+level_change ridge coarse OOF fold 4
+level_change ridge mora full-horizon residual fitting
+level_change adam_coordinates coarse OOF fold 1
+level_change adam_coordinates coarse OOF fold 2
+level_change adam_coordinates coarse OOF fold 3
+level_change adam_coordinates coarse OOF fold 4
+level_change adam_coordinates mora full-horizon residual fitting
+level_change adam_reconstructed coarse OOF fold 1
+level_change adam_reconstructed coarse OOF fold 2
+level_change adam_reconstructed coarse OOF fold 3
+level_change adam_reconstructed coarse OOF fold 4
+level_change adam_reconstructed mora full-horizon residual fitting
+test 10444
+COMPLETE patchtst_Weather_96_exog_on_s2021 mora {'mae': 0.2012709239236676, 'mse': 0.1492503401156884, 'rows': 10444}

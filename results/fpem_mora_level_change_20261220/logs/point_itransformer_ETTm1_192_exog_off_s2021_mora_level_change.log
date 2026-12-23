@@ -1,0 +1,19 @@
+train 34273
+val 11329
+level_change ridge coarse OOF fold 1
+level_change ridge coarse OOF fold 2
+level_change ridge coarse OOF fold 3
+level_change ridge coarse OOF fold 4
+level_change ridge mora full-horizon residual fitting
+level_change adam_coordinates coarse OOF fold 1
+level_change adam_coordinates coarse OOF fold 2
+level_change adam_coordinates coarse OOF fold 3
+level_change adam_coordinates coarse OOF fold 4
+level_change adam_coordinates mora full-horizon residual fitting
+level_change adam_reconstructed coarse OOF fold 1
+level_change adam_reconstructed coarse OOF fold 2
+level_change adam_reconstructed coarse OOF fold 3
+level_change adam_reconstructed coarse OOF fold 4
+level_change adam_reconstructed mora full-horizon residual fitting
+test 11329
+COMPLETE itransformer_ETTm1_192_exog_off_s2021 mora {'mae': 0.37058055438053067, 'mse': 0.3479768854408554, 'rows': 11329}

@@ -1,0 +1,29 @@
+train 34273
+val 11329
+STAGE SHARED F03 dlinear_ETTm1_192_exog_off_s2021
+F03 objective=foil_risk_variance A0_selection_val_mse=0.50919799 lr_candidates=[0.0001] epochs=30
+F03 foil_risk_variance: first optimizer step completed (logical batch 32, microbatch 32, lr=0.0001)
+F03 FOIL lr=0.0001 epoch=1 w_avg=0.8 w_var=0.2 selection_val_mse=0.50857389
+F03 FOIL lr=0.0001 epoch=2 w_avg=0.8 w_var=0.2 selection_val_mse=0.50827624
+F03 FOIL lr=0.0001 epoch=3 w_avg=0.8 w_var=0.2 selection_val_mse=0.50732391
+F03 FOIL lr=0.0001 epoch=4 w_avg=0.8 w_var=0.2 selection_val_mse=0.5098735
+F03 FOIL lr=0.0001 epoch=5 w_avg=0.8 w_var=0.2 selection_val_mse=0.50678493
+F03 FOIL lr=0.0001 epoch=6 w_avg=0.8 w_var=0.2 selection_val_mse=0.50998629
+F03 FOIL lr=0.0001 epoch=7 w_avg=0.8 w_var=0.2 selection_val_mse=0.50726264
+F03 FOIL lr=0.0001 epoch=8 w_avg=0.8 w_var=0.2 selection_val_mse=0.50995396
+F03 FOIL lr=0.0001 epoch=9 w_avg=0.8 w_var=0.2 selection_val_mse=0.50911044
+F03 FOIL lr=0.0001 epoch=10 w_avg=0.8 w_var=0.2 selection_val_mse=0.5079628
+F03 FOIL lr=0.0001 epoch=11 w_avg=0.8 w_var=0.2 selection_val_mse=0.51069563
+F03 FOIL lr=0.0001 epoch=12 w_avg=0.7 w_var=0.3 selection_val_mse=0.51066594
+F03 FOIL lr=0.0001 epoch=13 w_avg=0.7 w_var=0.3 selection_val_mse=0.51086817
+F03 FOIL lr=0.0001 epoch=14 w_avg=0.7 w_var=0.3 selection_val_mse=0.50892768
+F03 FOIL lr=0.0001 epoch=15 w_avg=0.7 w_var=0.3 selection_val_mse=0.51023151
+F03 early stop lr=0.0001 epoch=15
+STAGE SingleEnv R3 dlinear_ETTm1_192_exog_off_s2021
+Computing shared affine-loss TRAIN centers once: 34273 windows, 2 environments
+F03+ConfidenceR3 epoch=0 VAL MSE=0.50567966 (F03=0.50567966)
+F03+ConfidenceR3 epoch=1 VAL MSE=0.51052039 (F03=0.50567966)
+F03+ConfidenceR3 epoch=2 VAL MSE=0.51079948 (F03=0.50567966)
+F03+ConfidenceR3 epoch=3 VAL MSE=0.51096937 (F03=0.50567966)
+test 11329
+COMPLETE dlinear_ETTm1_192_exog_off_s2021 {'SingleEnv': {'f03_minus_real_f03': {'mse': -8.364456695719724e-06, 'mae': -1.313688311765926e-05}, 'combined_minus_real_combined': {'mse': -8.364456695719724e-06, 'mae': -1.313688311765926e-05}, 'r3_increment': {'mse': 0.0, 'mae': 0.0}}}

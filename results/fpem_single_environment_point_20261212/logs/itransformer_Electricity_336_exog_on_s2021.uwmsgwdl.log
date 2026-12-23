@@ -1,0 +1,46 @@
+train 17981
+val 2297
+STAGE SHARED F03 itransformer_Electricity_336_exog_on_s2021
+F03 objective=foil_risk_variance A0_selection_val_mse=0.15997215 lr_candidates=[0.0001] epochs=30
+F03 foil_risk_variance: first optimizer step completed (logical batch 8, microbatch 2, lr=0.0001)
+F03 FOIL lr=0.0001 epoch=1 w_avg=0.8 w_var=0.2 selection_val_mse=0.16044792
+F03 FOIL lr=0.0001 epoch=2 w_avg=0.8 w_var=0.2 selection_val_mse=0.15699083
+F03 FOIL lr=0.0001 epoch=3 w_avg=0.8 w_var=0.2 selection_val_mse=0.15782318
+F03 FOIL lr=0.0001 epoch=4 w_avg=0.8 w_var=0.2 selection_val_mse=0.15649791
+F03 FOIL lr=0.0001 epoch=5 w_avg=0.8 w_var=0.2 selection_val_mse=0.15834353
+F03 FOIL lr=0.0001 epoch=6 w_avg=0.8 w_var=0.2 selection_val_mse=0.15673424
+F03 FOIL lr=0.0001 epoch=7 w_avg=0.8 w_var=0.2 selection_val_mse=0.15704903
+F03 FOIL lr=0.0001 epoch=8 w_avg=0.8 w_var=0.2 selection_val_mse=0.15679919
+F03 FOIL lr=0.0001 epoch=9 w_avg=0.8 w_var=0.2 selection_val_mse=0.15743614
+F03 FOIL lr=0.0001 epoch=10 w_avg=0.8 w_var=0.2 selection_val_mse=0.15729071
+F03 FOIL lr=0.0001 epoch=11 w_avg=0.8 w_var=0.2 selection_val_mse=0.15532699
+F03 FOIL lr=0.0001 epoch=12 w_avg=0.7 w_var=0.3 selection_val_mse=0.1579351
+F03 FOIL lr=0.0001 epoch=13 w_avg=0.7 w_var=0.3 selection_val_mse=0.15691385
+F03 FOIL lr=0.0001 epoch=14 w_avg=0.7 w_var=0.3 selection_val_mse=0.15672071
+F03 FOIL lr=0.0001 epoch=15 w_avg=0.7 w_var=0.3 selection_val_mse=0.15540305
+F03 FOIL lr=0.0001 epoch=16 w_avg=0.7 w_var=0.3 selection_val_mse=0.15635571
+F03 FOIL lr=0.0001 epoch=17 w_avg=0.7 w_var=0.3 selection_val_mse=0.15548637
+F03 FOIL lr=0.0001 epoch=18 w_avg=0.7 w_var=0.3 selection_val_mse=0.15650076
+F03 FOIL lr=0.0001 epoch=19 w_avg=0.7 w_var=0.3 selection_val_mse=0.15613266
+F03 FOIL lr=0.0001 epoch=20 w_avg=0.7 w_var=0.3 selection_val_mse=0.15510784
+F03 FOIL lr=0.0001 epoch=21 w_avg=0.7 w_var=0.3 selection_val_mse=0.15555051
+F03 FOIL lr=0.0001 epoch=22 w_avg=0.7 w_var=0.3 selection_val_mse=0.15635653
+F03 FOIL lr=0.0001 epoch=23 w_avg=0.7 w_var=0.3 selection_val_mse=0.1553088
+F03 FOIL lr=0.0001 epoch=24 w_avg=0.7 w_var=0.3 selection_val_mse=0.15487672
+F03 FOIL lr=0.0001 epoch=25 w_avg=0.7 w_var=0.3 selection_val_mse=0.15562211
+F03 FOIL lr=0.0001 epoch=26 w_avg=0.7 w_var=0.3 selection_val_mse=0.15552157
+F03 FOIL lr=0.0001 epoch=27 w_avg=0.7 w_var=0.3 selection_val_mse=0.15597601
+F03 FOIL lr=0.0001 epoch=28 w_avg=0.7 w_var=0.3 selection_val_mse=0.15511751
+F03 FOIL lr=0.0001 epoch=29 w_avg=0.7 w_var=0.3 selection_val_mse=0.15482
+F03 FOIL lr=0.0001 epoch=30 w_avg=0.7 w_var=0.3 selection_val_mse=0.15463956
+STAGE SingleEnv R3 itransformer_Electricity_336_exog_on_s2021
+Computing shared affine-loss TRAIN centers once: 17981 windows, 2 environments
+F03+ConfidenceR3 epoch=0 VAL MSE=0.15463956 (F03=0.15463956)
+F03+ConfidenceR3 epoch=1 VAL MSE=0.14959703 (F03=0.15463956)
+F03+ConfidenceR3 epoch=2 VAL MSE=0.14923834 (F03=0.15463956)
+F03+ConfidenceR3 epoch=3 VAL MSE=0.14965724 (F03=0.15463956)
+F03+ConfidenceR3 epoch=4 VAL MSE=0.14926033 (F03=0.15463956)
+F03+ConfidenceR3 epoch=5 VAL MSE=0.14884017 (F03=0.15463956)
+F03+ConfidenceR3 epoch=6 VAL MSE=0.14890981 (F03=0.15463956)
+test 4925
+COMPLETE itransformer_Electricity_336_exog_on_s2021 {'SingleEnv': {'f03_minus_real_f03': {'mse': 1.2676611283179984e-06, 'mae': 1.2922968625761477e-06}, 'combined_minus_real_combined': {'mse': 8.091979999955146e-05, 'mae': -0.00013833469231566697}, 'r3_increment': {'mse': -0.0067207492911619815, 'mae': -0.009103450124629264}}}

@@ -1,0 +1,20 @@
+train 35977
+val 4537
+test 9793
+FIT R3 Updated itransformer_Solar_720_exog_off_s2021
+F03+PairwiseR3 epoch=0 VAL MSE=0.18075493 (anchor=0.18075493)
+F03+PairwiseR3 TRAIN epoch=1 {'loss_total': 251.3584306696084, 'loss_env_fit': 0.17745921253647745, 'loss_shrink': 251.1809710689227, 'delta_mean_norm': 65.08525864860674, 'environment_soft_mass': [8644.558703712188, 27332.44129306078], 'environment_pairwise_mass_mean': 0.027331355512671823}
+F03+PairwiseR3 epoch=1 VAL MSE=0.20206078 (anchor=0.18075493)
+F03+PairwiseR3 TRAIN epoch=2 {'loss_total': 201.08079503549558, 'loss_env_fit': 0.16676338571043142, 'loss_shrink': 200.91403178949747, 'delta_mean_norm': 54.06979822116454, 'environment_soft_mass': [8644.558700140566, 27332.441300213337], 'environment_pairwise_mass_mean': 0.02733135547996409}
+F03+PairwiseR3 epoch=2 VAL MSE=0.18320394 (anchor=0.18075493)
+F03+PairwiseR3 TRAIN epoch=3 {'loss_total': 177.53541944362405, 'loss_env_fit': 0.16717629807085585, 'loss_shrink': 177.36824316934155, 'delta_mean_norm': 57.995476118788055, 'environment_soft_mass': [8644.55870722793, 27332.441283762455], 'environment_pairwise_mass_mean': 0.027331355502226574}
+F03+PairwiseR3 epoch=3 VAL MSE=0.29728652 (anchor=0.18075493)
+FIT R3 NoA0 itransformer_Solar_720_exog_off_s2021
+F03+PairwiseR3 epoch=0 VAL MSE=0.18080947 (anchor=0.18080947)
+F03+PairwiseR3 TRAIN epoch=1 {'loss_total': 229.33183689704018, 'loss_env_fit': 0.17909218975998442, 'loss_shrink': 229.152744686199, 'delta_mean_norm': 64.79782841899242, 'environment_soft_mass': [8644.558703712188, 27332.44129306078], 'environment_pairwise_mass_mean': 0.027331355512671823}
+F03+PairwiseR3 epoch=1 VAL MSE=0.19924961 (anchor=0.18080947)
+F03+PairwiseR3 TRAIN epoch=2 {'loss_total': 232.19778865507035, 'loss_env_fit': 0.17235393082788722, 'loss_shrink': 232.0254348843704, 'delta_mean_norm': 54.48418358499731, 'environment_soft_mass': [8644.558700140566, 27332.441300213337], 'environment_pairwise_mass_mean': 0.02733135547996409}
+F03+PairwiseR3 epoch=2 VAL MSE=0.18467592 (anchor=0.18080947)
+F03+PairwiseR3 TRAIN epoch=3 {'loss_total': 176.56781655809948, 'loss_env_fit': 0.17062261927024128, 'loss_shrink': 176.39719395810874, 'delta_mean_norm': 58.25647902998323, 'environment_soft_mass': [8644.55870722793, 27332.441283762455], 'environment_pairwise_mass_mean': 0.027331355502226574}
+F03+PairwiseR3 epoch=3 VAL MSE=0.28659331 (anchor=0.18080947)
+COMPLETE itransformer_Solar_720_exog_off_s2021 {'A0': 0.255335016113029, 'A0+PlainR3': 0.23753569363868143, 'F03': 0.26011864183015904, 'F03+R3': 0.26011864183015904, 'NoA0+F03': 0.2539453652456709, 'NoA0+F03+R3': 0.2539453652456709}

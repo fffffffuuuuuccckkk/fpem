@@ -1,0 +1,31 @@
+FOIL-only server 1, 7 cases, 7 queued
+START GPU3 foil_risk_variance itransformer_ETTh1_336_exog_off_s2021 (batch 8/8)
+START GPU1 foil_risk_variance itransformer_ETTm1_192_exog_off_s2021 (batch 8/8)
+START GPU0 foil_risk_variance patchtst_ETTm1_336_exog_on_s2021 (batch 8/8)
+START GPU2 foil_risk_variance patchtst_ETTh2_720_exog_off_s2021 (batch 8/8)
+DONE GPU3 foil_risk_variance itransformer_ETTh1_336_exog_off_s2021
+START GPU3 foil_risk_variance patchtst_ETTh2_192_exog_off_s2021 (batch 8/8)
+DONE GPU2 foil_risk_variance patchtst_ETTh2_720_exog_off_s2021
+START GPU2 foil_risk_variance dlinear_Weather_96_exog_off_s2021 (batch 32/32)
+DONE GPU3 foil_risk_variance patchtst_ETTh2_192_exog_off_s2021
+START GPU3 foil_risk_variance dlinear_ETTh2_720_exog_off_s2021 (batch 32/32)
+DONE GPU2 foil_risk_variance dlinear_Weather_96_exog_off_s2021
+DONE GPU3 foil_risk_variance dlinear_ETTh2_720_exog_off_s2021
+DONE GPU0 foil_risk_variance patchtst_ETTm1_336_exog_on_s2021
+DONE GPU1 foil_risk_variance itransformer_ETTm1_192_exog_off_s2021
+{
+  "total": 7,
+  "complete": 7,
+  "by_backbone": {
+    "dlinear": {
+      "complete": 2
+    },
+    "patchtst": {
+      "complete": 3
+    },
+    "itransformer": {
+      "complete": 2
+    }
+  }
+}
+

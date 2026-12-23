@@ -1,0 +1,20 @@
+train 34273
+val 11329
+Coarse OOF fold 1
+Coarse OOF fold 2
+Coarse OOF fold 3
+Coarse OOF fold 4
+Recovering official TRAIN OOF mapping settings
+Fitting full_space_mora
+Fitting full_space_affine_joint
+Fitting drop_current_level
+Fitting drop_recent_pattern
+Fitting drop_learned_future
+Fitting only_current_level
+Fitting only_recent_pattern
+Fitting only_learned_future
+Fitting bypass_first_residual_map
+Fitting bypass_second_residual_map
+Fitting bypass_both_residual_maps
+test 11329
+COMPLETE itransformer_ETTm1_192_exog_off_s2021 mora {'rows': 11329, 'mae': 0.37058055438053067, 'mse': 0.3479768854408554}

@@ -1,0 +1,11 @@
+train 34273
+val 11329
+estimating training confidence with earlier, non-overlapping historical windows
+KNN TRAIN diagnostics {'neighbors': 32, 'tau': 0.9832654595375061, 'supported_windows': 2857, 'zero_support_fraction': 0.0, 'future_spread': 'weighted_variance_of_quarter_mean_changes', 'shrink_scale': 'correction_divided_by_train_residual_std_without_centering'}
+replaying coarse OOF ridge 1
+replaying coarse OOF ridge 2
+replaying coarse OOF ridge 3
+replaying coarse OOF ridge 4
+fitting affine R3 with weighted MAE and uncertainty shrinkage
+test 11329
+COMPLETE itransformer_ETTm1_192_exog_off_s2021 mora {'rows': 11329, 'mae': 0.37642291768855657, 'mse': 0.36016384933648193}

@@ -1,0 +1,32 @@
+train 35977
+val 4537
+STAGE SHARED F03 itransformer_Solar_720_exog_off_s2021
+F03 objective=foil_risk_variance A0_selection_val_mse=0.19043369 lr_candidates=[0.0001] epochs=30
+F03 foil_risk_variance: first optimizer step completed (logical batch 8, microbatch 4, lr=0.0001)
+F03 FOIL lr=0.0001 epoch=1 w_avg=0.8 w_var=0.2 selection_val_mse=0.18437962
+F03 FOIL lr=0.0001 epoch=2 w_avg=0.8 w_var=0.2 selection_val_mse=0.18082012
+F03 FOIL lr=0.0001 epoch=3 w_avg=0.8 w_var=0.2 selection_val_mse=0.18165759
+F03 FOIL lr=0.0001 epoch=4 w_avg=0.8 w_var=0.2 selection_val_mse=0.1822379
+F03 FOIL lr=0.0001 epoch=5 w_avg=0.8 w_var=0.2 selection_val_mse=0.18068379
+F03 FOIL lr=0.0001 epoch=6 w_avg=0.8 w_var=0.2 selection_val_mse=0.18780008
+F03 FOIL lr=0.0001 epoch=7 w_avg=0.8 w_var=0.2 selection_val_mse=0.18783716
+F03 FOIL lr=0.0001 epoch=8 w_avg=0.8 w_var=0.2 selection_val_mse=0.18591941
+F03 FOIL lr=0.0001 epoch=9 w_avg=0.8 w_var=0.2 selection_val_mse=0.18437887
+F03 FOIL lr=0.0001 epoch=10 w_avg=0.8 w_var=0.2 selection_val_mse=0.19573982
+F03 FOIL lr=0.0001 epoch=11 w_avg=0.8 w_var=0.2 selection_val_mse=0.19405895
+F03 FOIL lr=0.0001 epoch=12 w_avg=0.7 w_var=0.3 selection_val_mse=0.19518291
+F03 FOIL lr=0.0001 epoch=13 w_avg=0.7 w_var=0.3 selection_val_mse=0.19251521
+F03 FOIL lr=0.0001 epoch=14 w_avg=0.7 w_var=0.3 selection_val_mse=0.19278624
+F03 FOIL lr=0.0001 epoch=15 w_avg=0.7 w_var=0.3 selection_val_mse=0.19223901
+F03 early stop lr=0.0001 epoch=15
+STAGE SingleEnv R3 itransformer_Solar_720_exog_off_s2021
+Computing shared affine-loss TRAIN centers once: 35977 windows, 2 environments
+F03+ConfidenceR3 epoch=0 VAL MSE=0.18068379 (F03=0.18068379)
+F03+ConfidenceR3 epoch=1 VAL MSE=0.17132078 (F03=0.18068379)
+F03+ConfidenceR3 epoch=2 VAL MSE=0.17124174 (F03=0.18068379)
+F03+ConfidenceR3 epoch=3 VAL MSE=0.17121477 (F03=0.18068379)
+F03+ConfidenceR3 epoch=4 VAL MSE=0.17229363 (F03=0.18068379)
+F03+ConfidenceR3 epoch=5 VAL MSE=0.17152003 (F03=0.18068379)
+F03+ConfidenceR3 epoch=6 VAL MSE=0.17164068 (F03=0.18068379)
+test 9793
+COMPLETE itransformer_Solar_720_exog_off_s2021 {'SingleEnv': {'f03_minus_real_f03': {'mse': 0.004313384484539218, 'mae': -0.0030946217294659517}, 'combined_minus_real_combined': {'mse': 0.00836903944474246, 'mae': -0.0005924791565516951}, 'r3_increment': {'mse': -0.0089928656729783, 'mae': -0.010165277082118673}}}

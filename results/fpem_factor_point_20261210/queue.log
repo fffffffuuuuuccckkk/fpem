@@ -1,0 +1,212 @@
+START itransformer_Solar_192_exog_off_s2021 gpu=1 pid=7448 attempt=1
+START itransformer_Solar_720_exog_off_s2021 gpu=0 pid=7449 attempt=1
+START itransformer_Solar_96_exog_off_s2021 gpu=2 pid=7450 attempt=1
+START itransformer_Electricity_336_exog_on_s2021 gpu=3 pid=7451 attempt=1
+FAILED itransformer_Solar_96_exog_off_s2021 gpu=2 exit=1
+START patchtst_Solar_192_exog_on_s2021 gpu=2 pid=7621 attempt=1
+FAILED itransformer_Solar_192_exog_off_s2021 gpu=1 exit=1
+FAILED itransformer_Solar_720_exog_off_s2021 gpu=0 exit=1
+START patchtst_Solar_96_exog_on_s2021 gpu=1 pid=7636 attempt=1
+START patchtst_Electricity_336_exog_on_s2021 gpu=0 pid=7637 attempt=1
+FAILED itransformer_Electricity_336_exog_on_s2021 gpu=3 exit=1
+START patchtst_Solar_720_exog_on_s2021 gpu=3 pid=7651 attempt=1
+FAILED patchtst_Solar_192_exog_on_s2021 gpu=2 exit=1
+START patchtst_Traffic_720_exog_off_s2021 gpu=2 pid=7715 attempt=1
+FAILED patchtst_Electricity_336_exog_on_s2021 gpu=0 exit=1
+START itransformer_ETTm1_192_exog_off_s2021 gpu=0 pid=7729 attempt=1
+FAILED patchtst_Solar_720_exog_on_s2021 gpu=3 exit=1
+START itransformer_Weather_720_exog_on_s2021 gpu=3 pid=7735 attempt=1
+FAILED patchtst_Solar_96_exog_on_s2021 gpu=1 exit=1
+START patchtst_ETTm1_336_exog_on_s2021 gpu=1 pid=7739 attempt=1
+FAILED itransformer_ETTm1_192_exog_off_s2021 gpu=0 exit=1
+START patchtst_Weather_96_exog_on_s2021 gpu=0 pid=7972 attempt=1
+FAILED patchtst_Traffic_720_exog_off_s2021 gpu=2 exit=1
+START patchtst_Weather_720_exog_on_s2021 gpu=2 pid=7985 attempt=1
+FAILED itransformer_Weather_720_exog_on_s2021 gpu=3 exit=1
+START itransformer_ETTm2_336_exog_on_s2021 gpu=3 pid=8008 attempt=1
+FAILED patchtst_ETTm1_336_exog_on_s2021 gpu=1 exit=1
+START itransformer_Weather_96_exog_on_s2021 gpu=1 pid=8012 attempt=1
+FAILED patchtst_Weather_720_exog_on_s2021 gpu=2 exit=1
+START itransformer_ETTh1_336_exog_off_s2021 gpu=2 pid=8078 attempt=1
+FAILED patchtst_Weather_96_exog_on_s2021 gpu=0 exit=1
+START patchtst_ETTm1_720_exog_on_s2021 gpu=0 pid=8082 attempt=1
+FAILED itransformer_Weather_96_exog_on_s2021 gpu=1 exit=1
+START patchtst_ETTm1_192_exog_on_s2021 gpu=1 pid=8086 attempt=1
+FAILED itransformer_ETTm2_336_exog_on_s2021 gpu=3 exit=1
+START patchtst_ETTm1_96_exog_on_s2021 gpu=3 pid=8099 attempt=1
+FAILED itransformer_ETTh1_336_exog_off_s2021 gpu=2 exit=1
+START patchtst_ETTh2_192_exog_off_s2021 gpu=2 pid=8155 attempt=1
+FAILED patchtst_ETTm1_720_exog_on_s2021 gpu=0 exit=1
+START dlinear_Traffic_336_exog_off_s2021 gpu=0 pid=8188 attempt=1
+FAILED patchtst_ETTm1_192_exog_on_s2021 gpu=1 exit=1
+START patchtst_ETTh2_720_exog_off_s2021 gpu=1 pid=8204 attempt=1
+FAILED patchtst_ETTm1_96_exog_on_s2021 gpu=3 exit=1
+START itransformer_ETTh2_720_exog_off_s2021 gpu=3 pid=8279 attempt=1
+FAILED patchtst_ETTh2_192_exog_off_s2021 gpu=2 exit=1
+START itransformer_ETTh1_96_exog_off_s2021 gpu=2 pid=8330 attempt=1
+FAILED dlinear_Traffic_336_exog_off_s2021 gpu=0 exit=1
+START itransformer_ETTh1_192_exog_off_s2021 gpu=0 pid=8345 attempt=1
+FAILED patchtst_ETTh2_720_exog_off_s2021 gpu=1 exit=1
+START itransformer_ETTh2_336_exog_off_s2021 gpu=1 pid=8349 attempt=1
+FAILED itransformer_ETTh2_720_exog_off_s2021 gpu=3 exit=1
+START itransformer_ETTh1_720_exog_off_s2021 gpu=3 pid=8373 attempt=1
+FAILED itransformer_ETTh1_96_exog_off_s2021 gpu=2 exit=1
+START dlinear_Traffic_192_exog_off_s2021 gpu=2 pid=8390 attempt=1
+FAILED itransformer_ETTh1_192_exog_off_s2021 gpu=0 exit=1
+START dlinear_Solar_336_exog_off_s2021 gpu=0 pid=8418 attempt=1
+FAILED itransformer_ETTh2_336_exog_off_s2021 gpu=1 exit=1
+START itransformer_ExchangeRate_192_exog_off_s2021 gpu=1 pid=8430 attempt=1
+FAILED itransformer_ETTh1_720_exog_off_s2021 gpu=3 exit=1
+START itransformer_ExchangeRate_96_exog_off_s2021 gpu=3 pid=8468 attempt=1
+FAILED dlinear_Traffic_192_exog_off_s2021 gpu=2 exit=1
+START patchtst_ExchangeRate_192_exog_on_s2021 gpu=2 pid=8592 attempt=1
+FAILED dlinear_Solar_336_exog_off_s2021 gpu=0 exit=1
+START patchtst_ExchangeRate_96_exog_on_s2021 gpu=0 pid=8626 attempt=1
+FAILED itransformer_ExchangeRate_192_exog_off_s2021 gpu=1 exit=1
+START patchtst_ExchangeRate_336_exog_on_s2021 gpu=1 pid=8631 attempt=1
+FAILED itransformer_ExchangeRate_96_exog_off_s2021 gpu=3 exit=1
+START dlinear_Solar_192_exog_off_s2021 gpu=3 pid=8657 attempt=1
+FAILED patchtst_ExchangeRate_192_exog_on_s2021 gpu=2 exit=1
+START patchtst_ExchangeRate_720_exog_on_s2021 gpu=2 pid=8691 attempt=1
+FAILED patchtst_ExchangeRate_96_exog_on_s2021 gpu=0 exit=1
+START itransformer_ExchangeRate_720_exog_off_s2021 gpu=0 pid=8696 attempt=1
+FAILED patchtst_ExchangeRate_336_exog_on_s2021 gpu=1 exit=1
+START patchtst_ETTh1_192_exog_off_s2021 gpu=1 pid=8721 attempt=1
+FAILED dlinear_Solar_192_exog_off_s2021 gpu=3 exit=1
+START patchtst_ETTh1_96_exog_off_s2021 gpu=3 pid=8749 attempt=1
+FAILED patchtst_ExchangeRate_720_exog_on_s2021 gpu=2 exit=1
+START dlinear_Weather_720_exog_off_s2021 gpu=2 pid=8762 attempt=1
+FAILED itransformer_ExchangeRate_720_exog_off_s2021 gpu=0 exit=1
+START patchtst_ETTh1_720_exog_off_s2021 gpu=0 pid=8806 attempt=1
+FAILED patchtst_ETTh1_192_exog_off_s2021 gpu=1 exit=1
+START dlinear_Weather_336_exog_off_s2021 gpu=1 pid=8909 attempt=1
+FAILED patchtst_ETTh1_96_exog_off_s2021 gpu=3 exit=1
+START dlinear_ETTm2_336_exog_off_s2021 gpu=3 pid=8937 attempt=1
+FAILED dlinear_Weather_720_exog_off_s2021 gpu=2 exit=1
+START dlinear_ETTm2_96_exog_off_s2021 gpu=2 pid=8944 attempt=1
+FAILED patchtst_ETTh1_720_exog_off_s2021 gpu=0 exit=1
+START dlinear_ETTm1_336_exog_off_s2021 gpu=0 pid=8957 attempt=1
+FAILED dlinear_Weather_336_exog_off_s2021 gpu=1 exit=1
+START dlinear_ETTm1_96_exog_off_s2021 gpu=1 pid=8970 attempt=1
+FAILED dlinear_ETTm2_336_exog_off_s2021 gpu=3 exit=1
+START dlinear_ETTm1_192_exog_off_s2021 gpu=3 pid=9094 attempt=1
+FAILED dlinear_ETTm2_96_exog_off_s2021 gpu=2 exit=1
+START dlinear_Weather_96_exog_off_s2021 gpu=2 pid=9098 attempt=1
+FAILED dlinear_ETTm1_336_exog_off_s2021 gpu=0 exit=1
+START dlinear_ETTh2_720_exog_off_s2021 gpu=0 pid=9113 attempt=1
+FAILED dlinear_ETTm1_96_exog_off_s2021 gpu=1 exit=1
+START dlinear_ETTh2_336_exog_off_s2021 gpu=1 pid=9126 attempt=1
+FAILED dlinear_ETTm1_192_exog_off_s2021 gpu=3 exit=1
+FAILED dlinear_Weather_96_exog_off_s2021 gpu=2 exit=1
+START dlinear_ETTh2_192_exog_off_s2021 gpu=3 pid=9283 attempt=1
+START dlinear_ETTh1_720_exog_off_s2021 gpu=2 pid=9284 attempt=1
+FAILED dlinear_ETTh2_720_exog_off_s2021 gpu=0 exit=1
+FAILED dlinear_ETTh2_336_exog_off_s2021 gpu=1 exit=1
+FAILED dlinear_ETTh2_192_exog_off_s2021 gpu=3 exit=1
+FAILED dlinear_ETTh1_720_exog_off_s2021 gpu=2 exit=1
+START itransformer_Electricity_336_exog_on_s2021 gpu=3 pid=10915 attempt=1
+START itransformer_Solar_720_exog_off_s2021 gpu=0 pid=10916 attempt=1
+START itransformer_Solar_192_exog_off_s2021 gpu=1 pid=10917 attempt=1
+START itransformer_Solar_96_exog_off_s2021 gpu=2 pid=10918 attempt=1
+COMPLETE itransformer_Solar_720_exog_off_s2021 gpu=0 exit=0
+START patchtst_Electricity_336_exog_on_s2021 gpu=0 pid=17265 attempt=1
+COMPLETE itransformer_Solar_96_exog_off_s2021 gpu=2 exit=0
+START patchtst_Solar_192_exog_on_s2021 gpu=2 pid=18543 attempt=1
+COMPLETE itransformer_Electricity_336_exog_on_s2021 gpu=3 exit=0
+START patchtst_Solar_720_exog_on_s2021 gpu=3 pid=18569 attempt=1
+COMPLETE itransformer_Solar_192_exog_off_s2021 gpu=1 exit=0
+START patchtst_Solar_96_exog_on_s2021 gpu=1 pid=18731 attempt=1
+COMPLETE patchtst_Electricity_336_exog_on_s2021 gpu=0 exit=0
+START itransformer_ETTm1_192_exog_off_s2021 gpu=0 pid=24350 attempt=1
+COMPLETE patchtst_Solar_720_exog_on_s2021 gpu=3 exit=0
+START itransformer_Weather_720_exog_on_s2021 gpu=3 pid=27194 attempt=1
+COMPLETE patchtst_Solar_192_exog_on_s2021 gpu=2 exit=0
+START patchtst_Traffic_720_exog_off_s2021 gpu=2 pid=27443 attempt=1
+COMPLETE patchtst_Solar_96_exog_on_s2021 gpu=1 exit=0
+START patchtst_ETTm1_336_exog_on_s2021 gpu=1 pid=27488 attempt=1
+COMPLETE itransformer_ETTm1_192_exog_off_s2021 gpu=0 exit=0
+START patchtst_Weather_96_exog_on_s2021 gpu=0 pid=27680 attempt=1
+COMPLETE patchtst_Weather_96_exog_on_s2021 gpu=0 exit=0
+START patchtst_ETTm1_720_exog_on_s2021 gpu=0 pid=30732 attempt=1
+COMPLETE itransformer_Weather_720_exog_on_s2021 gpu=3 exit=0
+START itransformer_ETTm2_336_exog_on_s2021 gpu=3 pid=31838 attempt=1
+COMPLETE patchtst_ETTm1_336_exog_on_s2021 gpu=1 exit=0
+START itransformer_Weather_96_exog_on_s2021 gpu=1 pid=32317 attempt=1
+COMPLETE patchtst_ETTm1_720_exog_on_s2021 gpu=0 exit=0
+START dlinear_Traffic_336_exog_off_s2021 gpu=0 pid=1715 attempt=1
+COMPLETE itransformer_ETTm2_336_exog_on_s2021 gpu=3 exit=0
+START patchtst_ETTm1_96_exog_on_s2021 gpu=3 pid=3611 attempt=1
+COMPLETE itransformer_Weather_96_exog_on_s2021 gpu=1 exit=0
+START patchtst_ETTm1_192_exog_on_s2021 gpu=1 pid=4959 attempt=1
+COMPLETE patchtst_Traffic_720_exog_off_s2021 gpu=2 exit=0
+START patchtst_Weather_720_exog_on_s2021 gpu=2 pid=5225 attempt=1
+COMPLETE dlinear_Traffic_336_exog_off_s2021 gpu=0 exit=0
+START itransformer_ETTh1_192_exog_off_s2021 gpu=0 pid=7286 attempt=1
+COMPLETE itransformer_ETTh1_192_exog_off_s2021 gpu=0 exit=0
+START dlinear_Solar_336_exog_off_s2021 gpu=0 pid=8216 attempt=1
+COMPLETE patchtst_ETTm1_96_exog_on_s2021 gpu=3 exit=0
+START itransformer_ETTh2_720_exog_off_s2021 gpu=3 pid=8576 attempt=1
+COMPLETE patchtst_Weather_720_exog_on_s2021 gpu=2 exit=0
+START itransformer_ETTh1_336_exog_off_s2021 gpu=2 pid=8968 attempt=1
+COMPLETE itransformer_ETTh2_720_exog_off_s2021 gpu=3 exit=0
+START itransformer_ETTh1_720_exog_off_s2021 gpu=3 pid=9832 attempt=1
+COMPLETE itransformer_ETTh1_336_exog_off_s2021 gpu=2 exit=0
+START patchtst_ETTh2_192_exog_off_s2021 gpu=2 pid=10255 attempt=1
+COMPLETE dlinear_Solar_336_exog_off_s2021 gpu=0 exit=0
+START patchtst_ExchangeRate_96_exog_on_s2021 gpu=0 pid=10279 attempt=1
+COMPLETE patchtst_ETTm1_192_exog_on_s2021 gpu=1 exit=0
+START patchtst_ETTh2_720_exog_off_s2021 gpu=1 pid=10319 attempt=1
+COMPLETE itransformer_ETTh1_720_exog_off_s2021 gpu=3 exit=0
+START itransformer_ExchangeRate_96_exog_off_s2021 gpu=3 pid=10637 attempt=1
+COMPLETE patchtst_ExchangeRate_96_exog_on_s2021 gpu=0 exit=0
+START itransformer_ExchangeRate_720_exog_off_s2021 gpu=0 pid=10683 attempt=1
+COMPLETE patchtst_ETTh2_192_exog_off_s2021 gpu=2 exit=0
+START itransformer_ETTh1_96_exog_off_s2021 gpu=2 pid=11118 attempt=1
+COMPLETE patchtst_ETTh2_720_exog_off_s2021 gpu=1 exit=0
+START itransformer_ETTh2_336_exog_off_s2021 gpu=1 pid=11131 attempt=1
+COMPLETE itransformer_ExchangeRate_720_exog_off_s2021 gpu=0 exit=0
+START patchtst_ETTh1_720_exog_off_s2021 gpu=0 pid=11251 attempt=1
+COMPLETE itransformer_ExchangeRate_96_exog_off_s2021 gpu=3 exit=0
+START dlinear_Solar_192_exog_off_s2021 gpu=3 pid=11405 attempt=1
+COMPLETE patchtst_ETTh1_720_exog_off_s2021 gpu=0 exit=0
+START dlinear_ETTm1_336_exog_off_s2021 gpu=0 pid=11760 attempt=1
+COMPLETE dlinear_ETTm1_336_exog_off_s2021 gpu=0 exit=0
+START dlinear_ETTh2_720_exog_off_s2021 gpu=0 pid=12283 attempt=1
+COMPLETE itransformer_ETTh2_336_exog_off_s2021 gpu=1 exit=0
+START itransformer_ExchangeRate_192_exog_off_s2021 gpu=1 pid=12330 attempt=1
+COMPLETE itransformer_ETTh1_96_exog_off_s2021 gpu=2 exit=0
+START dlinear_Traffic_192_exog_off_s2021 gpu=2 pid=12359 attempt=1
+COMPLETE dlinear_ETTh2_720_exog_off_s2021 gpu=0 exit=0
+START patchtst_ExchangeRate_192_exog_on_s2021 gpu=0 pid=12597 attempt=1
+COMPLETE dlinear_Solar_192_exog_off_s2021 gpu=3 exit=0
+START patchtst_ETTh1_96_exog_off_s2021 gpu=3 pid=12854 attempt=1
+COMPLETE itransformer_ExchangeRate_192_exog_off_s2021 gpu=1 exit=0
+START patchtst_ExchangeRate_336_exog_on_s2021 gpu=1 pid=13013 attempt=1
+COMPLETE patchtst_ExchangeRate_192_exog_on_s2021 gpu=0 exit=0
+START patchtst_ExchangeRate_720_exog_on_s2021 gpu=0 pid=13237 attempt=1
+COMPLETE patchtst_ETTh1_96_exog_off_s2021 gpu=3 exit=0
+COMPLETE patchtst_ExchangeRate_336_exog_on_s2021 gpu=1 exit=0
+START dlinear_ETTm2_336_exog_off_s2021 gpu=3 pid=13677 attempt=1
+START patchtst_ETTh1_192_exog_off_s2021 gpu=1 pid=13686 attempt=1
+COMPLETE patchtst_ExchangeRate_720_exog_on_s2021 gpu=0 exit=0
+START dlinear_Weather_720_exog_off_s2021 gpu=0 pid=13754 attempt=1
+COMPLETE dlinear_ETTm2_336_exog_off_s2021 gpu=3 exit=0
+START dlinear_ETTm1_192_exog_off_s2021 gpu=3 pid=14365 attempt=1
+COMPLETE patchtst_ETTh1_192_exog_off_s2021 gpu=1 exit=0
+START dlinear_Weather_336_exog_off_s2021 gpu=1 pid=14446 attempt=1
+COMPLETE dlinear_Weather_720_exog_off_s2021 gpu=0 exit=0
+START dlinear_ETTm1_96_exog_off_s2021 gpu=0 pid=14700 attempt=1
+COMPLETE dlinear_ETTm1_192_exog_off_s2021 gpu=3 exit=0
+START dlinear_ETTh2_192_exog_off_s2021 gpu=3 pid=15198 attempt=1
+COMPLETE dlinear_Traffic_192_exog_off_s2021 gpu=2 exit=0
+START dlinear_ETTm2_96_exog_off_s2021 gpu=2 pid=15233 attempt=1
+COMPLETE dlinear_ETTm1_96_exog_off_s2021 gpu=0 exit=0
+START dlinear_ETTh2_336_exog_off_s2021 gpu=0 pid=15240 attempt=1
+COMPLETE dlinear_Weather_336_exog_off_s2021 gpu=1 exit=0
+START dlinear_ETTh1_720_exog_off_s2021 gpu=1 pid=15267 attempt=1
+COMPLETE dlinear_ETTh2_192_exog_off_s2021 gpu=3 exit=0
+START dlinear_Weather_96_exog_off_s2021 gpu=3 pid=15505 attempt=1
+COMPLETE dlinear_ETTh2_336_exog_off_s2021 gpu=0 exit=0
+COMPLETE dlinear_ETTh1_720_exog_off_s2021 gpu=1 exit=0
+COMPLETE dlinear_ETTm2_96_exog_off_s2021 gpu=2 exit=0
+COMPLETE dlinear_Weather_96_exog_off_s2021 gpu=3 exit=0

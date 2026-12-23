@@ -1,0 +1,35 @@
+A0 ExchangeRate_96_exog_off_patchtst_seed_2021 epoch 1 through at most 10, lr=0.0001 batch=32 exog=False
+train 5120
+val 665
+test 1422
+	iters: 100, epoch: 1 | loss: 0.2254255
+	speed: 0.0404s/iter; left time: 60.5706s
+Epoch: 1 cost time: 4.574741840362549
+Epoch: 1, Steps: 160 | Train Loss: 0.1478362 Vali Loss: 0.1356520 Test Loss: 0.0829368
+Validation loss decreased (inf --> 0.135652).  Saving model ...
+Updating learning rate to 0.0001
+	iters: 100, epoch: 2 | loss: 0.1260913
+	speed: 0.0182s/iter; left time: 24.3412s
+Epoch: 2 cost time: 1.5778005123138428
+Epoch: 2, Steps: 160 | Train Loss: 0.1333119 Vali Loss: 0.1339984 Test Loss: 0.0855267
+Validation loss decreased (0.135652 --> 0.133998).  Saving model ...
+Updating learning rate to 5e-05
+	iters: 100, epoch: 3 | loss: 0.0937469
+	speed: 0.0181s/iter; left time: 21.3611s
+Epoch: 3 cost time: 1.3580148220062256
+Epoch: 3, Steps: 160 | Train Loss: 0.1315665 Vali Loss: 0.1350913 Test Loss: 0.0847051
+EarlyStopping counter: 1 out of 3
+Updating learning rate to 2.5e-05
+	iters: 100, epoch: 4 | loss: 0.1074185
+	speed: 0.0167s/iter; left time: 17.0187s
+Epoch: 4 cost time: 1.5403218269348145
+Epoch: 4, Steps: 160 | Train Loss: 0.1308656 Vali Loss: 0.1359795 Test Loss: 0.0847782
+EarlyStopping counter: 2 out of 3
+Updating learning rate to 1.25e-05
+	iters: 100, epoch: 5 | loss: 0.1302931
+	speed: 0.0176s/iter; left time: 15.1533s
+Epoch: 5 cost time: 1.4963843822479248
+Epoch: 5, Steps: 160 | Train Loss: 0.1307430 Vali Loss: 0.1351061 Test Loss: 0.0849857
+EarlyStopping counter: 3 out of 3
+Early stopping
+PUBLISHED /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/A0/ExchangeRate/pred_96/exog_off/patchtst/seed_2021/fpem_a0_tslib10_20261208/checkpoint.pt 2352890cafc8315dafbd363849192af10babe5d35b9e215693a14af595615782

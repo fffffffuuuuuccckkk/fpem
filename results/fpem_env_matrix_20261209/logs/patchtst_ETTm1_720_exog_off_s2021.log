@@ -1,0 +1,24 @@
+METHOD patchtst_ETTm1_720_exog_off_s2021 scalar_eiil A0=b95db321ada9ddb0ca1954dd25d43a746e7ac16e9bec2a823ed1bcf1a96ed8a5
+train 33745
+TRAIN-only EIIL: streaming 33745 windows from /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/A0/ETTm1/pred_720/exog_off/patchtst/seed_2021/fpem_a0_tslib10_20261208/checkpoint.pt
+val 10801
+test 10801
+Extracting ETTm1 train: 33745 history windows
+Extracting ETTm1 val: 10801 history windows
+Extracting ETTm1 test: 10801 history windows
+Purged TRAIN soft q MAE {'M0': 0.4325549264881773, 'M1': 0.4901990739097044, 'M2': 0.4906774346907274, 'M3': 0.4898772944769958, 'M5': 0.4901181952890119, 'M4': 0.4898772944769958, 'Fusion': 0.4562717545091636, 'M0_fit_only': 0.47822436963918125, 'TrainPrior': 0.4754967818710608}
+Complete environment matching: /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/experiments/ETTm1/pred_720/exog_off/patchtst/seed_2021/fpem_env_matrix_20261209_scalar_eiil/EnvironmentMatching
+METHOD_COMPLETE patchtst_ETTm1_720_exog_off_s2021 scalar_eiil
+METHOD patchtst_ETTm1_720_exog_off_s2021 tensor_eiil A0=b95db321ada9ddb0ca1954dd25d43a746e7ac16e9bec2a823ed1bcf1a96ed8a5
+train 33745
+TRAIN-only tensor EIIL (33745, 720, 7); temporary gradient size 1.27 GiB
+Writing exact tensor gradients on /data/OuXiaoyu/Time-Series-Library-FPEM/results/fpem_env_matrix_20261209/scratch
+Tensor EIIL solving (33745, 720, 7) for 100 steps
+val 10801
+test 10801
+Extracting ETTm1 train: 33745 history windows
+Extracting ETTm1 val: 10801 history windows
+Extracting ETTm1 test: 10801 history windows
+Purged TRAIN soft q MAE {'M0': 0.0025025412639044, 'M1': 0.002242644278100006, 'M2': 0.002233802964373005, 'M3': 0.0022362920504579702, 'M5': 0.002364532271142935, 'M4': 0.0022362920504579702, 'Fusion': 0.0023543953877395744, 'M0_fit_only': 0.002750048818223991, 'TrainPrior': 0.0022327288311688033}
+Complete environment matching: /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/experiments/ETTm1/pred_720/exog_off/patchtst/seed_2021/fpem_env_matrix_20261209_tensor_eiil/EnvironmentMatching
+METHOD_COMPLETE patchtst_ETTm1_720_exog_off_s2021 tensor_eiil

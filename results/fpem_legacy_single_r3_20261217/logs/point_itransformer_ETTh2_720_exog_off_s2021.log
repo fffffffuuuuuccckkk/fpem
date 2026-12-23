@@ -1,0 +1,10 @@
+train 7825
+val 2161
+R3 lr=0.0005 epoch=1 val_mse=0.600237439
+R3 lr=0.0005 epoch=2 val_mse=0.596855286
+R3 lr=0.0005 epoch=3 val_mse=0.597580568
+R3 lr=0.0005 epoch=4 val_mse=0.592566468
+R3 lr=0.0005 epoch=5 val_mse=0.593691294
+R3 lr=0.0005 epoch=6 val_mse=0.596847232
+test 2161
+COMPLETE itransformer_ETTh2_720_exog_off_s2021 {'mse': 0.4334765074087993, 'mae': 0.4467574335129048, 'rows': 2161}

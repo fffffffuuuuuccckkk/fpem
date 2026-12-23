@@ -1,0 +1,139 @@
+QUEUE server=1 cases=61 GPUs=[0, 1, 2, 3]
+START GPU0 irmv1 itransformer_ETTh1_96_exog_off_s2021 (batch 8/8)
+START GPU3 foil_risk_variance patchtst_Traffic_720_exog_off_s2021 (batch 8/1)
+START GPU1 foil_risk_variance patchtst_ETTh1_96_exog_off_s2021 (batch 8/8)START GPU2 irmv1 moderntcn_ETTm1_96_exog_off_s2021 (batch 8/8)
+
+DONE GPU1 foil_risk_variance patchtst_ETTh1_96_exog_off_s2021
+START GPU1 irmv1 patchtst_ETTh1_96_exog_off_s2021 (batch 8/8)
+DONE GPU0 irmv1 itransformer_ETTh1_96_exog_off_s2021
+START GPU0 foil_risk_variance itransformer_ETTh1_96_exog_off_s2021 (batch 8/8)
+DONE GPU1 irmv1 patchtst_ETTh1_96_exog_off_s2021
+START GPU1 irmv1 dlinear_Traffic_336_exog_off_s2021 (batch 32/32)
+DONE GPU0 foil_risk_variance itransformer_ETTh1_96_exog_off_s2021
+START GPU0 foil_risk_variance itransformer_Solar_720_exog_off_s2021 (batch 8/4)
+DONE GPU1 irmv1 dlinear_Traffic_336_exog_off_s2021
+START GPU1 foil_risk_variance dlinear_Traffic_336_exog_off_s2021 (batch 32/32)
+DONE GPU1 foil_risk_variance dlinear_Traffic_336_exog_off_s2021
+START GPU1 irmv1 patchtst_Solar_720_exog_on_s2021 (batch 8/4)
+DONE GPU2 irmv1 moderntcn_ETTm1_96_exog_off_s2021
+START GPU2 foil_risk_variance moderntcn_ETTm1_96_exog_off_s2021 (batch 8/8)
+DONE GPU3 foil_risk_variance patchtst_Traffic_720_exog_off_s2021
+START GPU3 irmv1 patchtst_Traffic_720_exog_off_s2021 (batch 8/1)
+DONE GPU2 foil_risk_variance moderntcn_ETTm1_96_exog_off_s2021
+START GPU2 foil_risk_variance dlinear_Traffic_192_exog_off_s2021 (batch 32/32)
+DONE GPU2 foil_risk_variance dlinear_Traffic_192_exog_off_s2021
+START GPU2 irmv1 dlinear_Traffic_192_exog_off_s2021 (batch 32/32)
+DONE GPU0 foil_risk_variance itransformer_Solar_720_exog_off_s2021
+START GPU0 irmv1 itransformer_Solar_720_exog_off_s2021 (batch 8/4)
+DONE GPU2 irmv1 dlinear_Traffic_192_exog_off_s2021
+START GPU2 irmv1 itransformer_Electricity_336_exog_on_s2021 (batch 8/2)
+DONE GPU3 irmv1 patchtst_Traffic_720_exog_off_s2021
+START GPU3 foil_risk_variance moderntcn_Electricity_336_exog_on_s2021 (batch 8/1)
+DONE GPU2 irmv1 itransformer_Electricity_336_exog_on_s2021
+START GPU2 foil_risk_variance itransformer_Electricity_336_exog_on_s2021 (batch 8/2)
+DONE GPU0 irmv1 itransformer_Solar_720_exog_off_s2021
+START GPU0 irmv1 patchtst_Electricity_336_exog_on_s2021 (batch 8/2)
+DONE GPU1 irmv1 patchtst_Solar_720_exog_on_s2021
+START GPU1 foil_risk_variance patchtst_Solar_720_exog_on_s2021 (batch 8/4)
+DONE GPU0 irmv1 patchtst_Electricity_336_exog_on_s2021
+START GPU0 foil_risk_variance patchtst_Electricity_336_exog_on_s2021 (batch 8/2)
+DONE GPU2 foil_risk_variance itransformer_Electricity_336_exog_on_s2021
+START GPU2 foil_risk_variance dlinear_Solar_336_exog_off_s2021 (batch 32/32)
+DONE GPU2 foil_risk_variance dlinear_Solar_336_exog_off_s2021
+START GPU2 irmv1 dlinear_Solar_336_exog_off_s2021 (batch 32/32)
+DONE GPU2 irmv1 dlinear_Solar_336_exog_off_s2021
+START GPU2 irmv1 moderntcn_Solar_336_exog_off_s2021 (batch 8/2)
+DONE GPU1 foil_risk_variance patchtst_Solar_720_exog_on_s2021
+START GPU1 foil_risk_variance dlinear_Solar_192_exog_off_s2021 (batch 32/32)
+DONE GPU1 foil_risk_variance dlinear_Solar_192_exog_off_s2021
+START GPU1 irmv1 dlinear_Solar_192_exog_off_s2021 (batch 32/32)
+DONE GPU1 irmv1 dlinear_Solar_192_exog_off_s2021
+START GPU1 irmv1 itransformer_Solar_192_exog_off_s2021 (batch 8/4)
+DONE GPU2 irmv1 moderntcn_Solar_336_exog_off_s2021
+START GPU2 foil_risk_variance moderntcn_Solar_336_exog_off_s2021 (batch 8/2)
+DONE GPU1 irmv1 itransformer_Solar_192_exog_off_s2021
+START GPU1 foil_risk_variance itransformer_Solar_192_exog_off_s2021 (batch 8/4)
+DONE GPU0 foil_risk_variance patchtst_Electricity_336_exog_on_s2021
+START GPU0 foil_risk_variance moderntcn_Solar_192_exog_off_s2021 (batch 8/2)
+DONE GPU2 foil_risk_variance moderntcn_Solar_336_exog_off_s2021
+START GPU2 irmv1 patchtst_Solar_192_exog_on_s2021 (batch 8/4)
+DONE GPU1 foil_risk_variance itransformer_Solar_192_exog_off_s2021
+START GPU1 foil_risk_variance itransformer_Solar_96_exog_off_s2021 (batch 8/4)
+DONE GPU0 foil_risk_variance moderntcn_Solar_192_exog_off_s2021
+START GPU0 irmv1 moderntcn_Solar_192_exog_off_s2021 (batch 8/2)
+DONE GPU2 irmv1 patchtst_Solar_192_exog_on_s2021
+START GPU2 foil_risk_variance patchtst_Solar_192_exog_on_s2021 (batch 8/4)
+DONE GPU0 irmv1 moderntcn_Solar_192_exog_off_s2021
+START GPU0 irmv1 patchtst_Solar_96_exog_on_s2021 (batch 8/4)
+DONE GPU1 foil_risk_variance itransformer_Solar_96_exog_off_s2021
+START GPU1 irmv1 itransformer_Solar_96_exog_off_s2021 (batch 8/4)
+DONE GPU0 irmv1 patchtst_Solar_96_exog_on_s2021
+START GPU0 foil_risk_variance patchtst_Solar_96_exog_on_s2021 (batch 8/4)
+DONE GPU2 foil_risk_variance patchtst_Solar_192_exog_on_s2021
+START GPU2 foil_risk_variance dlinear_Weather_720_exog_off_s2021 (batch 32/32)
+DONE GPU2 foil_risk_variance dlinear_Weather_720_exog_off_s2021
+START GPU2 irmv1 dlinear_Weather_720_exog_off_s2021 (batch 32/32)
+DONE GPU2 irmv1 dlinear_Weather_720_exog_off_s2021
+START GPU2 irmv1 itransformer_Weather_720_exog_on_s2021 (batch 8/8)
+DONE GPU1 irmv1 itransformer_Solar_96_exog_off_s2021
+START GPU1 foil_risk_variance moderntcn_Weather_720_exog_on_s2021 (batch 8/8)
+DONE GPU1 foil_risk_variance moderntcn_Weather_720_exog_on_s2021
+START GPU1 irmv1 moderntcn_Weather_720_exog_on_s2021 (batch 8/8)
+DONE GPU2 irmv1 itransformer_Weather_720_exog_on_s2021
+START GPU2 foil_risk_variance itransformer_Weather_720_exog_on_s2021 (batch 8/8)
+DONE GPU1 irmv1 moderntcn_Weather_720_exog_on_s2021
+START GPU1 irmv1 patchtst_Weather_720_exog_on_s2021 (batch 8/8)
+DONE GPU0 foil_risk_variance patchtst_Solar_96_exog_on_s2021
+START GPU0 foil_risk_variance dlinear_Weather_336_exog_off_s2021 (batch 32/32)
+DONE GPU0 foil_risk_variance dlinear_Weather_336_exog_off_s2021
+START GPU0 irmv1 dlinear_Weather_336_exog_off_s2021 (batch 32/32)
+DONE GPU1 irmv1 patchtst_Weather_720_exog_on_s2021
+START GPU1 foil_risk_variance patchtst_Weather_720_exog_on_s2021 (batch 8/8)
+DONE GPU0 irmv1 dlinear_Weather_336_exog_off_s2021
+START GPU0 irmv1 moderntcn_ETTm1_720_exog_off_s2021 (batch 8/8)
+DONE GPU2 foil_risk_variance itransformer_Weather_720_exog_on_s2021
+START GPU2 foil_risk_variance moderntcn_ETTm2_720_exog_off_s2021 (batch 8/8)
+DONE GPU1 foil_risk_variance patchtst_Weather_720_exog_on_s2021
+START GPU1 irmv1 patchtst_ETTm1_720_exog_on_s2021 (batch 8/8)
+DONE GPU2 foil_risk_variance moderntcn_ETTm2_720_exog_off_s2021
+START GPU2 irmv1 moderntcn_ETTm2_720_exog_off_s2021 (batch 8/8)
+DONE GPU0 irmv1 moderntcn_ETTm1_720_exog_off_s2021
+START GPU0 foil_risk_variance moderntcn_ETTm1_720_exog_off_s2021 (batch 8/8)
+DONE GPU1 irmv1 patchtst_ETTm1_720_exog_on_s2021
+START GPU1 foil_risk_variance patchtst_ETTm1_720_exog_on_s2021 (batch 8/8)
+DONE GPU2 irmv1 moderntcn_ETTm2_720_exog_off_s2021
+START GPU2 foil_risk_variance itransformer_Weather_96_exog_on_s2021 (batch 8/8)
+DONE GPU3 foil_risk_variance moderntcn_Electricity_336_exog_on_s2021
+START GPU3 irmv1 moderntcn_Electricity_336_exog_on_s2021 (batch 8/1)
+DONE GPU0 foil_risk_variance moderntcn_ETTm1_720_exog_off_s2021
+START GPU0 irmv1 moderntcn_Weather_96_exog_on_s2021 (batch 8/8)
+DONE GPU1 foil_risk_variance patchtst_ETTm1_720_exog_on_s2021
+START GPU1 foil_risk_variance patchtst_Weather_96_exog_on_s2021 (batch 8/8)
+DONE GPU0 irmv1 moderntcn_Weather_96_exog_on_s2021
+START GPU0 foil_risk_variance moderntcn_Weather_96_exog_on_s2021 (batch 8/8)
+DONE GPU1 foil_risk_variance patchtst_Weather_96_exog_on_s2021
+START GPU1 irmv1 patchtst_Weather_96_exog_on_s2021 (batch 8/8)
+DONE GPU2 foil_risk_variance itransformer_Weather_96_exog_on_s2021
+START GPU2 irmv1 itransformer_Weather_96_exog_on_s2021 (batch 8/8)
+DONE GPU0 foil_risk_variance moderntcn_Weather_96_exog_on_s2021
+START GPU0 irmv1 dlinear_ETTm1_336_exog_off_s2021 (batch 32/32)
+DONE GPU0 irmv1 dlinear_ETTm1_336_exog_off_s2021
+START GPU0 foil_risk_variance dlinear_ETTm1_336_exog_off_s2021 (batch 32/32)
+DONE GPU1 irmv1 patchtst_Weather_96_exog_on_s2021
+START GPU1 foil_risk_variance dlinear_ETTm2_336_exog_off_s2021 (batch 32/32)
+DONE GPU0 foil_risk_variance dlinear_ETTm1_336_exog_off_s2021
+START GPU0 irmv1 itransformer_ETTm2_336_exog_on_s2021 (batch 8/8)
+DONE GPU1 foil_risk_variance dlinear_ETTm2_336_exog_off_s2021
+START GPU1 irmv1 dlinear_ETTm2_336_exog_off_s2021 (batch 32/32)
+DONE GPU1 irmv1 dlinear_ETTm2_336_exog_off_s2021
+START GPU1 foil_risk_variance moderntcn_ETTm2_336_exog_off_s2021 (batch 8/8)
+DONE GPU0 irmv1 itransformer_ETTm2_336_exog_on_s2021
+START GPU0 foil_risk_variance itransformer_ETTm2_336_exog_on_s2021 (batch 8/8)
+DONE GPU1 foil_risk_variance moderntcn_ETTm2_336_exog_off_s2021
+START GPU1 irmv1 moderntcn_ETTm2_336_exog_off_s2021 (batch 8/8)
+FAILED GPU1 irmv1 moderntcn_ETTm2_336_exog_off_s2021 /data/OuXiaoyu/Time-Series-Library-FPEM/results/fpem_full_invariance_irmv1_foil_20261209/logs/moderntcn_ETTm2_336_exog_off_s2021/irmv1_mb8_attempt1.log
+FAILED GPU2 irmv1 itransformer_Weather_96_exog_on_s2021 /data/OuXiaoyu/Time-Series-Library-FPEM/results/fpem_full_invariance_irmv1_foil_20261209/logs/itransformer_Weather_96_exog_on_s2021/irmv1_mb8_attempt1.log
+FAILED GPU3 irmv1 moderntcn_Electricity_336_exog_on_s2021 /data/OuXiaoyu/Time-Series-Library-FPEM/results/fpem_full_invariance_irmv1_foil_20261209/logs/moderntcn_Electricity_336_exog_on_s2021/irmv1_mb1_attempt1.log
+START GPU1 irmv1 dlinear_ETTm1_192_exog_off_s2021 (batch 32/32)
+START GPU2 foil_risk_variance moderntcn_ETTm1_192_exog_off_s2021 (batch 8/8)
+START GPU3 irmv1 patchtst_ETTm1_192_exog_on_s2021 (batch 8/8)

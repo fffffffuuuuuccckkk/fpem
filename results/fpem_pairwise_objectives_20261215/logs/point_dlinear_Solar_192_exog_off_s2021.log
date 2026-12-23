@@ -1,0 +1,20 @@
+train 36505
+val 5065
+test 10321
+FIT R3 Updated dlinear_Solar_192_exog_off_s2021
+F03+PairwiseR3 epoch=0 VAL MSE=0.24202421 (anchor=0.24202421)
+F03+PairwiseR3 TRAIN epoch=1 {'loss_total': 0.7831971261357955, 'loss_env_fit': 0.18150961269027419, 'loss_shrink': 0.6016875124456857, 'delta_mean_norm': 4.704042667132537, 'environment_soft_mass': [15394.506781101227, 21110.493188858032], 'environment_pairwise_mass_mean': 0.01605170882203541}
+F03+PairwiseR3 epoch=1 VAL MSE=0.2420342 (anchor=0.24202421)
+F03+PairwiseR3 TRAIN epoch=2 {'loss_total': 0.7056390660590561, 'loss_env_fit': 0.18141352306602918, 'loss_shrink': 0.5242255423300162, 'delta_mean_norm': 4.284115010538325, 'environment_soft_mass': [15394.506771564484, 21110.493163108826], 'environment_pairwise_mass_mean': 0.016051708796829364}
+F03+PairwiseR3 epoch=2 VAL MSE=0.24261131 (anchor=0.24202421)
+F03+PairwiseR3 TRAIN epoch=3 {'loss_total': 1.0805195476450082, 'loss_env_fit': 0.1817927377360469, 'loss_shrink': 0.8987268093857318, 'delta_mean_norm': 3.6594528103867487, 'environment_soft_mass': [15394.50675201416, 21110.493206977844], 'environment_pairwise_mass_mean': 0.016051708810708}
+F03+PairwiseR3 epoch=3 VAL MSE=0.2422336 (anchor=0.24202421)
+FIT R3 NoA0 dlinear_Solar_192_exog_off_s2021
+F03+PairwiseR3 epoch=0 VAL MSE=0.2493371 (anchor=0.2493371)
+F03+PairwiseR3 TRAIN epoch=1 {'loss_total': 0.8290036320123032, 'loss_env_fit': 0.17580833694262468, 'loss_shrink': 0.6531952956673781, 'delta_mean_norm': 4.718884721848593, 'environment_soft_mass': [15394.506781101227, 21110.493188858032], 'environment_pairwise_mass_mean': 0.01605170882203541}
+F03+PairwiseR3 epoch=1 VAL MSE=0.24937214 (anchor=0.2493371)
+F03+PairwiseR3 TRAIN epoch=2 {'loss_total': 0.7723837256382596, 'loss_env_fit': 0.17574709956286103, 'loss_shrink': 0.596636625534336, 'delta_mean_norm': 4.476582192728053, 'environment_soft_mass': [15394.506771564484, 21110.493163108826], 'environment_pairwise_mass_mean': 0.016051708796829364}
+F03+PairwiseR3 epoch=2 VAL MSE=0.24987726 (anchor=0.2493371)
+F03+PairwiseR3 TRAIN epoch=3 {'loss_total': 0.8497041264195554, 'loss_env_fit': 0.17561464828998158, 'loss_shrink': 0.6740894796376378, 'delta_mean_norm': 3.37709255661969, 'environment_soft_mass': [15394.50675201416, 21110.493206977844], 'environment_pairwise_mass_mean': 0.016051708810708}
+F03+PairwiseR3 epoch=3 VAL MSE=0.24952938 (anchor=0.2493371)
+COMPLETE dlinear_Solar_192_exog_off_s2021 {'A0': 0.3171600526506929, 'A0+PlainR3': 0.28918950846934954, 'F03': 0.3171600526506929, 'F03+R3': 0.3171600526506929, 'NoA0+F03': 0.3079570631115798, 'NoA0+F03+R3': 0.3079570631115798}

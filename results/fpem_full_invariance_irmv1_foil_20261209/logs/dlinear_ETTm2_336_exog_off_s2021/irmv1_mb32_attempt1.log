@@ -1,0 +1,21 @@
+train 34129
+Environment artifact: /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/environments/ETTm2/pred_336/exog_off/dlinear/seed_2021/a1e0f3ee4610b5574cc0c31953326d0d71938e2c088888706df74729cf66c627
+val 11185
+F03 objective=irmv1 A0_selection_val_mse=0.25262936 lr_candidates=[0.0001] epochs=30
+F03 irmv1: first optimizer step completed (logical batch 32, microbatch 32, lr=0.0001)
+F03 IRMv1 lambda=1 lr=0.0001 epoch=1 selection_val_mse=0.2803206
+F03 IRMv1 lambda=1 lr=0.0001 epoch=2 selection_val_mse=0.27718937
+F03 IRMv1 lambda=1 lr=0.0001 epoch=3 selection_val_mse=0.29479515
+F03 IRMv1 lambda=1 lr=0.0001 epoch=4 selection_val_mse=0.29265064
+F03 IRMv1 lambda=1 lr=0.0001 epoch=5 selection_val_mse=0.29673919
+F03 IRMv1 lambda=1 lr=0.0001 epoch=6 selection_val_mse=0.30532539
+F03 IRMv1 lambda=1 lr=0.0001 epoch=7 selection_val_mse=0.28087933
+F03 IRMv1 lambda=1 lr=0.0001 epoch=8 selection_val_mse=0.2862714
+F03 IRMv1 lambda=1 lr=0.0001 epoch=9 selection_val_mse=0.29622772
+F03 IRMv1 lambda=1 lr=0.0001 epoch=10 selection_val_mse=0.29759095
+F03 IRMv1 lambda=1 lr=0.0001 epoch=11 selection_val_mse=0.29144009
+F03 IRMv1 lambda=1 lr=0.0001 epoch=12 selection_val_mse=0.31590116
+F03 early stop lr=0.0001 epoch=12
+val 11185
+test 11185
+F03 complete: /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/experiments/ETTm2/pred_336/exog_off/dlinear/seed_2021/fpem_full_invariance_irmv1_foil_20261209_irmv1_mb32

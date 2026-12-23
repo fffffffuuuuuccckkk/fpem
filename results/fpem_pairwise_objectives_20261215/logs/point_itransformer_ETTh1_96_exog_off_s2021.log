@@ -1,0 +1,28 @@
+train 8449
+val 2785
+test 2785
+FIT R3 Updated itransformer_ETTh1_96_exog_off_s2021
+F03+PairwiseR3 epoch=0 VAL MSE=0.72181307 (anchor=0.72181307)
+F03+PairwiseR3 TRAIN epoch=1 {'loss_total': 0.1853701992420942, 'loss_env_fit': 0.15144367827150382, 'loss_shrink': 0.03392652103099573, 'delta_mean_norm': 1.0695216381729022, 'environment_soft_mass': [3356.1797162778676, 5092.820293903351], 'environment_pairwise_mass_mean': 0.017318373516793682}
+F03+PairwiseR3 epoch=1 VAL MSE=0.72639383 (anchor=0.72181307)
+F03+PairwiseR3 TRAIN epoch=2 {'loss_total': 0.1569936450543044, 'loss_env_fit': 0.14964458940014755, 'loss_shrink': 0.007349055466327121, 'delta_mean_norm': 0.5697126159450404, 'environment_soft_mass': [3356.179708726704, 5092.820290505886], 'environment_pairwise_mass_mean': 0.017318373374598614}
+F03+PairwiseR3 epoch=2 VAL MSE=0.71777927 (anchor=0.72181307)
+F03+PairwiseR3 TRAIN epoch=3 {'loss_total': 0.16880237046311292, 'loss_env_fit': 0.1502241316593276, 'loss_shrink': 0.018578239071751358, 'delta_mean_norm': 0.8493974538001242, 'environment_soft_mass': [3356.1797182713635, 5092.820283770561], 'environment_pairwise_mass_mean': 0.01731837342982321}
+F03+PairwiseR3 epoch=3 VAL MSE=0.72203792 (anchor=0.72181307)
+F03+PairwiseR3 TRAIN epoch=4 {'loss_total': 0.16542988344859422, 'loss_env_fit': 0.14981085559026294, 'loss_shrink': 0.015619027685451292, 'delta_mean_norm': 0.7553672320900027, 'environment_soft_mass': [3356.179717287887, 5092.820287823677], 'environment_pairwise_mass_mean': 0.017318373434342588}
+F03+PairwiseR3 epoch=4 VAL MSE=0.72429267 (anchor=0.72181307)
+F03+PairwiseR3 TRAIN epoch=5 {'loss_total': 0.19234225372969577, 'loss_env_fit': 0.15131815267972148, 'loss_shrink': 0.04102410045451176, 'delta_mean_norm': 0.9447273065711157, 'environment_soft_mass': [3356.1797160815913, 5092.820285916328], 'environment_pairwise_mass_mean': 0.017318373445806376}
+F03+PairwiseR3 epoch=5 VAL MSE=0.72253758 (anchor=0.72181307)
+FIT R3 NoA0 itransformer_ETTh1_96_exog_off_s2021
+F03+PairwiseR3 epoch=0 VAL MSE=0.69320036 (anchor=0.69320036)
+F03+PairwiseR3 TRAIN epoch=1 {'loss_total': 0.24873467246686684, 'loss_env_fit': 0.20725580735634963, 'loss_shrink': 0.041478864689829247, 'delta_mean_norm': 1.153644289155164, 'environment_soft_mass': [3356.1797162778676, 5092.820293903351], 'environment_pairwise_mass_mean': 0.017318373516793682}
+F03+PairwiseR3 epoch=1 VAL MSE=0.6980937 (anchor=0.69320036)
+F03+PairwiseR3 TRAIN epoch=2 {'loss_total': 0.21236023126953327, 'loss_env_fit': 0.20485694524606654, 'loss_shrink': 0.00750328607243584, 'delta_mean_norm': 0.5700527880407393, 'environment_soft_mass': [3356.179708726704, 5092.820290505886], 'environment_pairwise_mass_mean': 0.017318373374598614}
+F03+PairwiseR3 epoch=2 VAL MSE=0.68618574 (anchor=0.69320036)
+F03+PairwiseR3 TRAIN epoch=3 {'loss_total': 0.2233859784191269, 'loss_env_fit': 0.205324162994846, 'loss_shrink': 0.018061815568542795, 'delta_mean_norm': 0.8437646280055724, 'environment_soft_mass': [3356.1797182713635, 5092.820283770561], 'environment_pairwise_mass_mean': 0.01731837342982321}
+F03+PairwiseR3 epoch=3 VAL MSE=0.69881924 (anchor=0.69320036)
+F03+PairwiseR3 TRAIN epoch=4 {'loss_total': 0.22437874281642028, 'loss_env_fit': 0.205738840591401, 'loss_shrink': 0.01863990249280623, 'delta_mean_norm': 0.8038861487571806, 'environment_soft_mass': [3356.179717287887, 5092.820287823677], 'environment_pairwise_mass_mean': 0.017318373434342588}
+F03+PairwiseR3 epoch=4 VAL MSE=0.69949724 (anchor=0.69320036)
+F03+PairwiseR3 TRAIN epoch=5 {'loss_total': 0.2567791368749272, 'loss_env_fit': 0.20714498080506327, 'loss_shrink': 0.04963415669412713, 'delta_mean_norm': 1.0216271703956339, 'environment_soft_mass': [3356.1797160815913, 5092.820285916328], 'environment_pairwise_mass_mean': 0.017318373445806376}
+F03+PairwiseR3 epoch=5 VAL MSE=0.69190005 (anchor=0.69320036)
+COMPLETE itransformer_ETTh1_96_exog_off_s2021 {'A0': 0.4088894854738929, 'A0+PlainR3': 0.4099495218082538, 'F03': 0.4120884121833585, 'F03+R3': 0.41263170315005804, 'NoA0+F03': 0.3786098246902229, 'NoA0+F03+R3': 0.37729468817831235}

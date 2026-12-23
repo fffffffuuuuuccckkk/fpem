@@ -1,0 +1,24 @@
+METHOD patchtst_Electricity_336_exog_on_s2021 scalar_eiil A0=3be2ae2d1b79e5f4e6cb29ee2b82782f0a9263b0b4f5f2c6aab82f25165d84df
+train 17981
+TRAIN-only EIIL: streaming 17981 windows from /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/A0/Electricity/pred_336/exog_on/patchtst/seed_2021/fpem_a0_tslib10_20261208/checkpoint.pt
+val 2297
+test 4925
+Extracting Electricity train: 17981 history windows
+Extracting Electricity val: 2297 history windows
+Extracting Electricity test: 4925 history windows
+Purged TRAIN soft q MAE {'M0': 0.3428631752116578, 'M1': 0.45463762312419953, 'M2': 0.48411652252971776, 'M3': 0.45266168208030266, 'M5': 0.45456761370932747, 'M4': 0.45266168208030266, 'Fusion': 0.3975074313979644, 'M0_fit_only': 0.3205660816675297, 'TrainPrior': 0.3538444510250808}
+Complete environment matching: /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/experiments/Electricity/pred_336/exog_on/patchtst/seed_2021/fpem_env_matrix_20261209_scalar_eiil/EnvironmentMatching
+METHOD_COMPLETE patchtst_Electricity_336_exog_on_s2021 scalar_eiil
+METHOD patchtst_Electricity_336_exog_on_s2021 tensor_eiil A0=3be2ae2d1b79e5f4e6cb29ee2b82782f0a9263b0b4f5f2c6aab82f25165d84df
+train 17981
+TRAIN-only tensor EIIL (17981, 336, 321); temporary gradient size 14.45 GiB
+Writing exact tensor gradients on /data/OuXiaoyu/Time-Series-Library-FPEM/results/fpem_env_matrix_20261209/scratch
+Tensor EIIL solving (17981, 336, 321) for 100 steps
+val 2297
+test 4925
+Extracting Electricity train: 17981 history windows
+Extracting Electricity val: 2297 history windows
+Extracting Electricity test: 4925 history windows
+Purged TRAIN soft q MAE {'M0': 0.00276590473460455, 'M1': 0.002289980376186434, 'M2': 0.0022889009310357185, 'M3': 0.002290353484427117, 'M5': 0.0023838313876395063, 'M4': 0.002290353484427117, 'Fusion': 0.0025397330068673532, 'M0_fit_only': 0.0038064808132004563, 'TrainPrior': 0.002288452369453263}
+Complete environment matching: /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/experiments/Electricity/pred_336/exog_on/patchtst/seed_2021/fpem_env_matrix_20261209_tensor_eiil/EnvironmentMatching
+METHOD_COMPLETE patchtst_Electricity_336_exog_on_s2021 tensor_eiil

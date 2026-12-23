@@ -1,0 +1,23 @@
+train 36456
+Environment artifact: /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/environments/Weather/pred_336/exog_off/dlinear/seed_2021/712ef41a29c5532b021ec66e28698a8117422c6e8e62332ec0309df806583aa8
+val 4935
+F03 objective=irmv1 A0_selection_val_mse=0.57788774 lr_candidates=[0.0001] epochs=30
+F03 irmv1: first optimizer step completed (logical batch 32, microbatch 32, lr=0.0001)
+F03 IRMv1 lambda=1 lr=0.0001 epoch=1 selection_val_mse=0.5783436
+F03 IRMv1 lambda=1 lr=0.0001 epoch=2 selection_val_mse=0.57832798
+F03 IRMv1 lambda=1 lr=0.0001 epoch=3 selection_val_mse=0.58238066
+F03 IRMv1 lambda=1 lr=0.0001 epoch=4 selection_val_mse=0.57567196
+F03 IRMv1 lambda=1 lr=0.0001 epoch=5 selection_val_mse=0.58081562
+F03 IRMv1 lambda=1 lr=0.0001 epoch=6 selection_val_mse=0.58189351
+F03 IRMv1 lambda=1 lr=0.0001 epoch=7 selection_val_mse=0.57931932
+F03 IRMv1 lambda=1 lr=0.0001 epoch=8 selection_val_mse=0.57896159
+F03 IRMv1 lambda=1 lr=0.0001 epoch=9 selection_val_mse=0.57761501
+F03 IRMv1 lambda=1 lr=0.0001 epoch=10 selection_val_mse=0.57590638
+F03 IRMv1 lambda=1 lr=0.0001 epoch=11 selection_val_mse=0.58089384
+F03 IRMv1 lambda=1 lr=0.0001 epoch=12 selection_val_mse=0.57991831
+F03 IRMv1 lambda=1 lr=0.0001 epoch=13 selection_val_mse=0.58074702
+F03 IRMv1 lambda=1 lr=0.0001 epoch=14 selection_val_mse=0.57794122
+F03 early stop lr=0.0001 epoch=14
+val 4935
+test 10204
+F03 complete: /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/experiments/Weather/pred_336/exog_off/dlinear/seed_2021/fpem_full_invariance_irmv1_foil_20261209_irmv1_mb32

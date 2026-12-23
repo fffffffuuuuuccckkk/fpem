@@ -1,0 +1,16 @@
+train 11849
+val 1421
+R3 lr=0.0001 epoch=1 val_mse=0.496781462
+R3 lr=0.0001 epoch=2 val_mse=0.497727191
+R3 lr=0.0001 epoch=3 val_mse=0.498364004
+R3 lr=0.0003 epoch=1 val_mse=0.49848531
+R3 lr=0.0003 epoch=2 val_mse=0.497620462
+R3 lr=0.0003 epoch=3 val_mse=0.498066866
+R3 lr=0.001 epoch=1 val_mse=0.497935947
+R3 lr=0.001 epoch=2 val_mse=0.498115121
+R3 lr=0.001 epoch=3 val_mse=0.498038093
+R3 lr=0.003 epoch=1 val_mse=0.497422466
+R3 lr=0.003 epoch=2 val_mse=0.497646195
+R3 lr=0.003 epoch=3 val_mse=0.497809538
+test 3173
+COMPLETE dlinear_Traffic_336_exog_off_s2021 {'mse': 0.6029802906774783, 'mae': 0.35852562979212765, 'rows': 3173}

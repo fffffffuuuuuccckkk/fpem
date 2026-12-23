@@ -1,0 +1,34 @@
+START ETTh1_pred24_patchtst_off_s2021 GPU 3
+COMPLETE ETTh1_pred24_patchtst_off_s2021 GPU 3 exit 0
+START ETTh2_pred24_dlinear_off_s2021 GPU 3
+COMPLETE ETTh2_pred24_dlinear_off_s2021 GPU 3 exit 0
+START ETTh2_pred24_itransformer_on_s2021 GPU 3
+COMPLETE ETTh2_pred24_itransformer_on_s2021 GPU 3 exit 0
+START ETTh2_pred24_patchtst_off_s2021 GPU 3
+COMPLETE ETTh2_pred24_patchtst_off_s2021 GPU 3 exit 0
+START ETTm1_pred24_patchtst_off_s2021 GPU 3
+COMPLETE ETTm1_pred24_patchtst_off_s2021 GPU 3 exit 0
+START ETTm2_pred24_dlinear_off_s2021 GPU 3
+START ETTm2_pred24_itransformer_on_s2021 GPU 2
+COMPLETE ETTm2_pred24_dlinear_off_s2021 GPU 3 exit 0
+START ETTm2_pred24_patchtst_on_s2021 GPU 3
+COMPLETE ETTm2_pred24_itransformer_on_s2021 GPU 2 exit 0
+START ExchangeRate_pred30_itransformer_on_s2021 GPU 2
+COMPLETE ETTm2_pred24_patchtst_on_s2021 GPU 3 exit 0
+START ExchangeRate_pred30_patchtst_on_s2021 GPU 3
+COMPLETE ExchangeRate_pred30_itransformer_on_s2021 GPU 2 exit 0
+START Solar_pred24_dlinear_off_s2021 GPU 2
+COMPLETE ExchangeRate_pred30_patchtst_on_s2021 GPU 3 exit 0
+START Solar_pred24_itransformer_off_s2021 GPU 3
+COMPLETE Solar_pred24_itransformer_off_s2021 GPU 3 exit 0
+START Solar_pred24_patchtst_off_s2021 GPU 3
+COMPLETE Solar_pred24_dlinear_off_s2021 GPU 2 exit 0
+START Solar_pred24_patchtst_on_s2021 GPU 2
+COMPLETE Solar_pred24_patchtst_off_s2021 GPU 3 exit 0
+START Traffic_pred24_itransformer_off_s2021 GPU 3
+COMPLETE Solar_pred24_patchtst_on_s2021 GPU 2 exit 0
+START Traffic_pred24_itransformer_on_s2021 GPU 2
+COMPLETE Traffic_pred24_itransformer_on_s2021 GPU 2 exit 0
+START Traffic_pred24_patchtst_off_s2021 GPU 2
+COMPLETE Traffic_pred24_itransformer_off_s2021 GPU 3 exit 0
+START Traffic_pred24_patchtst_on_s2021 GPU 3

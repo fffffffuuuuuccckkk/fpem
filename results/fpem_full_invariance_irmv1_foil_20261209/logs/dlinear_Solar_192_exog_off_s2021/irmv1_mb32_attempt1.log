@@ -1,0 +1,31 @@
+train 36505
+Environment artifact: /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/environments/Solar/pred_192/exog_off/dlinear/seed_2021/d8961013aeb1257af3643f50432aa91a23007db640675cedbbbc92e69a80fc0e
+val 5065
+F03 objective=irmv1 A0_selection_val_mse=0.24202421 lr_candidates=[0.0001] epochs=30
+F03 irmv1: first optimizer step completed (logical batch 32, microbatch 32, lr=0.0001)
+F03 IRMv1 lambda=1 lr=0.0001 epoch=1 selection_val_mse=0.24290061
+F03 IRMv1 lambda=1 lr=0.0001 epoch=2 selection_val_mse=0.24361987
+F03 IRMv1 lambda=1 lr=0.0001 epoch=3 selection_val_mse=0.24288535
+F03 IRMv1 lambda=1 lr=0.0001 epoch=4 selection_val_mse=0.24316546
+F03 IRMv1 lambda=1 lr=0.0001 epoch=5 selection_val_mse=0.24253574
+F03 IRMv1 lambda=1 lr=0.0001 epoch=6 selection_val_mse=0.24268898
+F03 IRMv1 lambda=1 lr=0.0001 epoch=7 selection_val_mse=0.24239378
+F03 IRMv1 lambda=1 lr=0.0001 epoch=8 selection_val_mse=0.24281837
+F03 IRMv1 lambda=1 lr=0.0001 epoch=9 selection_val_mse=0.24277269
+F03 IRMv1 lambda=1 lr=0.0001 epoch=10 selection_val_mse=0.24367172
+F03 IRMv1 lambda=1 lr=0.0001 epoch=11 selection_val_mse=0.24293115
+F03 IRMv1 lambda=1 lr=0.0001 epoch=12 selection_val_mse=0.24227436
+F03 IRMv1 lambda=1 lr=0.0001 epoch=13 selection_val_mse=0.2426169
+F03 IRMv1 lambda=1 lr=0.0001 epoch=14 selection_val_mse=0.243471
+F03 IRMv1 lambda=1 lr=0.0001 epoch=15 selection_val_mse=0.24337747
+F03 IRMv1 lambda=1 lr=0.0001 epoch=16 selection_val_mse=0.24278565
+F03 IRMv1 lambda=1 lr=0.0001 epoch=17 selection_val_mse=0.24256217
+F03 IRMv1 lambda=1 lr=0.0001 epoch=18 selection_val_mse=0.24262734
+F03 IRMv1 lambda=1 lr=0.0001 epoch=19 selection_val_mse=0.24261082
+F03 IRMv1 lambda=1 lr=0.0001 epoch=20 selection_val_mse=0.24278152
+F03 IRMv1 lambda=1 lr=0.0001 epoch=21 selection_val_mse=0.2432192
+F03 IRMv1 lambda=1 lr=0.0001 epoch=22 selection_val_mse=0.24296442
+F03 early stop lr=0.0001 epoch=22
+val 5065
+test 10321
+F03 complete: /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/experiments/Solar/pred_192/exog_off/dlinear/seed_2021/fpem_full_invariance_irmv1_foil_20261209_irmv1_mb32

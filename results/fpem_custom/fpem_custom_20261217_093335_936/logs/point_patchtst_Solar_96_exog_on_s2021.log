@@ -1,0 +1,6 @@
+train 36601
+val 5161
+F03 objective=calibration_gradient A0_selection_val_mse=0.17075042 lr_candidates=[0.0001] epochs=30
+F03 calibration_gradient lr=0.0001 epoch=1 {'epoch': 1, 'selection_mse': 0.1681601598602806, 'train_mse': 0.31995239289584493, 'train_penalty': 0.0, 'L_avg': 0.18371088979669334, 'L_deltaR': 0.0, 'environment_gradient_norms': [0.0, 0.0], 'train_loss': 0.18371088979669334, 'w_avg': 1.0, 'w_grad': 0.0}
+F03 calibration_gradient lr=0.0001 epoch=2 {'epoch': 2, 'selection_mse': 0.1632179388118883, 'train_mse': 0.31076088054597495, 'train_penalty': 0.0, 'L_avg': 0.17721325387428968, 'L_deltaR': 0.0, 'environment_gradient_norms': [0.0, 0.0], 'train_loss': 0.17721325387428968, 'w_avg': 1.0, 'w_grad': 0.0}
+F03 calibration_gradient lr=0.0001 epoch=3 {'epoch': 3, 'selection_mse': 0.16657715732855688, 'train_mse': 0.30643765750597324, 'train_penalty': 0.0, 'L_avg': 0.17437371328602963, 'L_deltaR': 0.0, 'environment_gradient_norms': [0.0, 0.0], 'train_loss': 0.17437371328602963, 'w_avg': 1.0, 'w_grad': 0.0}

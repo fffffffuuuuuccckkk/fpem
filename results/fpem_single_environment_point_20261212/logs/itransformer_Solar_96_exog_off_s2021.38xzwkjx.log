@@ -1,0 +1,30 @@
+train 36601
+val 5161
+STAGE SHARED F03 itransformer_Solar_96_exog_off_s2021
+F03 objective=foil_risk_variance A0_selection_val_mse=0.16111091 lr_candidates=[0.0001] epochs=30
+F03 foil_risk_variance: first optimizer step completed (logical batch 8, microbatch 4, lr=0.0001)
+F03 FOIL lr=0.0001 epoch=1 w_avg=0.8 w_var=0.2 selection_val_mse=0.15858774
+F03 FOIL lr=0.0001 epoch=2 w_avg=0.8 w_var=0.2 selection_val_mse=0.16583491
+F03 FOIL lr=0.0001 epoch=3 w_avg=0.8 w_var=0.2 selection_val_mse=0.16208847
+F03 FOIL lr=0.0001 epoch=4 w_avg=0.8 w_var=0.2 selection_val_mse=0.16720922
+F03 FOIL lr=0.0001 epoch=5 w_avg=0.8 w_var=0.2 selection_val_mse=0.1549858
+F03 FOIL lr=0.0001 epoch=6 w_avg=0.8 w_var=0.2 selection_val_mse=0.16509064
+F03 FOIL lr=0.0001 epoch=7 w_avg=0.8 w_var=0.2 selection_val_mse=0.16421782
+F03 FOIL lr=0.0001 epoch=8 w_avg=0.8 w_var=0.2 selection_val_mse=0.16972125
+F03 FOIL lr=0.0001 epoch=9 w_avg=0.8 w_var=0.2 selection_val_mse=0.16212395
+F03 FOIL lr=0.0001 epoch=10 w_avg=0.8 w_var=0.2 selection_val_mse=0.15990641
+F03 FOIL lr=0.0001 epoch=11 w_avg=0.8 w_var=0.2 selection_val_mse=0.15827881
+F03 FOIL lr=0.0001 epoch=12 w_avg=0.7 w_var=0.3 selection_val_mse=0.16851803
+F03 FOIL lr=0.0001 epoch=13 w_avg=0.7 w_var=0.3 selection_val_mse=0.17075003
+F03 FOIL lr=0.0001 epoch=14 w_avg=0.7 w_var=0.3 selection_val_mse=0.16029443
+F03 FOIL lr=0.0001 epoch=15 w_avg=0.7 w_var=0.3 selection_val_mse=0.1595054
+F03 early stop lr=0.0001 epoch=15
+STAGE SingleEnv R3 itransformer_Solar_96_exog_off_s2021
+Computing shared affine-loss TRAIN centers once: 36601 windows, 2 environments
+F03+ConfidenceR3 epoch=0 VAL MSE=0.1549858 (F03=0.1549858)
+F03+ConfidenceR3 epoch=1 VAL MSE=0.14589581 (F03=0.1549858)
+F03+ConfidenceR3 epoch=2 VAL MSE=0.14690663 (F03=0.1549858)
+F03+ConfidenceR3 epoch=3 VAL MSE=0.14605871 (F03=0.1549858)
+F03+ConfidenceR3 epoch=4 VAL MSE=0.14621883 (F03=0.1549858)
+test 10417
+COMPLETE itransformer_Solar_96_exog_off_s2021 {'SingleEnv': {'f03_minus_real_f03': {'mse': 0.005617910234904738, 'mae': -0.00801770861402279}, 'combined_minus_real_combined': {'mse': 0.004398269388974252, 'mae': 0.0019099597319832406}, 'r3_increment': {'mse': -0.008042486791300013, 'mae': -0.008766097387865629}}}

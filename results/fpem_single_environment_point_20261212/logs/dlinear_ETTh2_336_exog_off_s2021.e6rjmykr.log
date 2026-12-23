@@ -1,0 +1,6 @@
+train 8209
+val 2545
+REUSE PHASE shared_F03 /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/experiments/ETTh2/pred_336/exog_off/dlinear/seed_2021/fpem_degenerate_environment_point_20261212/shared_F03/checkpoint.pt
+REUSE PHASE SingleEnv /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/experiments/ETTh2/pred_336/exog_off/dlinear/seed_2021/fpem_degenerate_environment_point_20261212/SingleEnv+F03+ConfidenceR3/checkpoint.pt
+test 2545
+COMPLETE dlinear_ETTh2_336_exog_off_s2021 {'SingleEnv': {'f03_minus_real_f03': {'mse': -0.0008834982964071036, 'mae': -0.0007464544889506097}, 'combined_minus_real_combined': {'mse': -0.0008834982964071036, 'mae': -0.0007464544889506097}, 'r3_increment': {'mse': 0.0, 'mae': 0.0}}}

@@ -1,0 +1,28 @@
+train 8353
+val 2689
+STAGE SHARED F03 itransformer_ETTh1_192_exog_off_s2021
+F03 objective=foil_risk_variance A0_selection_val_mse=1.0198694 lr_candidates=[0.0001] epochs=30
+F03 foil_risk_variance: first optimizer step completed (logical batch 8, microbatch 8, lr=0.0001)
+F03 FOIL lr=0.0001 epoch=1 w_avg=0.8 w_var=0.2 selection_val_mse=1.0228929
+F03 FOIL lr=0.0001 epoch=2 w_avg=0.8 w_var=0.2 selection_val_mse=1.0246304
+F03 FOIL lr=0.0001 epoch=3 w_avg=0.8 w_var=0.2 selection_val_mse=1.0303402
+F03 FOIL lr=0.0001 epoch=4 w_avg=0.8 w_var=0.2 selection_val_mse=1.0406461
+F03 FOIL lr=0.0001 epoch=5 w_avg=0.8 w_var=0.2 selection_val_mse=1.0434727
+F03 FOIL lr=0.0001 epoch=6 w_avg=0.8 w_var=0.2 selection_val_mse=1.0431696
+F03 FOIL lr=0.0001 epoch=7 w_avg=0.8 w_var=0.2 selection_val_mse=1.0428909
+F03 FOIL lr=0.0001 epoch=8 w_avg=0.8 w_var=0.2 selection_val_mse=1.0704366
+F03 FOIL lr=0.0001 epoch=9 w_avg=0.8 w_var=0.2 selection_val_mse=1.0549203
+F03 FOIL lr=0.0001 epoch=10 w_avg=0.8 w_var=0.2 selection_val_mse=1.064126
+F03 FOIL lr=0.0001 epoch=11 w_avg=0.8 w_var=0.2 selection_val_mse=1.0614611
+F03 FOIL lr=0.0001 epoch=12 w_avg=0.7 w_var=0.3 selection_val_mse=1.0625336
+F03 early stop lr=0.0001 epoch=12
+STAGE SingleEnv R3 itransformer_ETTh1_192_exog_off_s2021
+Computing shared affine-loss TRAIN centers once: 8353 windows, 2 environments
+F03+ConfidenceR3 epoch=0 VAL MSE=1.0170906 (F03=1.0170906)
+F03+ConfidenceR3 epoch=1 VAL MSE=0.97694417 (F03=1.0170906)
+F03+ConfidenceR3 epoch=2 VAL MSE=0.97435076 (F03=1.0170906)
+F03+ConfidenceR3 epoch=3 VAL MSE=0.97733037 (F03=1.0170906)
+F03+ConfidenceR3 epoch=4 VAL MSE=0.97657543 (F03=1.0170906)
+F03+ConfidenceR3 epoch=5 VAL MSE=0.97508788 (F03=1.0170906)
+test 2689
+COMPLETE itransformer_ETTh1_192_exog_off_s2021 {'SingleEnv': {'f03_minus_real_f03': {'mse': 4.555807450801197e-05, 'mae': -1.2903204704706184e-05}, 'combined_minus_real_combined': {'mse': 6.079291774346851e-05, 'mae': 5.2146190536506154e-05}, 'r3_increment': {'mse': -0.0017429585752435917, 'mae': -0.0008567068927357036}}}

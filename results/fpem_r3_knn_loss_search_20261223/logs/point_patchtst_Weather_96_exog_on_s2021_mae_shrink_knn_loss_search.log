@@ -1,0 +1,15 @@
+train 36696
+val 5175
+estimating training confidence with earlier, non-overlapping historical windows
+KNN TRAIN diagnostics {'neighbors': 32, 'tau': 0.8806900382041931, 'supported_windows': 3058, 'zero_support_fraction': 0.0, 'future_spread': 'weighted_variance_of_quarter_mean_changes', 'shrink_scale': 'correction_divided_by_train_residual_std_without_centering'}
+replaying coarse OOF ridge 1
+replaying coarse OOF ridge 2
+replaying coarse OOF ridge 3
+replaying coarse OOF ridge 4
+R3 loss trial 1/36 {'fit_squared': False, 'shrink_squared': True, 'shrink_weight': 0.0, 'l2': 0.0} VAL {'rows': 5175, 'mse': 0.3772200471953313, 'mae': 0.25927794494363376}
+R3 loss trial 2/36 {'fit_squared': False, 'shrink_squared': True, 'shrink_weight': 0.0, 'l2': 0.01} VAL {'rows': 5175, 'mse': 0.37296851266128267, 'mae': 0.254163292311453}
+R3 loss trial 3/36 {'fit_squared': False, 'shrink_squared': False, 'shrink_weight': 0.1, 'l2': 0.0} VAL {'rows': 5175, 'mse': 0.38065869128803864, 'mae': 0.2585595700727318}
+R3 loss trial 4/36 {'fit_squared': False, 'shrink_squared': True, 'shrink_weight': 0.1, 'l2': 0.0} VAL {'rows': 5175, 'mse': 0.3811426861420054, 'mae': 0.25909290865749107}
+R3 loss trial 5/36 {'fit_squared': False, 'shrink_squared': False, 'shrink_weight': 0.1, 'l2': 0.01} VAL {'rows': 5175, 'mse': 0.37887021570805546, 'mae': 0.2553536518727345}
+R3 loss trial 6/36 {'fit_squared': False, 'shrink_squared': True, 'shrink_weight': 0.1, 'l2': 0.01} VAL {'rows': 5175, 'mse': 0.3782873160392175, 'mae': 0.25547401427109223}
+R3 loss trial 7/36 {'fit_squared': False, 'shrink_squared': False, 'shrink_weight': 0.3, 'l2': 0.0} VAL {'rows': 5175, 'mse': 0.4057193078825718, 'mae': 0.26669690951015274}

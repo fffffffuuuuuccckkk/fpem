@@ -1,0 +1,12 @@
+train 34369
+val 11425
+Computing shared affine-loss TRAIN centers once: 34369 windows, 2 environments
+Confidence R3 epoch=0 VAL MSE=0.38027188 (F03=0.38027188)
+Confidence R3 epoch=1 VAL MSE=0.37242813 (F03=0.38027188)
+Confidence R3 epoch=2 VAL MSE=0.37211909 (F03=0.38027188)
+Confidence R3 epoch=3 VAL MSE=0.37160133 (F03=0.38027188)
+Confidence R3 epoch=4 VAL MSE=0.37427835 (F03=0.38027188)
+Confidence R3 epoch=5 VAL MSE=0.37178126 (F03=0.38027188)
+Confidence R3 epoch=6 VAL MSE=0.37951643 (F03=0.38027188)
+test 11425
+Confidence R3 complete: /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/experiments/ETTm1/pred_96/exog_on/patchtst/seed_2021/fpem_center_loss_ablation_20261213/F03+ConfidenceR3; TEST MSE 0.314065 -> 0.315031

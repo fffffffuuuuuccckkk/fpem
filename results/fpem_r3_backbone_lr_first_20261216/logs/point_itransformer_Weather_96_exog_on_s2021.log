@@ -1,0 +1,19 @@
+train 36696
+val 5175
+R3 SEARCH lr=0.0005 itransformer_Weather_96_exog_on_s2021
+F03+PairwiseR3 epoch=0 VAL MSE=0.47838594 (anchor=0.47838594)
+F03+PairwiseR3 TRAIN epoch=1 {'loss_total': 0.17143794153708372, 'loss_env_fit': 0.1708306103054672, 'loss_shrink': 0.0006073312089559052, 'delta_mean_norm': 9.088554337572006, 'environment_soft_mass': [12387.690691385418, 24308.30929017067], 'environment_pairwise_mass_mean': 0.013842736560800982}
+F03+PairwiseR3 epoch=1 VAL MSE=0.46850455 (anchor=0.47838594)
+F03+PairwiseR3 TRAIN epoch=2 {'loss_total': 0.16966825305557937, 'loss_env_fit': 0.16891935417367296, 'loss_shrink': 0.0007488989387546866, 'delta_mean_norm': 10.021137057916254, 'environment_soft_mass': [12387.690713985823, 24308.30929541588], 'environment_pairwise_mass_mean': 0.013842736583997756}
+F03+PairwiseR3 epoch=2 VAL MSE=0.48149806 (anchor=0.47838594)
+F03+PairwiseR3 TRAIN epoch=3 {'loss_total': 0.16962550635727136, 'loss_env_fit': 0.16885460104938682, 'loss_shrink': 0.0007709053614921847, 'delta_mean_norm': 10.117371256221007, 'environment_soft_mass': [12387.690707925707, 24308.309295475483], 'environment_pairwise_mass_mean': 0.013842736583084098}
+F03+PairwiseR3 epoch=3 VAL MSE=0.48199758 (anchor=0.47838594)
+F03+PairwiseR3 TRAIN epoch=4 {'loss_total': 0.1697244582328631, 'loss_env_fit': 0.1689479794147775, 'loss_shrink': 0.0007764788447498411, 'delta_mean_norm': 10.162063762360416, 'environment_soft_mass': [12387.690710512921, 24308.309292197227], 'environment_pairwise_mass_mean': 0.01384273657318613}
+F03+PairwiseR3 epoch=4 VAL MSE=0.46246049 (anchor=0.47838594)
+F03+PairwiseR3 TRAIN epoch=5 {'loss_total': 0.16924128224185953, 'loss_env_fit': 0.16846860327185537, 'loss_shrink': 0.0007726789191263851, 'delta_mean_norm': 10.130006362390278, 'environment_soft_mass': [12387.690719019622, 24308.30929350853], 'environment_pairwise_mass_mean': 0.013842736583591687}
+F03+PairwiseR3 epoch=5 VAL MSE=0.4673425 (anchor=0.47838594)
+F03+PairwiseR3 TRAIN epoch=6 {'loss_total': 0.1692332254565565, 'loss_env_fit': 0.16846332286492863, 'loss_shrink': 0.0007699026365747993, 'delta_mean_norm': 10.097621343690427, 'environment_soft_mass': [12387.690697429702, 24308.309287071228], 'environment_pairwise_mass_mean': 0.013842736588109219}
+F03+PairwiseR3 epoch=6 VAL MSE=0.46824402 (anchor=0.47838594)
+R3 STOP backbone LR improved frozen F03 on VAL
+test 10444
+COMPLETE itransformer_Weather_96_exog_on_s2021 lr 0.0005 epoch 4 test {'mse': 0.2014907167837398, 'mae': 0.25084834997788663, 'rows': 10444}

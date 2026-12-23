@@ -1,0 +1,24 @@
+METHOD dlinear_ETTm2_336_exog_off_s2021 scalar_eiil A0=4c2292c30366b019357edd7ee70e2303e4383f6aac012b6551dfdd9fd4dec011
+train 34129
+TRAIN-only EIIL: streaming 34129 windows from /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/A0/ETTm2/pred_336/exog_off/dlinear/seed_2021/fpem_dlinear_a0_20261207/checkpoint.pt
+val 11185
+test 11185
+Extracting ETTm2 train: 34129 history windows
+Extracting ETTm2 val: 11185 history windows
+Extracting ETTm2 test: 11185 history windows
+Purged TRAIN soft q MAE {'M0': 0.3227515384562548, 'M1': 0.7013847644296762, 'M2': 0.4997527696576216, 'M3': 0.7021204443735988, 'M5': 0.6859740282205553, 'M4': 0.7021204443735988, 'Fusion': 0.3242080067477158, 'M0_fit_only': 0.40422943372903586, 'TrainPrior': 0.39201347265161607}
+Complete environment matching: /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/experiments/ETTm2/pred_336/exog_off/dlinear/seed_2021/fpem_env_matrix_20261209_scalar_eiil/EnvironmentMatching
+METHOD_COMPLETE dlinear_ETTm2_336_exog_off_s2021 scalar_eiil
+METHOD dlinear_ETTm2_336_exog_off_s2021 tensor_eiil A0=4c2292c30366b019357edd7ee70e2303e4383f6aac012b6551dfdd9fd4dec011
+train 34129
+TRAIN-only tensor EIIL (34129, 336, 7); temporary gradient size 0.60 GiB
+Writing exact tensor gradients on /data/OuXiaoyu/Time-Series-Library-FPEM/results/fpem_env_matrix_20261209/openpai_migration/scratch
+Tensor EIIL solving (34129, 336, 7) for 100 steps
+val 11185
+test 11185
+Extracting ETTm2 train: 34129 history windows
+Extracting ETTm2 val: 11185 history windows
+Extracting ETTm2 test: 11185 history windows
+Purged TRAIN soft q MAE {'M0': 0.006411208240891038, 'M1': 0.058874393513314846, 'M2': 0.0064673685803341395, 'M3': 0.058596401740945186, 'M5': 0.08441001283737483, 'M4': 0.058596401740945186, 'Fusion': 0.006445591377297389, 'M0_fit_only': 0.00682149553374195, 'TrainPrior': 0.006426358946147728}
+Complete environment matching: /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/experiments/ETTm2/pred_336/exog_off/dlinear/seed_2021/fpem_env_matrix_20261209_tensor_eiil/EnvironmentMatching
+METHOD_COMPLETE dlinear_ETTm2_336_exog_off_s2021 tensor_eiil

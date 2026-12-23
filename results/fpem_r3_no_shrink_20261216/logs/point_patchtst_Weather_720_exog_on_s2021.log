@@ -1,0 +1,16 @@
+train 36072
+val 4551
+R3 SEARCH lr=0.0001 patchtst_Weather_720_exog_on_s2021
+F03+PairwiseR3 epoch=0 VAL MSE=0.720785 (anchor=0.720785)
+F03+PairwiseR3 TRAIN epoch=1 {'loss_total': 0.2532544988179635, 'loss_env_fit': 0.2532544988179635, 'loss_shrink': 0.00019896428398114048, 'delta_mean_norm': 17.48017164988802, 'environment_soft_mass': [8011.339836596511, 28060.660138845444], 'environment_pairwise_mass_mean': 0.010653866829584403}
+F03+PairwiseR3 epoch=1 VAL MSE=0.67609306 (anchor=0.720785)
+F03+PairwiseR3 TRAIN epoch=2 {'loss_total': 0.2529775536914283, 'loss_env_fit': 0.2529775536914283, 'loss_shrink': 0.00021232441875054204, 'delta_mean_norm': 18.062416755166964, 'environment_soft_mass': [8011.339851316996, 28060.660150051117], 'environment_pairwise_mass_mean': 0.010653866843939451}
+F03+PairwiseR3 epoch=2 VAL MSE=0.64974965 (anchor=0.720785)
+F03+PairwiseR3 TRAIN epoch=3 {'loss_total': 0.2525762233938497, 'loss_env_fit': 0.2525762233938497, 'loss_shrink': 0.00021163558518293366, 'delta_mean_norm': 18.115151146664324, 'environment_soft_mass': [8011.339844195172, 28060.660152196884], 'environment_pairwise_mass_mean': 0.010653866847295848}
+F03+PairwiseR3 epoch=3 VAL MSE=0.68486605 (anchor=0.720785)
+F03+PairwiseR3 TRAIN epoch=4 {'loss_total': 0.25233890198503267, 'loss_env_fit': 0.25233890198503267, 'loss_shrink': 0.00020844100306825777, 'delta_mean_norm': 18.017343951107048, 'environment_soft_mass': [8011.339853331447, 28060.66015100479], 'environment_pairwise_mass_mean': 0.010653866846056563}
+F03+PairwiseR3 epoch=4 VAL MSE=0.66901349 (anchor=0.720785)
+F03+PairwiseR3 TRAIN epoch=5 {'loss_total': 0.25265853781807474, 'loss_env_fit': 0.25265853781807474, 'loss_shrink': 0.00021323476152254023, 'delta_mean_norm': 18.165889999506398, 'environment_soft_mass': [8011.33984263055, 28060.660136818886], 'environment_pairwise_mass_mean': 0.010653866825401816}
+F03+PairwiseR3 epoch=5 VAL MSE=0.67274976 (anchor=0.720785)
+test 9820
+COMPLETE patchtst_Weather_720_exog_on_s2021 lr 0.0001 epoch 2 test {'mse': 0.32954385348482035, 'mae': 0.3565116257902799, 'rows': 9820}

@@ -1,0 +1,28 @@
+train 34273
+val 11329
+segment ridge coarse OOF fold 1
+segment ridge coarse OOF fold 2
+segment ridge coarse OOF fold 3
+segment ridge coarse OOF fold 4
+segment ridge mora full-horizon residual fitting
+segment ridge adam full-horizon residual fitting
+segment adam coarse OOF fold 1
+segment adam coarse OOF fold 2
+segment adam coarse OOF fold 3
+segment adam coarse OOF fold 4
+segment adam mora full-horizon residual fitting
+segment adam adam full-horizon residual fitting
+global ridge coarse OOF fold 1
+global ridge coarse OOF fold 2
+global ridge coarse OOF fold 3
+global ridge coarse OOF fold 4
+global ridge mora full-horizon residual fitting
+global ridge adam full-horizon residual fitting
+global adam coarse OOF fold 1
+global adam coarse OOF fold 2
+global adam coarse OOF fold 3
+global adam coarse OOF fold 4
+global adam mora full-horizon residual fitting
+global adam adam full-horizon residual fitting
+test 11329
+COMPLETE itransformer_ETTm1_192_exog_off_s2021 mora {'mae': 0.37058055438053067, 'mse': 0.3479768854408554, 'rows': 11329}

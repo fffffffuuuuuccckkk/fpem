@@ -1,0 +1,23 @@
+METHOD itransformer_ETTm1_96_exog_on_s2021 scalar_eiil A0=265d7ddd860337bbc922e1b2a4f03e3ac07f29e1eaf5dda774e49243f71ca585
+train 34369
+TRAIN-only EIIL: streaming 34369 windows from /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/A0/ETTm1/pred_96/exog_on/itransformer/seed_2021/fpem_a0_tslib10_20261208/checkpoint.pt
+val 11425
+test 11425
+Extracting ETTm1 train: 34369 history windows
+Extracting ETTm1 val: 11425 history windows
+Extracting ETTm1 test: 11425 history windows
+Purged TRAIN soft q MAE {'M0': 0.4671875668117499, 'M1': 0.48334922971683847, 'M2': 0.494007720698341, 'M3': 0.4830655608484071, 'M5': 0.48358245463502914, 'M4': 0.4830655608484071, 'Fusion': 0.471033375832622, 'M0_fit_only': 0.484384270543536, 'TrainPrior': 0.49036465924469935}
+Complete environment matching: /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/experiments/ETTm1/pred_96/exog_on/itransformer/seed_2021/fpem_env_matrix_20261209_scalar_eiil/EnvironmentMatching
+METHOD_COMPLETE itransformer_ETTm1_96_exog_on_s2021 scalar_eiil
+METHOD itransformer_ETTm1_96_exog_on_s2021 tensor_eiil A0=265d7ddd860337bbc922e1b2a4f03e3ac07f29e1eaf5dda774e49243f71ca585
+train 34369
+TRAIN-only tensor EIIL (34369, 96, 7); temporary gradient size 0.17 GiB
+Tensor EIIL solving (34369, 96, 7) for 100 steps
+val 11425
+test 11425
+Extracting ETTm1 train: 34369 history windows
+Extracting ETTm1 val: 11425 history windows
+Extracting ETTm1 test: 11425 history windows
+Purged TRAIN soft q MAE {'M0': 0.002277072994360868, 'M1': 0.0022404841970080107, 'M2': 0.0022408947980405458, 'M3': 0.00224074713546502, 'M5': 0.0023129408458465346, 'M4': 0.00224074713546502, 'Fusion': 0.0022558913295475055, 'M0_fit_only': 0.003165134736120765, 'TrainPrior': 0.0022389701742675594}
+Complete environment matching: /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/experiments/ETTm1/pred_96/exog_on/itransformer/seed_2021/fpem_env_matrix_20261209_tensor_eiil/EnvironmentMatching
+METHOD_COMPLETE itransformer_ETTm1_96_exog_on_s2021 tensor_eiil

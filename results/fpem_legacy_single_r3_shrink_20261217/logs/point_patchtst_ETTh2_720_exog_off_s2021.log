@@ -1,0 +1,10 @@
+train 7825
+val 2161
+R3 lr=0.0001 epoch=1 val_mse=0.590402082
+R3 lr=0.0001 epoch=2 val_mse=0.585012229
+R3 lr=0.0001 epoch=3 val_mse=0.585047551
+R3 lr=0.0001 epoch=4 val_mse=0.580995292
+R3 lr=0.0001 epoch=5 val_mse=0.579057485
+R3 lr=0.0001 epoch=6 val_mse=0.575209235
+test 2161
+COMPLETE patchtst_ETTh2_720_exog_off_s2021 {'mse': 0.443335830247064, 'mae': 0.4594175262682752, 'rows': 2161}

@@ -1,0 +1,85 @@
+A0 ETTh2_336_exog_off_patchtst_seed_2021 epoch 1 through at most 10, lr=0.0001 batch=32 exog=False
+train 8209
+val 2545
+test 2545
+	iters: 100, epoch: 1 | loss: 0.5843703
+	speed: 0.0137s/iter; left time: 33.8966s
+	iters: 200, epoch: 1 | loss: 0.5842882
+	speed: 0.0097s/iter; left time: 22.8932s
+Epoch: 1 cost time: 2.9667158126831055
+Epoch: 1, Steps: 257 | Train Loss: 0.6856963 Vali Loss: 0.3623343 Test Loss: 0.4261468
+Validation loss decreased (inf --> 0.362334).  Saving model ...
+Updating learning rate to 0.0001
+	iters: 100, epoch: 2 | loss: 0.4994656
+	speed: 0.0227s/iter; left time: 50.2207s
+	iters: 200, epoch: 2 | loss: 0.5906624
+	speed: 0.0099s/iter; left time: 20.9410s
+Epoch: 2 cost time: 2.553593158721924
+Epoch: 2, Steps: 257 | Train Loss: 0.6574962 Vali Loss: 0.3634208 Test Loss: 0.4153531
+EarlyStopping counter: 1 out of 3
+Updating learning rate to 5e-05
+	iters: 100, epoch: 3 | loss: 0.6230062
+	speed: 0.0194s/iter; left time: 38.0617s
+	iters: 200, epoch: 3 | loss: 0.5127525
+	speed: 0.0101s/iter; left time: 18.7929s
+Epoch: 3 cost time: 2.330714702606201
+Epoch: 3, Steps: 257 | Train Loss: 0.6407433 Vali Loss: 0.3648560 Test Loss: 0.4145999
+EarlyStopping counter: 2 out of 3
+Updating learning rate to 2.5e-05
+	iters: 100, epoch: 4 | loss: 0.7304302
+	speed: 0.0202s/iter; left time: 34.3218s
+	iters: 200, epoch: 4 | loss: 0.4662783
+	speed: 0.0086s/iter; left time: 13.7307s
+Epoch: 4 cost time: 2.224578857421875
+Epoch: 4, Steps: 257 | Train Loss: 0.6342853 Vali Loss: 0.3605548 Test Loss: 0.4140072
+Validation loss decreased (0.362334 --> 0.360555).  Saving model ...
+Updating learning rate to 1.25e-05
+	iters: 100, epoch: 5 | loss: 0.5752095
+	speed: 0.0191s/iter; left time: 27.5625s
+	iters: 200, epoch: 5 | loss: 0.4186133
+	speed: 0.0088s/iter; left time: 11.8489s
+Epoch: 5 cost time: 2.305675506591797
+Epoch: 5, Steps: 257 | Train Loss: 0.6316230 Vali Loss: 0.3600950 Test Loss: 0.4159585
+Validation loss decreased (0.360555 --> 0.360095).  Saving model ...
+Updating learning rate to 6.25e-06
+	iters: 100, epoch: 6 | loss: 0.5891551
+	speed: 0.0194s/iter; left time: 22.9567s
+	iters: 200, epoch: 6 | loss: 0.7891448
+	speed: 0.0084s/iter; left time: 9.1540s
+Epoch: 6 cost time: 2.1648871898651123
+Epoch: 6, Steps: 257 | Train Loss: 0.6291844 Vali Loss: 0.3605054 Test Loss: 0.4151039
+EarlyStopping counter: 1 out of 3
+Updating learning rate to 3.125e-06
+	iters: 100, epoch: 7 | loss: 0.6746882
+	speed: 0.0190s/iter; left time: 17.6523s
+	iters: 200, epoch: 7 | loss: 0.2604385
+	speed: 0.0096s/iter; left time: 7.9678s
+Epoch: 7 cost time: 2.4240193367004395
+Epoch: 7, Steps: 257 | Train Loss: 0.6296486 Vali Loss: 0.3597045 Test Loss: 0.4154930
+Validation loss decreased (0.360095 --> 0.359704).  Saving model ...
+Updating learning rate to 1.5625e-06
+	iters: 100, epoch: 8 | loss: 0.4386551
+	speed: 0.0204s/iter; left time: 13.6875s
+	iters: 200, epoch: 8 | loss: 0.6689360
+	speed: 0.0093s/iter; left time: 5.3299s
+Epoch: 8 cost time: 2.3741846084594727
+Epoch: 8, Steps: 257 | Train Loss: 0.6290950 Vali Loss: 0.3602118 Test Loss: 0.4155759
+EarlyStopping counter: 1 out of 3
+Updating learning rate to 7.8125e-07
+	iters: 100, epoch: 9 | loss: 0.4860793
+	speed: 0.0189s/iter; left time: 7.8528s
+	iters: 200, epoch: 9 | loss: 0.8749047
+	speed: 0.0076s/iter; left time: 2.4091s
+Epoch: 9 cost time: 1.9095165729522705
+Epoch: 9, Steps: 257 | Train Loss: 0.6280208 Vali Loss: 0.3594447 Test Loss: 0.4156101
+Validation loss decreased (0.359704 --> 0.359445).  Saving model ...
+Updating learning rate to 3.90625e-07
+	iters: 100, epoch: 10 | loss: 0.6429851
+	speed: 0.0188s/iter; left time: 2.9640s
+	iters: 200, epoch: 10 | loss: 0.7225054
+	speed: 0.0092s/iter; left time: 0.5355s
+Epoch: 10 cost time: 2.3748059272766113
+Epoch: 10, Steps: 257 | Train Loss: 0.6277351 Vali Loss: 0.3597845 Test Loss: 0.4156539
+EarlyStopping counter: 1 out of 3
+Updating learning rate to 1.953125e-07
+PUBLISHED /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/A0/ETTh2/pred_336/exog_off/patchtst/seed_2021/fpem_a0_tslib10_20261208/checkpoint.pt e79b3b9c9e07e33fd3ebc8d48365c7aa38dc383752c6e1b784037f528eec5d77

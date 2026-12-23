@@ -1,0 +1,20 @@
+train 36696
+val 5175
+history_plus_f03 ridge segment delta fold 1 2261 765
+history_plus_f03 ridge segment delta fold 2 2230 764
+history_plus_f03 ridge segment delta fold 3 2230 765
+history_plus_f03 ridge segment delta fold 4 2262 764
+ridge nested TRAIN scale fold 1 2261 765
+ridge nested TRAIN scale fold 2 2230 764
+ridge nested TRAIN scale fold 3 2230 765
+ridge nested TRAIN scale fold 4 2262 764
+history_plus_f03 adam segment delta fold 1 2261 765
+history_plus_f03 adam segment delta fold 2 2230 764
+history_plus_f03 adam segment delta fold 3 2230 765
+history_plus_f03 adam segment delta fold 4 2262 764
+adam nested TRAIN scale fold 1 2261 765
+adam nested TRAIN scale fold 2 2230 764
+adam nested TRAIN scale fold 3 2230 765
+adam nested TRAIN scale fold 4 2262 764
+test 10444
+COMPLETE patchtst_Weather_96_exog_on_s2021 mora {'mae': 0.2012709239236676, 'mse': 0.1492503401156884, 'rows': 10444}

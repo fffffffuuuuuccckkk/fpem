@@ -1,0 +1,9 @@
+train 8209
+val 2545
+R3 lr=0.0005 epoch=1 val_mse=0.377758385
+R3 lr=0.0005 epoch=2 val_mse=0.373381159
+R3 lr=0.0005 epoch=3 val_mse=0.375991726
+R3 lr=0.0005 epoch=4 val_mse=0.374726189
+R3 lr=0.0005 epoch=5 val_mse=0.382125233
+test 2545
+COMPLETE itransformer_ETTh2_336_exog_off_s2021 {'mse': 0.4274475039692544, 'mae': 0.4285381858239784, 'rows': 2545}

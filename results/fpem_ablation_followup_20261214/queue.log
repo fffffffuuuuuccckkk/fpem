@@ -1,0 +1,89 @@
+START flow_ETTh1_pred24_patchtst_off_s2021 GPU 3
+START itransformer_ETTh1_336_exog_off_s2021 GPU 2
+START flow_ETTh2_pred24_dlinear_off_s2021 GPU 0
+START gaussian_ETTh2_pred24_itransformer_on_s2021 GPU 1
+COMPLETE itransformer_ETTh1_336_exog_off_s2021 GPU 2 exit 0
+START patchtst_ETTh1_96_exog_off_s2021 GPU 2
+COMPLETE flow_ETTh1_pred24_patchtst_off_s2021 GPU 3 exit 0
+START gaussian_ETTm2_pred24_patchtst_on_s2021 GPU 3
+COMPLETE patchtst_ETTh1_96_exog_off_s2021 GPU 2 exit 0
+START flow_ETTh2_pred24_itransformer_on_s2021 GPU 2
+COMPLETE flow_ETTh2_pred24_dlinear_off_s2021 GPU 0 exit 0
+START patchtst_ETTh1_720_exog_off_s2021 GPU 0
+COMPLETE gaussian_ETTh2_pred24_itransformer_on_s2021 GPU 1 exit 0
+START gaussian_Solar_pred24_itransformer_off_s2021 GPU 1
+COMPLETE flow_ETTh2_pred24_itransformer_on_s2021 GPU 2 exit 0
+START flow_ETTh2_pred24_patchtst_off_s2021 GPU 2
+COMPLETE patchtst_ETTh1_720_exog_off_s2021 GPU 0 exit 0
+START itransformer_Solar_96_exog_off_s2021 GPU 0
+COMPLETE flow_ETTh2_pred24_patchtst_off_s2021 GPU 2 exit 0
+START gaussian_Traffic_pred24_itransformer_on_s2021 GPU 2
+COMPLETE gaussian_ETTm2_pred24_patchtst_on_s2021 GPU 3 exit 0
+START flow_ETTm1_pred24_patchtst_off_s2021 GPU 3
+COMPLETE gaussian_Solar_pred24_itransformer_off_s2021 GPU 1 exit 0
+START itransformer_Weather_96_exog_on_s2021 GPU 1
+COMPLETE flow_ETTm1_pred24_patchtst_off_s2021 GPU 3 exit 0
+START flow_ETTm2_pred24_dlinear_off_s2021 GPU 3
+COMPLETE flow_ETTm2_pred24_dlinear_off_s2021 GPU 3 exit 0
+START itransformer_ETTh2_720_exog_off_s2021 GPU 3
+COMPLETE itransformer_ETTh2_720_exog_off_s2021 GPU 3 exit 0
+START flow_ETTm2_pred24_itransformer_on_s2021 GPU 3
+COMPLETE itransformer_Weather_96_exog_on_s2021 GPU 1 exit 0
+START dlinear_ETTm1_192_exog_off_s2021 GPU 1
+COMPLETE dlinear_ETTm1_192_exog_off_s2021 GPU 1 exit 0
+START flow_ETTm2_pred24_patchtst_on_s2021 GPU 1
+COMPLETE flow_ETTm2_pred24_itransformer_on_s2021 GPU 3 exit 0
+START patchtst_ExchangeRate_192_exog_on_s2021 GPU 3
+COMPLETE patchtst_ExchangeRate_192_exog_on_s2021 GPU 3 exit 0
+START flow_ExchangeRate_pred30_itransformer_on_s2021 GPU 3
+COMPLETE gaussian_Traffic_pred24_itransformer_on_s2021 GPU 2 exit 0
+START patchtst_Solar_96_exog_on_s2021 GPU 2
+COMPLETE flow_ETTm2_pred24_patchtst_on_s2021 GPU 1 exit 0
+START flow_ExchangeRate_pred30_patchtst_on_s2021 GPU 1
+COMPLETE itransformer_Solar_96_exog_off_s2021 GPU 0 exit 0
+START itransformer_Weather_720_exog_on_s2021 GPU 0
+COMPLETE flow_ExchangeRate_pred30_patchtst_on_s2021 GPU 1 exit 0
+START flow_Solar_pred24_dlinear_off_s2021 GPU 1
+COMPLETE flow_ExchangeRate_pred30_itransformer_on_s2021 GPU 3 exit 0
+START itransformer_ETTh1_720_exog_off_s2021 GPU 3
+COMPLETE flow_Solar_pred24_dlinear_off_s2021 GPU 1 exit 0
+START flow_Solar_pred24_itransformer_off_s2021 GPU 1
+COMPLETE itransformer_ETTh1_720_exog_off_s2021 GPU 3 exit 0
+START dlinear_ETTm2_336_exog_off_s2021 GPU 3
+COMPLETE dlinear_ETTm2_336_exog_off_s2021 GPU 3 exit 0
+START flow_Solar_pred24_patchtst_off_s2021 GPU 3
+COMPLETE flow_Solar_pred24_itransformer_off_s2021 GPU 1 exit 0
+START patchtst_ExchangeRate_336_exog_on_s2021 GPU 1
+COMPLETE patchtst_ExchangeRate_336_exog_on_s2021 GPU 1 exit 0
+START flow_Solar_pred24_patchtst_on_s2021 GPU 1
+COMPLETE itransformer_Weather_720_exog_on_s2021 GPU 0 exit 0
+START dlinear_ETTh2_336_exog_off_s2021 GPU 0
+COMPLETE dlinear_ETTh2_336_exog_off_s2021 GPU 0 exit 0
+START patchtst_Solar_720_exog_on_s2021 GPU 0
+COMPLETE flow_Solar_pred24_patchtst_on_s2021 GPU 1 exit 0
+START itransformer_Solar_720_exog_off_s2021 GPU 1
+COMPLETE flow_Solar_pred24_patchtst_off_s2021 GPU 3 exit 0
+START flow_Traffic_pred24_itransformer_off_s2021 GPU 3
+COMPLETE patchtst_Solar_96_exog_on_s2021 GPU 2 exit 0
+START flow_Traffic_pred24_itransformer_on_s2021 GPU 2
+COMPLETE flow_Traffic_pred24_itransformer_off_s2021 GPU 3 exit 0
+START flow_Traffic_pred24_patchtst_off_s2021 GPU 3
+COMPLETE flow_Traffic_pred24_itransformer_on_s2021 GPU 2 exit 0
+START itransformer_ETTm2_336_exog_on_s2021 GPU 2
+COMPLETE patchtst_Solar_720_exog_on_s2021 GPU 0 exit 0
+START dlinear_ETTm2_96_exog_off_s2021 GPU 0
+COMPLETE itransformer_Solar_720_exog_off_s2021 GPU 1 exit 0
+START patchtst_ETTh1_192_exog_off_s2021 GPU 1
+COMPLETE dlinear_ETTm2_96_exog_off_s2021 GPU 0 exit 0
+START dlinear_ETTm1_96_exog_off_s2021 GPU 0
+COMPLETE patchtst_ETTh1_192_exog_off_s2021 GPU 1 exit 0
+START patchtst_ExchangeRate_96_exog_on_s2021 GPU 1
+COMPLETE dlinear_ETTm1_96_exog_off_s2021 GPU 0 exit 0
+START dlinear_ETTh2_192_exog_off_s2021 GPU 0
+COMPLETE dlinear_ETTh2_192_exog_off_s2021 GPU 0 exit 0
+COMPLETE patchtst_ExchangeRate_96_exog_on_s2021 GPU 1 exit 0
+COMPLETE itransformer_ETTm2_336_exog_on_s2021 GPU 2 exit 0
+START flow_Traffic_pred24_patchtst_on_s2021 GPU 2
+COMPLETE flow_Traffic_pred24_patchtst_on_s2021 GPU 2 exit 0
+COMPLETE flow_Traffic_pred24_patchtst_off_s2021 GPU 3 exit 0
+{"total": 53, "completed": 53, "pending": [], "triggers": 22, "fit_complete": 22, "SingleEnv+F03": {"reference": "F03", "delta": {"mse": {"count": 53, "wins": 21, "mean_change_pct": 0.02532491155074615}, "mae": {"count": 53, "wins": 32, "mean_change_pct": -0.1399984325437066}}}, "SingleEnv+F03+ConfidenceR3": {"reference": "F03", "delta": {"mse": {"count": 53, "wins": 32, "mean_change_pct": -0.9970569791510309}, "mae": {"count": 53, "wins": 25, "mean_change_pct": 0.31190094347228203}}}, "SingleEnv+R3(trick)": {"reference": "SingleEnv+F03", "delta": {"mse": {"count": 22, "wins": 8, "mean_change_pct": 3.6542467195106707}, "mae": {"count": 22, "wins": 3, "mean_change_pct": 6.169871642373068}}}, "SingleEnvVALPolicy": {"reference": "F03", "delta": {"mse": {"count": 53, "wins": 16, "mean_change_pct": 1.5356976757868277}, "mae": {"count": 53, "wins": 21, "mean_change_pct": 2.415199039883232}}}}

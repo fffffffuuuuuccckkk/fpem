@@ -1,0 +1,16 @@
+train 8353
+val 2689
+R3 lr=0.0001 epoch=1 val_mse=0.284089385
+R3 lr=0.0001 epoch=2 val_mse=0.291689675
+R3 lr=0.0001 epoch=3 val_mse=0.299839019
+R3 lr=0.0003 epoch=1 val_mse=0.297744959
+R3 lr=0.0003 epoch=2 val_mse=0.314963487
+R3 lr=0.0003 epoch=3 val_mse=0.315312737
+R3 lr=0.001 epoch=1 val_mse=0.313086151
+R3 lr=0.001 epoch=2 val_mse=0.325236909
+R3 lr=0.001 epoch=3 val_mse=0.309843759
+R3 lr=0.003 epoch=1 val_mse=0.312756221
+R3 lr=0.003 epoch=2 val_mse=0.334685904
+R3 lr=0.003 epoch=3 val_mse=0.30426999
+test 2689
+COMPLETE dlinear_ETTh2_192_exog_off_s2021 {'mse': 0.3883127241272668, 'mae': 0.41003046438482293, 'rows': 2689}

@@ -1,0 +1,90 @@
+train 17981
+val 2297
+test 4925
+Matched A0 VAL {'mse': 0.15997214879600688, 'mae': 0.25834729925574795, 'rows': 2297} TRAIN/VAL/TEST {'train': 17981, 'val': 2297, 'test': 4925}
+PostProcessingNet delta: 0.1
+PostProcessingNet delta: 0.1
+epoch=1 step=1/1123 loss=0.171426
+epoch=1 step=100/1123 loss=0.162352
+epoch=1 step=200/1123 loss=0.16083
+epoch=1 step=300/1123 loss=0.160632
+epoch=1 step=400/1123 loss=0.159691
+epoch=1 step=500/1123 loss=0.158873
+epoch=1 step=600/1123 loss=0.158454
+epoch=1 step=700/1123 loss=0.15809
+epoch=1 step=800/1123 loss=0.157941
+epoch=1 step=900/1123 loss=0.15761
+epoch=1 step=1000/1123 loss=0.157523
+epoch=1 step=1100/1123 loss=0.15731
+epoch=1 VAL {'mse': 0.15611385751343748, 'mae': 0.24952086464872186, 'rows': 2297}
+Updating learning rate to 0.0001
+epoch=2 step=1/1123 loss=0.141156
+epoch=2 step=100/1123 loss=0.154801
+epoch=2 step=200/1123 loss=0.154109
+epoch=2 step=300/1123 loss=0.153661
+epoch=2 step=400/1123 loss=0.15307
+epoch=2 step=500/1123 loss=0.152947
+epoch=2 step=600/1123 loss=0.153019
+epoch=2 step=700/1123 loss=0.153048
+epoch=2 step=800/1123 loss=0.152919
+epoch=2 step=900/1123 loss=0.152629
+epoch=2 step=1000/1123 loss=0.152428
+epoch=2 step=1100/1123 loss=0.152407
+epoch=2 VAL {'mse': 0.15697269555326268, 'mae': 0.25025815636520204, 'rows': 2297}
+Updating learning rate to 5e-05
+epoch=3 step=1/1123 loss=0.160987
+epoch=3 step=100/1123 loss=0.147944
+epoch=3 step=200/1123 loss=0.149188
+epoch=3 step=300/1123 loss=0.149767
+epoch=3 step=400/1123 loss=0.149147
+epoch=3 step=500/1123 loss=0.14938
+epoch=3 step=600/1123 loss=0.149513
+epoch=3 step=700/1123 loss=0.149409
+epoch=3 step=800/1123 loss=0.149322
+epoch=3 step=900/1123 loss=0.14925
+epoch=3 step=1000/1123 loss=0.149159
+epoch=3 step=1100/1123 loss=0.149126
+epoch=3 VAL {'mse': 0.15559849721165148, 'mae': 0.24925646191946166, 'rows': 2297}
+Updating learning rate to 2.5e-05
+epoch=4 step=1/1123 loss=0.12947
+epoch=4 step=100/1123 loss=0.147864
+epoch=4 step=200/1123 loss=0.14776
+epoch=4 step=300/1123 loss=0.147056
+epoch=4 step=400/1123 loss=0.146698
+epoch=4 step=500/1123 loss=0.146989
+epoch=4 step=600/1123 loss=0.14683
+epoch=4 step=700/1123 loss=0.147015
+epoch=4 step=800/1123 loss=0.147209
+epoch=4 step=900/1123 loss=0.147265
+epoch=4 step=1000/1123 loss=0.147358
+epoch=4 step=1100/1123 loss=0.147249
+epoch=4 VAL {'mse': 0.15618099928969342, 'mae': 0.24983750276023237, 'rows': 2297}
+Updating learning rate to 1.25e-05
+epoch=5 step=1/1123 loss=0.162921
+epoch=5 step=100/1123 loss=0.14496
+epoch=5 step=200/1123 loss=0.146218
+epoch=5 step=300/1123 loss=0.146137
+epoch=5 step=400/1123 loss=0.14593
+epoch=5 step=500/1123 loss=0.146279
+epoch=5 step=600/1123 loss=0.146028
+epoch=5 step=700/1123 loss=0.146124
+epoch=5 step=800/1123 loss=0.146247
+epoch=5 step=900/1123 loss=0.146398
+epoch=5 step=1000/1123 loss=0.146374
+epoch=5 step=1100/1123 loss=0.146243
+epoch=5 VAL {'mse': 0.15663150298106593, 'mae': 0.2503697825533296, 'rows': 2297}
+Updating learning rate to 6.25e-06
+epoch=6 step=1/1123 loss=0.125982
+epoch=6 step=100/1123 loss=0.147263
+epoch=6 step=200/1123 loss=0.146675
+epoch=6 step=300/1123 loss=0.146447
+epoch=6 step=400/1123 loss=0.146684
+epoch=6 step=500/1123 loss=0.146632
+epoch=6 step=600/1123 loss=0.146277
+epoch=6 step=700/1123 loss=0.146138
+epoch=6 step=800/1123 loss=0.145887
+epoch=6 step=900/1123 loss=0.145788
+epoch=6 step=1000/1123 loss=0.145552
+epoch=6 step=1100/1123 loss=0.145662
+epoch=6 VAL {'mse': 0.15668374353675493, 'mae': 0.2504350355519391, 'rows': 2297}
+TEST {'mse': 0.17095836997032166, 'mae': 0.2711839973926544, 'rows': 4925}

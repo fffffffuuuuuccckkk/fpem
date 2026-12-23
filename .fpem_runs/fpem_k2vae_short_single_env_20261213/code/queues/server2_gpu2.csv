@@ -1,0 +1,6 @@
+dataset,backbone,exog,seed,horizon,lr
+Traffic,dlinear,off,2021,24,0.001
+ETTm1,itransformer,off,2021,24,0.0001
+ETTm2,patchtst,off,2021,24,0.0001
+ETTh1,itransformer,on,2021,24,0.0001
+ETTh2,patchtst,on,2021,24,0.0001

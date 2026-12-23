@@ -1,0 +1,22 @@
+train 17981
+val 2297
+R3 lr=0.0005 epoch=1 val_mse=0.15652779
+R3 lr=0.0005 epoch=2 val_mse=0.155926329
+R3 lr=0.0005 epoch=3 val_mse=0.155661017
+R3 lr=0.0001 epoch=1 val_mse=0.156430862
+R3 lr=0.0001 epoch=2 val_mse=0.156542423
+R3 lr=0.0001 epoch=3 val_mse=0.156610225
+R3 lr=0.0003 epoch=1 val_mse=0.156677783
+R3 lr=0.0003 epoch=2 val_mse=0.156351397
+R3 lr=0.0003 epoch=3 val_mse=0.156104289
+R3 lr=0.001 epoch=1 val_mse=0.156197698
+R3 lr=0.001 epoch=2 val_mse=0.155247296
+R3 lr=0.001 epoch=3 val_mse=0.155056016
+R3 lr=0.003 epoch=1 val_mse=0.154855369
+R3 lr=0.003 epoch=2 val_mse=0.154325666
+R3 lr=0.003 epoch=3 val_mse=0.154375128
+R3 lr=0.003 epoch=4 val_mse=0.154696224
+R3 lr=0.003 epoch=5 val_mse=0.154061716
+R3 lr=0.003 epoch=6 val_mse=0.154295614
+test 4925
+COMPLETE itransformer_Electricity_336_exog_on_s2021 {'mse': 0.17338912832628317, 'mae': 0.2656439787292135, 'rows': 4925}

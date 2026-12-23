@@ -1,0 +1,15 @@
+train 12089
+val 1661
+FIT F03 Log-MSE only patchtst_Traffic_96_exog_off_s2021
+F03 objective=calibration_gradient A0_selection_val_mse=0.63258911 lr_candidates=[0.0001] epochs=1
+F03 calibration_gradient: first optimizer step completed (logical batch 8, microbatch 1, lr=0.0001)
+F03 calibration_gradient lr=0.0001 epoch=1 {'epoch': 1, 'selection_mse': 0.794366054601658, 'train_mse': 0.648905947804451, 'train_penalty': 5.240372161097184e-06, 'L_avg': 0.26844578236341476, 'L_deltaR': 5.240372161097184e-06, 'environment_gradient_norms': [0.0021282157686073333, 0.0024080092553049326], 'train_loss': 0.21475662589073183, 'w_avg': 0.8, 'w_grad': 0.0}
+R3 SEARCH lr=0.0001 patchtst_Traffic_96_exog_off_s2021
+F03+PairwiseR3 epoch=0 VAL MSE=0.63258911 (anchor=0.63258911)
+F03+PairwiseR3 TRAIN epoch=1 {'loss_total': 0.24435652792453766, 'loss_env_fit': 0.24435652792453766, 'loss_shrink': 4.239169680708699e-05, 'delta_mean_norm': 16.33302303031087, 'environment_soft_mass': [15.952971999184228, 16.047027945518494], 'environment_pairwise_mass_mean': 0.013498526001058053}
+F03+PairwiseR3 epoch=1 VAL MSE=0.65244201 (anchor=0.63258911)
+test 3413
+COMPLETE patchtst_Traffic_96_exog_off_s2021 {'F03_no_env_gradient': {'mse': 0.4922944054849245, 'mae': 0.29178252499181245, 'rows': 16}, 'F03_no_env_gradient+R3': {'mse': 0.4922944054849245, 'mae': 0.29178252499181245, 'rows': 16}}
+train 12089
+val 1661
+REUSE /data/OuXiaoyu/Time-Series-Library-FPEM/results/fpem_f03_no_environment_gradient_20261216/smoke

@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/data/OuXiaoyu/Time-Series-Library-FPEM/results/fpem_factor_point_20261210/code/tools/run_fpem_factor_point.py", line 390, in <module>
+    main(parse_args())
+  File "/data/OuXiaoyu/Time-Series-Library-FPEM/results/fpem_factor_point_20261210/code/tools/run_fpem_factor_point.py", line 293, in main
+    torch.cuda.reset_peak_memory_stats(device)
+  File "/data/OuXiaoyu/miniconda3/envs/basicts/lib/python3.11/site-packages/torch/cuda/memory.py", line 344, in reset_peak_memory_stats
+    return torch._C._cuda_resetPeakMemoryStats(device)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Invalid device argument 

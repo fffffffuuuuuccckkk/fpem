@@ -1,0 +1,13 @@
+train 8353
+val 2689
+replaying frozen-protocol Ridge coarse OOF 1
+replaying frozen-protocol Ridge coarse OOF 2
+replaying frozen-protocol Ridge coarse OOF 3
+replaying frozen-protocol Ridge coarse OOF 4
+linear residual optimizer closed_ridge lambda 0.01
+linear residual optimizer adam_l2 lambda 0.01
+linear residual optimizer full_adam_l2 lambda 0.01
+linear residual optimizer preconditioned_adam_l2 lambda 0.01
+linear residual optimizer lbfgs_l2 lambda 0.01
+test 2689
+COMPLETE dlinear_ETTh2_192_exog_off_s2021 mora {'mae': 0.40795500766620146, 'mse': 0.3857227894259918, 'rows': 2689}

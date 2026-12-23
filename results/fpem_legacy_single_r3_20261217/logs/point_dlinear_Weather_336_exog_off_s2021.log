@@ -1,0 +1,16 @@
+train 36456
+val 4935
+R3 lr=0.0001 epoch=1 val_mse=0.591334039
+R3 lr=0.0001 epoch=2 val_mse=0.597347008
+R3 lr=0.0001 epoch=3 val_mse=0.600543881
+R3 lr=0.0003 epoch=1 val_mse=0.598954246
+R3 lr=0.0003 epoch=2 val_mse=0.606237447
+R3 lr=0.0003 epoch=3 val_mse=0.606806836
+R3 lr=0.001 epoch=1 val_mse=0.59728956
+R3 lr=0.001 epoch=2 val_mse=0.606064932
+R3 lr=0.001 epoch=3 val_mse=0.6065228
+R3 lr=0.003 epoch=1 val_mse=0.588819363
+R3 lr=0.003 epoch=2 val_mse=0.593836095
+R3 lr=0.003 epoch=3 val_mse=0.619972772
+test 10204
+COMPLETE dlinear_Weather_336_exog_off_s2021 {'mse': 0.2833255167234131, 'mae': 0.3349268021352377, 'rows': 10204}

@@ -1,0 +1,8 @@
+train 36072
+val 4551
+R3 lr=0.0001 epoch=1 val_mse=0.655033043
+R3 lr=0.0001 epoch=2 val_mse=0.659703772
+R3 lr=0.0001 epoch=3 val_mse=0.664859501
+R3 lr=0.0001 epoch=4 val_mse=0.665271439
+test 9820
+COMPLETE dlinear_Weather_720_exog_off_s2021 {'mse': 0.3760636279839087, 'mae': 0.4177268766308065, 'rows': 9820}

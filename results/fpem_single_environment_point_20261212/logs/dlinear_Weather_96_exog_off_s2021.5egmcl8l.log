@@ -1,0 +1,28 @@
+train 36696
+val 5175
+STAGE SHARED F03 dlinear_Weather_96_exog_off_s2021
+F03 objective=foil_risk_variance A0_selection_val_mse=0.46290543 lr_candidates=[0.0001] epochs=30
+F03 foil_risk_variance: first optimizer step completed (logical batch 32, microbatch 32, lr=0.0001)
+F03 FOIL lr=0.0001 epoch=1 w_avg=0.8 w_var=0.2 selection_val_mse=0.48729514
+F03 FOIL lr=0.0001 epoch=2 w_avg=0.8 w_var=0.2 selection_val_mse=0.49346445
+F03 FOIL lr=0.0001 epoch=3 w_avg=0.8 w_var=0.2 selection_val_mse=0.49732807
+F03 FOIL lr=0.0001 epoch=4 w_avg=0.8 w_var=0.2 selection_val_mse=0.49877316
+F03 FOIL lr=0.0001 epoch=5 w_avg=0.8 w_var=0.2 selection_val_mse=0.49824379
+F03 FOIL lr=0.0001 epoch=6 w_avg=0.8 w_var=0.2 selection_val_mse=0.49573666
+F03 FOIL lr=0.0001 epoch=7 w_avg=0.8 w_var=0.2 selection_val_mse=0.49535823
+F03 FOIL lr=0.0001 epoch=8 w_avg=0.8 w_var=0.2 selection_val_mse=0.49770899
+F03 FOIL lr=0.0001 epoch=9 w_avg=0.8 w_var=0.2 selection_val_mse=0.49478589
+F03 FOIL lr=0.0001 epoch=10 w_avg=0.8 w_var=0.2 selection_val_mse=0.49657179
+F03 FOIL lr=0.0001 epoch=11 w_avg=0.8 w_var=0.2 selection_val_mse=0.49870412
+F03 FOIL lr=0.0001 epoch=12 w_avg=0.7 w_var=0.3 selection_val_mse=0.49585857
+F03 early stop lr=0.0001 epoch=12
+STAGE SingleEnv R3 dlinear_Weather_96_exog_off_s2021
+Computing shared affine-loss TRAIN centers once: 36696 windows, 2 environments
+F03+ConfidenceR3 epoch=0 VAL MSE=0.46290543 (F03=0.46290543)
+F03+ConfidenceR3 epoch=1 VAL MSE=0.46092874 (F03=0.46290543)
+F03+ConfidenceR3 epoch=2 VAL MSE=0.45872266 (F03=0.46290543)
+F03+ConfidenceR3 epoch=3 VAL MSE=0.45957396 (F03=0.46290543)
+F03+ConfidenceR3 epoch=4 VAL MSE=0.46183606 (F03=0.46290543)
+F03+ConfidenceR3 epoch=5 VAL MSE=0.45936938 (F03=0.46290543)
+test 10444
+COMPLETE dlinear_Weather_96_exog_off_s2021 {'SingleEnv': {'f03_minus_real_f03': {'mse': 0.0, 'mae': 0.0}, 'combined_minus_real_combined': {'mse': 0.00012318585769846568, 'mae': 6.459582242496209e-05}, 'r3_increment': {'mse': -0.00412735535851555, 'mae': -0.006256674097845694}}}

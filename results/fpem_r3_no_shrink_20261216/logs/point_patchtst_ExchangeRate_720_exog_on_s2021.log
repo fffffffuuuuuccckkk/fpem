@@ -1,0 +1,12 @@
+train 4496
+val 41
+R3 SEARCH lr=0.0001 patchtst_ExchangeRate_720_exog_on_s2021
+F03+PairwiseR3 epoch=0 VAL MSE=1.0241526 (anchor=1.0241526)
+F03+PairwiseR3 TRAIN epoch=1 {'loss_total': 0.3768244710787335, 'loss_env_fit': 0.3768244710787335, 'loss_shrink': 0.00042709545750379174, 'delta_mean_norm': 24.33199436384588, 'environment_soft_mass': [3484.090869665146, 1011.909122467041], 'environment_pairwise_mass_mean': 0.0037829787366827983}
+F03+PairwiseR3 epoch=1 VAL MSE=2.9564249 (anchor=1.0241526)
+F03+PairwiseR3 TRAIN epoch=2 {'loss_total': 0.3762252030370498, 'loss_env_fit': 0.3762252030370498, 'loss_shrink': 0.0004638374653866297, 'delta_mean_norm': 25.42938010124125, 'environment_soft_mass': [3484.0908699035645, 1011.9091235399246], 'environment_pairwise_mass_mean': 0.0037829787312970357}
+F03+PairwiseR3 epoch=2 VAL MSE=2.3324038 (anchor=1.0241526)
+F03+PairwiseR3 TRAIN epoch=3 {'loss_total': 0.3751617215865447, 'loss_env_fit': 0.3751617215865447, 'loss_shrink': 0.0004615846097372386, 'delta_mean_norm': 25.352898892982996, 'environment_soft_mass': [3484.0908720493317, 1011.9091256260872], 'environment_pairwise_mass_mean': 0.003782978734197062}
+F03+PairwiseR3 epoch=3 VAL MSE=2.4205707 (anchor=1.0241526)
+test 798
+COMPLETE patchtst_ExchangeRate_720_exog_on_s2021 lr 0.0001 epoch 0 test {'mse': 0.8697741104094883, 'mae': 0.7026737704240303, 'rows': 798}

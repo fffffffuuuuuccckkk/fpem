@@ -1,0 +1,16 @@
+train 8449
+val 2785
+R3 SEARCH lr=0.0005 itransformer_ETTh1_96_exog_off_s2021
+F03+PairwiseR3 epoch=0 VAL MSE=0.72181307 (anchor=0.72181307)
+F03+PairwiseR3 TRAIN epoch=1 {'loss_total': 0.1493569058996077, 'loss_env_fit': 0.1493569058996077, 'loss_shrink': 0.00010317047051463435, 'delta_mean_norm': 1.964963828646822, 'environment_soft_mass': [3356.1797162778676, 5092.820293903351], 'environment_pairwise_mass_mean': 0.017318373516793682}
+F03+PairwiseR3 epoch=1 VAL MSE=0.73989145 (anchor=0.72181307)
+F03+PairwiseR3 TRAIN epoch=2 {'loss_total': 0.14846913031162293, 'loss_env_fit': 0.14846913031162293, 'loss_shrink': 0.00012212860017577935, 'delta_mean_norm': 2.152802905509819, 'environment_soft_mass': [3356.179708726704, 5092.820290505886], 'environment_pairwise_mass_mean': 0.017318373374598614}
+F03+PairwiseR3 epoch=2 VAL MSE=0.70935916 (anchor=0.72181307)
+F03+PairwiseR3 TRAIN epoch=3 {'loss_total': 0.14805759737683213, 'loss_env_fit': 0.14805759737683213, 'loss_shrink': 0.00012889942981744398, 'delta_mean_norm': 2.2235886284212683, 'environment_soft_mass': [3356.1797182713635, 5092.820283770561], 'environment_pairwise_mass_mean': 0.01731837342982321}
+F03+PairwiseR3 epoch=3 VAL MSE=0.71836668 (anchor=0.72181307)
+F03+PairwiseR3 TRAIN epoch=4 {'loss_total': 0.14767357737534934, 'loss_env_fit': 0.14767357737534934, 'loss_shrink': 0.00013505813331295396, 'delta_mean_norm': 2.266876846082762, 'environment_soft_mass': [3356.179717287887, 5092.820287823677], 'environment_pairwise_mass_mean': 0.017318373434342588}
+F03+PairwiseR3 epoch=4 VAL MSE=0.71241014 (anchor=0.72181307)
+F03+PairwiseR3 TRAIN epoch=5 {'loss_total': 0.14768838979800308, 'loss_env_fit': 0.14768838979800308, 'loss_shrink': 0.00013959515569494672, 'delta_mean_norm': 2.2962356049403, 'environment_soft_mass': [3356.1797160815913, 5092.820285916328], 'environment_pairwise_mass_mean': 0.017318373445806376}
+F03+PairwiseR3 epoch=5 VAL MSE=0.73894829 (anchor=0.72181307)
+test 2785
+COMPLETE itransformer_ETTh1_96_exog_off_s2021 lr 0.0005 epoch 2 test {'mse': 0.4320959707589932, 'mae': 0.4270651898763622, 'rows': 2785}

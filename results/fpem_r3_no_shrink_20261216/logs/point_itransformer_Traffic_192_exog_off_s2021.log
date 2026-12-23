@@ -1,0 +1,16 @@
+train 11993
+val 1565
+R3 SEARCH lr=0.0001 itransformer_Traffic_192_exog_off_s2021
+F03+PairwiseR3 epoch=0 VAL MSE=0.37139551 (anchor=0.37139551)
+F03+PairwiseR3 TRAIN epoch=1 {'loss_total': 0.1032346773914074, 'loss_env_fit': 0.1032346773914074, 'loss_shrink': 9.822118549962837e-05, 'delta_mean_norm': 32.4908874728687, 'environment_soft_mass': [486.042179695447, 11506.957822442055], 'environment_pairwise_mass_mean': 0.015284020862741901}
+F03+PairwiseR3 epoch=1 VAL MSE=0.36869372 (anchor=0.37139551)
+F03+PairwiseR3 TRAIN epoch=2 {'loss_total': 0.10296571394323777, 'loss_env_fit': 0.10296571394323777, 'loss_shrink': 0.00010755950565408144, 'delta_mean_norm': 34.04236104197531, 'environment_soft_mass': [486.042179695447, 11506.957822442055], 'environment_pairwise_mass_mean': 0.015284020862741901}
+F03+PairwiseR3 epoch=2 VAL MSE=0.3682366 (anchor=0.37139551)
+F03+PairwiseR3 TRAIN epoch=3 {'loss_total': 0.10289727973144536, 'loss_env_fit': 0.10289727973144536, 'loss_shrink': 0.00011130236598874225, 'delta_mean_norm': 34.61270916580229, 'environment_soft_mass': [486.042179695447, 11506.957822442055], 'environment_pairwise_mass_mean': 0.015284020862741901}
+F03+PairwiseR3 epoch=3 VAL MSE=0.36836786 (anchor=0.37139551)
+F03+PairwiseR3 TRAIN epoch=4 {'loss_total': 0.10286409392229791, 'loss_env_fit': 0.10286409392229791, 'loss_shrink': 0.00011287455223052062, 'delta_mean_norm': 34.89813955410859, 'environment_soft_mass': [486.042179695447, 11506.957822442055], 'environment_pairwise_mass_mean': 0.015284020862741901}
+F03+PairwiseR3 epoch=4 VAL MSE=0.36835309 (anchor=0.37139551)
+F03+PairwiseR3 TRAIN epoch=5 {'loss_total': 0.10285048605249054, 'loss_env_fit': 0.10285048605249054, 'loss_shrink': 0.00011407103751548563, 'delta_mean_norm': 35.0696594311757, 'environment_soft_mass': [486.042179695447, 11506.957822442055], 'environment_pairwise_mass_mean': 0.015284020862741901}
+F03+PairwiseR3 epoch=5 VAL MSE=0.36824215 (anchor=0.37139551)
+test 3317
+COMPLETE itransformer_Traffic_192_exog_off_s2021 lr 0.0001 epoch 2 test {'mse': 0.4230084332763616, 'mae': 0.2794195365237252, 'rows': 3317}

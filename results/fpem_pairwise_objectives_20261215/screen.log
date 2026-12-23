@@ -1,0 +1,146 @@
+START short_ETTh1_pred24_patchtst_off_s2021 GPU 1
+START short_ETTh2_pred24_dlinear_off_s2021 GPU 2
+START short_ETTh2_pred24_itransformer_on_s2021 GPU 0
+START short_ETTh2_pred24_patchtst_off_s2021 GPU 3
+COMPLETE short_ETTh2_pred24_patchtst_off_s2021 GPU 3 exit 0
+START short_ETTm1_pred24_patchtst_off_s2021 GPU 3
+COMPLETE short_ETTh1_pred24_patchtst_off_s2021 GPU 1 exit 0
+START short_ETTm2_pred24_dlinear_off_s2021 GPU 1
+COMPLETE short_ETTh2_pred24_itransformer_on_s2021 GPU 0 exit 0
+START short_ETTm2_pred24_itransformer_on_s2021 GPU 0
+COMPLETE short_ETTh2_pred24_dlinear_off_s2021 GPU 2 exit 0
+START short_ETTm2_pred24_patchtst_on_s2021 GPU 2
+COMPLETE short_ETTm2_pred24_dlinear_off_s2021 GPU 1 exit 0
+START short_ExchangeRate_pred30_itransformer_on_s2021 GPU 1
+COMPLETE short_ETTm2_pred24_itransformer_on_s2021 GPU 0 exit 0
+START short_ExchangeRate_pred30_patchtst_on_s2021 GPU 0
+COMPLETE short_ETTm2_pred24_patchtst_on_s2021 GPU 2 exit 0
+START short_Solar_pred24_dlinear_off_s2021 GPU 2
+COMPLETE short_ETTm1_pred24_patchtst_off_s2021 GPU 3 exit 0
+START short_Solar_pred24_itransformer_off_s2021 GPU 3
+COMPLETE short_ExchangeRate_pred30_itransformer_on_s2021 GPU 1 exit 0
+START short_Solar_pred24_patchtst_off_s2021 GPU 1
+COMPLETE short_ExchangeRate_pred30_patchtst_on_s2021 GPU 0 exit 0
+START short_Solar_pred24_patchtst_on_s2021 GPU 0
+COMPLETE short_Solar_pred24_dlinear_off_s2021 GPU 2 exit 0
+START short_Traffic_pred24_itransformer_off_s2021 GPU 2
+COMPLETE short_Solar_pred24_itransformer_off_s2021 GPU 3 exit 0
+START short_Traffic_pred24_itransformer_on_s2021 GPU 3
+COMPLETE short_Solar_pred24_patchtst_off_s2021 GPU 1 exit 0
+START short_Traffic_pred24_patchtst_off_s2021 GPU 1
+COMPLETE short_Solar_pred24_patchtst_on_s2021 GPU 0 exit 0
+START short_Traffic_pred24_patchtst_on_s2021 GPU 0
+COMPLETE short_Traffic_pred24_itransformer_off_s2021 GPU 2 exit 0
+START point_dlinear_ETTh2_192_exog_off_s2021 GPU 2
+COMPLETE point_dlinear_ETTh2_192_exog_off_s2021 GPU 2 exit 0
+START point_dlinear_ETTh2_336_exog_off_s2021 GPU 2
+COMPLETE point_dlinear_ETTh2_336_exog_off_s2021 GPU 2 exit 0
+START point_dlinear_ETTh2_720_exog_off_s2021 GPU 2
+COMPLETE point_dlinear_ETTh2_720_exog_off_s2021 GPU 2 exit 0
+START point_dlinear_ETTh1_720_exog_off_s2021 GPU 2
+COMPLETE point_dlinear_ETTh1_720_exog_off_s2021 GPU 2 exit 0
+START point_patchtst_ExchangeRate_96_exog_on_s2021 GPU 2
+COMPLETE point_patchtst_ExchangeRate_96_exog_on_s2021 GPU 2 exit 0
+START point_patchtst_ETTh1_720_exog_off_s2021 GPU 2
+COMPLETE short_Traffic_pred24_patchtst_off_s2021 GPU 1 exit 0
+START point_itransformer_ExchangeRate_720_exog_off_s2021 GPU 1
+COMPLETE point_patchtst_ETTh1_720_exog_off_s2021 GPU 2 exit 0
+START point_patchtst_ExchangeRate_720_exog_on_s2021 GPU 2
+COMPLETE point_itransformer_ExchangeRate_720_exog_off_s2021 GPU 1 exit 0
+START point_dlinear_ETTm1_96_exog_off_s2021 GPU 1
+COMPLETE point_patchtst_ExchangeRate_720_exog_on_s2021 GPU 2 exit 0
+START point_dlinear_ETTm1_336_exog_off_s2021 GPU 2
+COMPLETE point_dlinear_ETTm1_96_exog_off_s2021 GPU 1 exit 0
+START point_patchtst_ExchangeRate_192_exog_on_s2021 GPU 1
+COMPLETE point_dlinear_ETTm1_336_exog_off_s2021 GPU 2 exit 0
+START point_itransformer_ExchangeRate_192_exog_off_s2021 GPU 2
+COMPLETE point_patchtst_ExchangeRate_192_exog_on_s2021 GPU 1 exit 0
+START point_patchtst_ExchangeRate_336_exog_on_s2021 GPU 1
+COMPLETE short_Traffic_pred24_itransformer_on_s2021 GPU 3 exit 0
+START point_dlinear_Weather_96_exog_off_s2021 GPU 3
+COMPLETE point_itransformer_ExchangeRate_192_exog_off_s2021 GPU 2 exit 0
+START point_itransformer_ExchangeRate_96_exog_off_s2021 GPU 2
+COMPLETE point_patchtst_ExchangeRate_336_exog_on_s2021 GPU 1 exit 0
+START point_dlinear_ETTm2_336_exog_off_s2021 GPU 1
+COMPLETE point_dlinear_Weather_96_exog_off_s2021 GPU 3 exit 0
+START point_patchtst_ETTh1_96_exog_off_s2021 GPU 3
+COMPLETE point_itransformer_ExchangeRate_96_exog_off_s2021 GPU 2 exit 0
+START point_patchtst_ETTh1_192_exog_off_s2021 GPU 2
+COMPLETE point_dlinear_ETTm2_336_exog_off_s2021 GPU 1 exit 0
+START point_dlinear_ETTm1_192_exog_off_s2021 GPU 1
+COMPLETE point_dlinear_ETTm1_192_exog_off_s2021 GPU 1 exit 0
+START point_dlinear_ETTm2_96_exog_off_s2021 GPU 1
+COMPLETE point_patchtst_ETTh1_96_exog_off_s2021 GPU 3 exit 0
+START point_itransformer_ETTh1_720_exog_off_s2021 GPU 3
+COMPLETE point_patchtst_ETTh1_192_exog_off_s2021 GPU 2 exit 0
+START point_dlinear_Weather_336_exog_off_s2021 GPU 2
+COMPLETE point_dlinear_ETTm2_96_exog_off_s2021 GPU 1 exit 0
+START point_patchtst_ETTh2_720_exog_off_s2021 GPU 1
+COMPLETE short_Traffic_pred24_patchtst_on_s2021 GPU 0 exit 0
+START point_itransformer_ETTh1_192_exog_off_s2021 GPU 0
+COMPLETE point_itransformer_ETTh1_720_exog_off_s2021 GPU 3 exit 0
+START point_patchtst_ETTh2_192_exog_off_s2021 GPU 3
+COMPLETE point_patchtst_ETTh2_720_exog_off_s2021 GPU 1 exit 0
+START point_dlinear_Weather_720_exog_off_s2021 GPU 1
+COMPLETE point_dlinear_Weather_336_exog_off_s2021 GPU 2 exit 0
+START point_itransformer_ETTh2_720_exog_off_s2021 GPU 2
+COMPLETE point_patchtst_ETTh2_192_exog_off_s2021 GPU 3 exit 0
+START point_itransformer_ETTh2_336_exog_off_s2021 GPU 3
+COMPLETE point_itransformer_ETTh1_192_exog_off_s2021 GPU 0 exit 0
+START point_itransformer_ETTh1_336_exog_off_s2021 GPU 0
+COMPLETE point_dlinear_Weather_720_exog_off_s2021 GPU 1 exit 0
+START point_itransformer_ETTh1_96_exog_off_s2021 GPU 1
+COMPLETE point_itransformer_ETTh2_720_exog_off_s2021 GPU 2 exit 0
+START point_dlinear_Solar_192_exog_off_s2021 GPU 2
+COMPLETE point_itransformer_ETTh2_336_exog_off_s2021 GPU 3 exit 0
+START point_dlinear_Solar_336_exog_off_s2021 GPU 3
+COMPLETE point_dlinear_Solar_192_exog_off_s2021 GPU 2 exit 0
+START point_dlinear_Traffic_192_exog_off_s2021 GPU 2
+COMPLETE point_itransformer_ETTh1_96_exog_off_s2021 GPU 1 exit 0
+START point_patchtst_Weather_96_exog_on_s2021 GPU 1
+COMPLETE point_itransformer_ETTh1_336_exog_off_s2021 GPU 0 exit 0
+START point_itransformer_ETTm1_192_exog_off_s2021 GPU 0
+COMPLETE point_dlinear_Solar_336_exog_off_s2021 GPU 3 exit 0
+START point_patchtst_ETTm1_720_exog_on_s2021 GPU 3
+COMPLETE point_dlinear_Traffic_192_exog_off_s2021 GPU 2 exit 0
+START point_patchtst_Weather_720_exog_on_s2021 GPU 2
+COMPLETE point_patchtst_Weather_96_exog_on_s2021 GPU 1 exit 0
+START point_itransformer_ETTm2_336_exog_on_s2021 GPU 1
+COMPLETE point_patchtst_ETTm1_720_exog_on_s2021 GPU 3 exit 0
+START point_itransformer_Weather_720_exog_on_s2021 GPU 3
+COMPLETE point_itransformer_ETTm1_192_exog_off_s2021 GPU 0 exit 0
+START point_itransformer_Weather_96_exog_on_s2021 GPU 0
+COMPLETE point_patchtst_Weather_720_exog_on_s2021 GPU 2 exit 0
+START point_patchtst_ETTm1_336_exog_on_s2021 GPU 2
+COMPLETE point_itransformer_Weather_720_exog_on_s2021 GPU 3 exit 0
+START point_patchtst_ETTm1_96_exog_on_s2021 GPU 3
+COMPLETE point_itransformer_ETTm2_336_exog_on_s2021 GPU 1 exit 0
+START point_dlinear_Traffic_336_exog_off_s2021 GPU 1
+COMPLETE point_itransformer_Weather_96_exog_on_s2021 GPU 0 exit 0
+START point_patchtst_ETTm1_192_exog_on_s2021 GPU 0
+COMPLETE point_patchtst_ETTm1_336_exog_on_s2021 GPU 2 exit 0
+START point_itransformer_Solar_720_exog_off_s2021 GPU 2
+COMPLETE point_dlinear_Traffic_336_exog_off_s2021 GPU 1 exit 0
+START point_patchtst_Electricity_336_exog_on_s2021 GPU 1
+COMPLETE point_patchtst_ETTm1_96_exog_on_s2021 GPU 3 exit 0
+START point_itransformer_Solar_96_exog_off_s2021 GPU 3
+COMPLETE point_patchtst_ETTm1_192_exog_on_s2021 GPU 0 exit 0
+START point_itransformer_Electricity_336_exog_on_s2021 GPU 0
+COMPLETE point_itransformer_Solar_720_exog_off_s2021 GPU 2 exit 0
+START point_itransformer_Solar_192_exog_off_s2021 GPU 2
+COMPLETE point_patchtst_Electricity_336_exog_on_s2021 GPU 1 exit 0
+START point_patchtst_Solar_720_exog_on_s2021 GPU 1
+COMPLETE point_itransformer_Electricity_336_exog_on_s2021 GPU 0 exit 0
+START point_patchtst_Solar_96_exog_on_s2021 GPU 0
+COMPLETE point_itransformer_Solar_96_exog_off_s2021 GPU 3 exit 0
+START point_patchtst_Solar_192_exog_on_s2021 GPU 3
+COMPLETE point_itransformer_Solar_192_exog_off_s2021 GPU 2 exit 0
+START point_patchtst_Traffic_720_exog_off_s2021 GPU 2
+COMPLETE point_patchtst_Solar_720_exog_on_s2021 GPU 1 exit 0
+COMPLETE point_patchtst_Solar_96_exog_on_s2021 GPU 0 exit 0
+COMPLETE point_patchtst_Solar_192_exog_on_s2021 GPU 3 exit 0
+COMPLETE point_patchtst_Traffic_720_exog_off_s2021 GPU 2 exit 0
+START point_itransformer_Traffic_336_exog_off_s2021 GPU 3
+START point_itransformer_Traffic_720_exog_off_s2021 GPU 2
+COMPLETE point_itransformer_Traffic_336_exog_off_s2021 GPU 3 exit 0
+COMPLETE point_itransformer_Traffic_720_exog_off_s2021 GPU 2 exit 0

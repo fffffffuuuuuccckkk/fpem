@@ -1,0 +1,8 @@
+train 4496
+val 41
+R3 lr=0.0001 epoch=1 val_mse=0.963385813
+R3 lr=0.0001 epoch=2 val_mse=0.988222455
+R3 lr=0.0001 epoch=3 val_mse=1.01017725
+R3 lr=0.0001 epoch=4 val_mse=1.03616082
+test 798
+COMPLETE patchtst_ExchangeRate_720_exog_on_s2021 {'mse': 0.9096253063937065, 'mae': 0.7083620806636505, 'rows': 798}

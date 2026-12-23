@@ -1,0 +1,13 @@
+SMOKE point_dlinear_ETTh2_192_exog_off_s2021
+train 8353
+val 2689
+test 2689
+FIT R3 Updated dlinear_ETTh2_192_exog_off_s2021
+F03+PairwiseR3 epoch=0 VAL MSE=0.1626409 (anchor=0.1626409)
+F03+PairwiseR3 TRAIN epoch=1 {'loss_total': 0.3137952387332916, 'loss_env_fit': 0.3137952387332916, 'loss_shrink': 0.0, 'delta_mean_norm': 0.0, 'environment_soft_mass': [15.964941024780273, 0.03505897521972656], 'environment_pairwise_mass_mean': 0.004370382521301508}
+F03+PairwiseR3 epoch=1 VAL MSE=0.25587679 (anchor=0.1626409)
+FIT R3 NoA0 dlinear_ETTh2_192_exog_off_s2021
+F03+PairwiseR3 epoch=0 VAL MSE=0.16240331 (anchor=0.16240331)
+F03+PairwiseR3 TRAIN epoch=1 {'loss_total': 0.313535213470459, 'loss_env_fit': 0.313535213470459, 'loss_shrink': 0.0, 'delta_mean_norm': 0.0, 'environment_soft_mass': [15.964941024780273, 0.03505897521972656], 'environment_pairwise_mass_mean': 0.004370382521301508}
+F03+PairwiseR3 epoch=1 VAL MSE=0.25538435 (anchor=0.16240331)
+COMPLETE dlinear_ETTh2_192_exog_off_s2021 {'F03': 0.14577864847703, 'F03+R3': 0.14577864847703, 'NoA0+F03': 0.1453597976140524, 'NoA0+F03+R3': 0.1453597976140524}

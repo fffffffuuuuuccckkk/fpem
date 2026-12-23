@@ -1,0 +1,36 @@
+train 8353
+val 2689
+STAGE SHARED F03 patchtst_ETTh1_192_exog_off_s2021
+F03 objective=foil_risk_variance A0_selection_val_mse=0.99495146 lr_candidates=[0.0001] epochs=30
+F03 foil_risk_variance: first optimizer step completed (logical batch 8, microbatch 8, lr=0.0001)
+F03 FOIL lr=0.0001 epoch=1 w_avg=0.8 w_var=0.2 selection_val_mse=1.0131971
+F03 FOIL lr=0.0001 epoch=2 w_avg=0.8 w_var=0.2 selection_val_mse=1.0028279
+F03 FOIL lr=0.0001 epoch=3 w_avg=0.8 w_var=0.2 selection_val_mse=1.0026088
+F03 FOIL lr=0.0001 epoch=4 w_avg=0.8 w_var=0.2 selection_val_mse=1.0007983
+F03 FOIL lr=0.0001 epoch=5 w_avg=0.8 w_var=0.2 selection_val_mse=0.99813136
+F03 FOIL lr=0.0001 epoch=6 w_avg=0.8 w_var=0.2 selection_val_mse=1.0052157
+F03 FOIL lr=0.0001 epoch=7 w_avg=0.8 w_var=0.2 selection_val_mse=0.99817746
+F03 FOIL lr=0.0001 epoch=8 w_avg=0.8 w_var=0.2 selection_val_mse=1.0038256
+F03 FOIL lr=0.0001 epoch=9 w_avg=0.8 w_var=0.2 selection_val_mse=1.0096826
+F03 FOIL lr=0.0001 epoch=10 w_avg=0.8 w_var=0.2 selection_val_mse=0.99620378
+F03 FOIL lr=0.0001 epoch=11 w_avg=0.8 w_var=0.2 selection_val_mse=1.0137824
+F03 FOIL lr=0.0001 epoch=12 w_avg=0.7 w_var=0.3 selection_val_mse=1.0082847
+F03 FOIL lr=0.0001 epoch=13 w_avg=0.7 w_var=0.3 selection_val_mse=1.0008242
+F03 FOIL lr=0.0001 epoch=14 w_avg=0.7 w_var=0.3 selection_val_mse=1.0161161
+F03 FOIL lr=0.0001 epoch=15 w_avg=0.7 w_var=0.3 selection_val_mse=1.0031607
+F03 FOIL lr=0.0001 epoch=16 w_avg=0.7 w_var=0.3 selection_val_mse=1.0035271
+F03 FOIL lr=0.0001 epoch=17 w_avg=0.7 w_var=0.3 selection_val_mse=1.0199907
+F03 FOIL lr=0.0001 epoch=18 w_avg=0.7 w_var=0.3 selection_val_mse=1.0195207
+F03 FOIL lr=0.0001 epoch=19 w_avg=0.7 w_var=0.3 selection_val_mse=1.0209643
+F03 FOIL lr=0.0001 epoch=20 w_avg=0.7 w_var=0.3 selection_val_mse=1.0156876
+F03 early stop lr=0.0001 epoch=20
+STAGE SingleEnv R3 patchtst_ETTh1_192_exog_off_s2021
+Computing shared affine-loss TRAIN centers once: 8353 windows, 2 environments
+F03+ConfidenceR3 epoch=0 VAL MSE=0.98719811 (F03=0.98719811)
+F03+ConfidenceR3 epoch=1 VAL MSE=0.90895344 (F03=0.98719811)
+F03+ConfidenceR3 epoch=2 VAL MSE=0.90402423 (F03=0.98719811)
+F03+ConfidenceR3 epoch=3 VAL MSE=0.90946962 (F03=0.98719811)
+F03+ConfidenceR3 epoch=4 VAL MSE=0.90750648 (F03=0.98719811)
+F03+ConfidenceR3 epoch=5 VAL MSE=0.90638449 (F03=0.98719811)
+test 2689
+COMPLETE patchtst_ETTh1_192_exog_off_s2021 {'SingleEnv': {'f03_minus_real_f03': {'mse': -3.4990943234558536e-06, 'mae': -1.541440728042298e-05}, 'combined_minus_real_combined': {'mse': 0.0004199637207559781, 'mae': 0.0007949603300619335}, 'r3_increment': {'mse': 0.001360679597999459, 'mae': 0.00704556507755516}}}

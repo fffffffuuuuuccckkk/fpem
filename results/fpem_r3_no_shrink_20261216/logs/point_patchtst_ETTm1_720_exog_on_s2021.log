@@ -1,0 +1,16 @@
+train 33745
+val 10801
+R3 SEARCH lr=0.0001 patchtst_ETTm1_720_exog_on_s2021
+F03+PairwiseR3 epoch=0 VAL MSE=0.96391403 (anchor=0.96391403)
+F03+PairwiseR3 TRAIN epoch=1 {'loss_total': 0.22846898605318702, 'loss_env_fit': 0.22846898605318702, 'loss_shrink': 0.00016659324357520271, 'delta_mean_norm': 7.139054537886318, 'environment_soft_mass': [21241.37471160479, 12503.625310063362], 'environment_pairwise_mass_mean': 0.016840934502158206}
+F03+PairwiseR3 epoch=1 VAL MSE=0.93199389 (anchor=0.96391403)
+F03+PairwiseR3 TRAIN epoch=2 {'loss_total': 0.22818036610805684, 'loss_env_fit': 0.22818036610805684, 'loss_shrink': 0.00017946774733306226, 'delta_mean_norm': 7.393009877088318, 'environment_soft_mass': [21241.37468628958, 12503.625302791595], 'environment_pairwise_mass_mean': 0.016840934498846345}
+F03+PairwiseR3 epoch=2 VAL MSE=0.89898429 (anchor=0.96391403)
+F03+PairwiseR3 TRAIN epoch=3 {'loss_total': 0.2282643614247704, 'loss_env_fit': 0.2282643614247704, 'loss_shrink': 0.0001802815248384573, 'delta_mean_norm': 7.418680826634509, 'environment_soft_mass': [21241.37471622415, 12503.62530529499], 'environment_pairwise_mass_mean': 0.016840934490069917}
+F03+PairwiseR3 epoch=3 VAL MSE=0.93285697 (anchor=0.96391403)
+F03+PairwiseR3 TRAIN epoch=4 {'loss_total': 0.2278964866618966, 'loss_env_fit': 0.2278964866618966, 'loss_shrink': 0.0001826859533816382, 'delta_mean_norm': 7.473430243285962, 'environment_soft_mass': [21241.374682694674, 12503.625300109386], 'environment_pairwise_mass_mean': 0.016840934486040487}
+F03+PairwiseR3 epoch=4 VAL MSE=0.93048723 (anchor=0.96391403)
+F03+PairwiseR3 TRAIN epoch=5 {'loss_total': 0.22787312919041866, 'loss_env_fit': 0.22787312919041866, 'loss_shrink': 0.00018451949216153552, 'delta_mean_norm': 7.481035579195869, 'environment_soft_mass': [21241.374693721533, 12503.625293374062], 'environment_pairwise_mass_mean': 0.016840934486126734}
+F03+PairwiseR3 epoch=5 VAL MSE=0.9245651 (anchor=0.96391403)
+test 10801
+COMPLETE patchtst_ETTm1_720_exog_on_s2021 lr 0.0001 epoch 2 test {'mse': 0.4611884482584819, 'mae': 0.43987023428127353, 'rows': 10801}

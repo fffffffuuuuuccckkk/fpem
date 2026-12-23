@@ -1,0 +1,24 @@
+Traceback (most recent call last):
+  File "/data/OuXiaoyu/Time-Series-Library-FPEM/results/fpem_erm_offset_classifier_20261214/queue.py", line 4, in <module>
+    from concurrent.futures import ThreadPoolExecutor
+  File "/data/OuXiaoyu/miniconda3/envs/basicts/lib/python3.11/concurrent/futures/__init__.py", line 49, in __getattr__
+    from .thread import ThreadPoolExecutor as te
+  File "/data/OuXiaoyu/miniconda3/envs/basicts/lib/python3.11/concurrent/futures/thread.py", line 10, in <module>
+    import queue
+  File "/data/OuXiaoyu/Time-Series-Library-FPEM/results/fpem_erm_offset_classifier_20261214/queue.py", line 4, in <module>
+    from concurrent.futures import ThreadPoolExecutor
+  File "/data/OuXiaoyu/miniconda3/envs/basicts/lib/python3.11/concurrent/futures/__init__.py", line 49, in __getattr__
+    from .thread import ThreadPoolExecutor as te
+ImportError: cannot import name 'ThreadPoolExecutor' from partially initialized module 'concurrent.futures.thread' (most likely due to a circular import) (/data/OuXiaoyu/miniconda3/envs/basicts/lib/python3.11/concurrent/futures/thread.py)
+START STARTitransformer_Weather_96_exog_on_s2021  patchtst_Weather_96_exog_on_s2021STARTGPU  GPU0 START 
+patchtst_ExchangeRate_96_exog_on_s2021 1dlinear_Weather_96_exog_off_s2021
+  CPUGPU  2-1
+
+DONE patchtst_ExchangeRate_96_exog_on_s2021 0
+START itransformer_ExchangeRate_96_exog_off_s2021 GPU 2
+DONE itransformer_ExchangeRate_96_exog_off_s2021 0
+DONE itransformer_Weather_96_exog_on_s2021 0
+DONE dlinear_Weather_96_exog_off_s2021 0
+START dlinear_Weather_336_exog_off_s2021 CPU -1
+DONE patchtst_Weather_96_exog_on_s2021 0
+DONE dlinear_Weather_336_exog_off_s2021 0

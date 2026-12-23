@@ -1,0 +1,16 @@
+train 36696
+val 5175
+R3 lr=0.0001 epoch=1 val_mse=0.419492445
+R3 lr=0.0001 epoch=2 val_mse=0.423695839
+R3 lr=0.0001 epoch=3 val_mse=0.435428415
+R3 lr=0.0003 epoch=1 val_mse=0.438511885
+R3 lr=0.0003 epoch=2 val_mse=0.475094685
+R3 lr=0.0003 epoch=3 val_mse=0.513225799
+R3 lr=0.001 epoch=1 val_mse=0.515799801
+R3 lr=0.001 epoch=2 val_mse=0.623113102
+R3 lr=0.001 epoch=3 val_mse=0.722375379
+R3 lr=0.003 epoch=1 val_mse=0.649824459
+R3 lr=0.003 epoch=2 val_mse=0.822452664
+R3 lr=0.003 epoch=3 val_mse=0.838057956
+test 10444
+COMPLETE patchtst_Weather_96_exog_on_s2021 {'mse': 0.16608644273802334, 'mae': 0.20281827454316054, 'rows': 10444}

@@ -1,0 +1,54 @@
+train 8449
+val 2785
+test 2785
+Matched A0 VAL {'mse': 0.7241506514736806, 'mae': 0.5703780750957728, 'rows': 2785} TRAIN/VAL/TEST {'train': 8449, 'val': 2785, 'test': 2785}
+PostProcessingNet delta: 0.01
+PostProcessingNet delta: 0.01
+epoch=1 step=1/528 loss=0.202202
+epoch=1 step=100/528 loss=0.216032
+epoch=1 step=200/528 loss=0.217936
+epoch=1 step=300/528 loss=0.217412
+epoch=1 step=400/528 loss=0.21781
+epoch=1 step=500/528 loss=0.217694
+epoch=1 VAL {'mse': 0.7239701810175442, 'mae': 0.5703115041825525, 'rows': 2785}
+Updating learning rate to 0.0001
+epoch=2 step=1/528 loss=0.204765
+epoch=2 step=100/528 loss=0.21849
+epoch=2 step=200/528 loss=0.219718
+epoch=2 step=300/528 loss=0.217346
+epoch=2 step=400/528 loss=0.217225
+epoch=2 step=500/528 loss=0.216829
+epoch=2 VAL {'mse': 0.7235104503291845, 'mae': 0.5702351089595681, 'rows': 2785}
+Updating learning rate to 5e-05
+epoch=3 step=1/528 loss=0.212524
+epoch=3 step=100/528 loss=0.220293
+epoch=3 step=200/528 loss=0.216951
+epoch=3 step=300/528 loss=0.216582
+epoch=3 step=400/528 loss=0.217215
+epoch=3 step=500/528 loss=0.216845
+epoch=3 VAL {'mse': 0.7234650176237162, 'mae': 0.5702245856832465, 'rows': 2785}
+Updating learning rate to 2.5e-05
+epoch=4 step=1/528 loss=0.209864
+epoch=4 step=100/528 loss=0.215451
+epoch=4 step=200/528 loss=0.214194
+epoch=4 step=300/528 loss=0.216382
+epoch=4 step=400/528 loss=0.215607
+epoch=4 step=500/528 loss=0.216174
+epoch=4 VAL {'mse': 0.7235190694030034, 'mae': 0.570185019792145, 'rows': 2785}
+Updating learning rate to 1.25e-05
+epoch=5 step=1/528 loss=0.188321
+epoch=5 step=100/528 loss=0.210739
+epoch=5 step=200/528 loss=0.215419
+epoch=5 step=300/528 loss=0.215894
+epoch=5 step=400/528 loss=0.215747
+epoch=5 step=500/528 loss=0.216225
+epoch=5 VAL {'mse': 0.7235231157671501, 'mae': 0.5701809905468028, 'rows': 2785}
+Updating learning rate to 6.25e-06
+epoch=6 step=1/528 loss=0.233104
+epoch=6 step=100/528 loss=0.213491
+epoch=6 step=200/528 loss=0.21612
+epoch=6 step=300/528 loss=0.215803
+epoch=6 step=400/528 loss=0.215848
+epoch=6 step=500/528 loss=0.216272
+epoch=6 VAL {'mse': 0.7234999918014996, 'mae': 0.5701737534085409, 'rows': 2785}
+TEST {'mse': 0.41095206141471863, 'mae': 0.41797947883605957, 'rows': 2785}

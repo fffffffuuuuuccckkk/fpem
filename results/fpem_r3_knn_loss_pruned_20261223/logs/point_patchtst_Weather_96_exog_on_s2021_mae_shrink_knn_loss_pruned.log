@@ -1,0 +1,17 @@
+train 36696
+val 5175
+estimating training confidence with earlier, non-overlapping historical windows
+KNN TRAIN diagnostics {'neighbors': 32, 'tau': 0.8806900382041931, 'supported_windows': 3058, 'zero_support_fraction': 0.0, 'future_spread': 'weighted_variance_of_quarter_mean_changes', 'shrink_scale': 'correction_divided_by_train_residual_std_without_centering'}
+replaying coarse OOF ridge 1
+replaying coarse OOF ridge 2
+replaying coarse OOF ridge 3
+replaying coarse OOF ridge 4
+R3 loss trial 1 {'trial': 1, 'fit_squared': False, 'shrink_squared': True, 'shrink_weight': 1.0, 'l2': 0.01, 'val': {'rows': 5175, 'mse': 0.40175142018694077, 'mae': 0.26492280138261803}, 'reused_val': False, 'seconds': 21.89005069000268}
+R3 loss trial 2 {'trial': 2, 'fit_squared': True, 'shrink_squared': True, 'shrink_weight': 1.0, 'l2': 0.01, 'val': {'rows': 5175, 'mse': 0.3876022071716628, 'mae': 0.2636551803567866}, 'reused_val': False, 'seconds': 20.99208634599927}
+R3 loss trial 3 {'trial': 3, 'fit_squared': True, 'shrink_squared': False, 'shrink_weight': 1.0, 'l2': 0.01, 'val': {'rows': 5175, 'mse': 0.4112477287912191, 'mae': 0.27089121046961373}, 'reused_val': False, 'seconds': 19.8530651139954}
+R3 loss trial 4 {'trial': 4, 'fit_squared': True, 'shrink_squared': True, 'shrink_weight': 1.0, 'l2': 0.0, 'val': {'rows': 5175, 'mse': 0.38825108723144786, 'mae': 0.2647560518530554}, 'reused_val': False, 'seconds': 19.684918897000898}
+R3 loss trial 5 {'trial': 5, 'fit_squared': True, 'shrink_squared': True, 'shrink_weight': 0.0, 'l2': 0.01, 'val': {'rows': 5175, 'mse': 0.36548823877045306, 'mae': 0.2633954010973764}, 'reused_val': False, 'seconds': 11.128347200996359}
+R3 loss trial 6 {'trial': 6, 'fit_squared': True, 'shrink_squared': True, 'shrink_weight': 0.3, 'l2': 0.01, 'val': {'rows': 5175, 'mse': 0.3731616919561925, 'mae': 0.26174756621621287}, 'reused_val': False, 'seconds': 21.17757252499723}
+R3 loss trial 7 {'trial': 7, 'fit_squared': True, 'shrink_squared': True, 'shrink_weight': 0.1, 'l2': 0.01, 'val': {'rows': 5175, 'mse': 0.3671569964189768, 'mae': 0.2621670160820056}, 'reused_val': False, 'seconds': 20.863262278995535}
+test 10444
+COMPLETE patchtst_Weather_96_exog_on_s2021 mora {'rows': 10444, 'mae': 0.21151180211040707, 'mse': 0.14978926382062585}

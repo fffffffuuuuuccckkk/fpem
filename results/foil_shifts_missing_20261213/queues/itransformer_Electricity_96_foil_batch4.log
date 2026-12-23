@@ -1,0 +1,17 @@
+reference warmup 1: 0.273182
+reference warmup 2: 0.252268
+reference warmup 3: 0.245330
+{'phase': 'environment_head', 'epoch': 1, 'loss': 0.08918591762285376}
+{'phase': 'environment_head', 'epoch': 2, 'loss': 0.11145375579508893}
+FOIL TRAIN-only environment counts [18221, 0, 0]
+{'phase': 'final', 'epoch': 1, 'loss': 0.13171815495902087}
+{'phase': 'final', 'epoch': 2, 'loss': 0.13008877700415486}
+{'phase': 'final', 'epoch': 3, 'loss': 0.128867754017684}
+{'phase': 'final', 'epoch': 4, 'loss': 0.1279023662651051}
+{'phase': 'final', 'epoch': 5, 'loss': 0.12711657579625196}
+{'phase': 'final', 'epoch': 6, 'loss': 0.1264591483943838}
+{'phase': 'final', 'epoch': 7, 'loss': 0.1259083709760493}
+{'phase': 'final', 'epoch': 8, 'loss': 0.12540191575832488}
+{'phase': 'final', 'epoch': 9, 'loss': 0.1250115883887416}
+{'phase': 'final', 'epoch': 10, 'loss': 0.12458553800033936}
+FINAL {"method": "foil", "backbone": "itransformer", "dataset": "Electricity", "pred_len": 96, "val": {"MSE": 0.1387072864333238, "MAE": 0.23222694744555228, "windows": 2537, "elements": 78180192}, "test": {"MSE": 0.16012819821938779, "MAE": 0.25424602269592117, "windows": 5165, "elements": 159164640}, "diagnostics": {"source_split": "TRAIN only", "counts": [18221, 0, 0]}}

@@ -1,0 +1,27 @@
+train 33745
+TRAIN-only EIIL: streaming 33745 windows from /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/A0/ETTm1/pred_720/exog_off/moderntcn/seed_2021/fpem_periodic_token_a0_global_20261118/checkpoint.pt
+Environment artifact: /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/environments/ETTm1/pred_720/exog_off/moderntcn/seed_2021/4a71366e15e3ba8e07f3f3f6de6169f29421b24035a85a2c99ecd7c23ce959fc
+val 10801
+F03 objective=irmv1 A0_selection_val_mse=0.95687639 lr_candidates=[0.0001] epochs=30
+F03 irmv1: first optimizer step completed (logical batch 8, microbatch 8, lr=0.0001)
+F03 IRMv1 lambda=1 lr=0.0001 epoch=1 selection_val_mse=0.9787314
+F03 IRMv1 lambda=1 lr=0.0001 epoch=2 selection_val_mse=0.95856702
+F03 IRMv1 lambda=1 lr=0.0001 epoch=3 selection_val_mse=0.95922688
+F03 IRMv1 lambda=1 lr=0.0001 epoch=4 selection_val_mse=0.95202537
+F03 IRMv1 lambda=1 lr=0.0001 epoch=5 selection_val_mse=0.98018844
+F03 IRMv1 lambda=1 lr=0.0001 epoch=6 selection_val_mse=0.96936011
+F03 IRMv1 lambda=1 lr=0.0001 epoch=7 selection_val_mse=0.95054855
+F03 IRMv1 lambda=1 lr=0.0001 epoch=8 selection_val_mse=0.98480525
+F03 IRMv1 lambda=1 lr=0.0001 epoch=9 selection_val_mse=1.0025057
+F03 IRMv1 lambda=1 lr=0.0001 epoch=10 selection_val_mse=0.971534
+F03 IRMv1 lambda=1 lr=0.0001 epoch=11 selection_val_mse=0.97814196
+F03 IRMv1 lambda=1 lr=0.0001 epoch=12 selection_val_mse=1.0201597
+F03 IRMv1 lambda=1 lr=0.0001 epoch=13 selection_val_mse=1.0146838
+F03 IRMv1 lambda=1 lr=0.0001 epoch=14 selection_val_mse=1.0445755
+F03 IRMv1 lambda=1 lr=0.0001 epoch=15 selection_val_mse=1.018193
+F03 IRMv1 lambda=1 lr=0.0001 epoch=16 selection_val_mse=1.0067034
+F03 IRMv1 lambda=1 lr=0.0001 epoch=17 selection_val_mse=0.99900501
+F03 early stop lr=0.0001 epoch=17
+val 10801
+test 10801
+F03 complete: /data/OuXiaoyu/Time-Series-Library-FPEM/results/artifact_registry/experiments/ETTm1/pred_720/exog_off/moderntcn/seed_2021/fpem_full_invariance_irmv1_foil_20261209_irmv1_mb8

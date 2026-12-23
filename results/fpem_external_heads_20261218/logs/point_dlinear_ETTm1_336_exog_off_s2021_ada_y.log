@@ -1,0 +1,14 @@
+train 34129
+val 11185
+PostProcessingNet delta: 0.1
+Ada-Y epoch=1 VAL MSE=0.63477597
+Updating learning rate to 0.0001
+Ada-Y epoch=2 VAL MSE=0.63459021
+Updating learning rate to 5e-05
+Ada-Y epoch=3 VAL MSE=0.63504376
+Updating learning rate to 2.5e-05
+Ada-Y epoch=4 VAL MSE=0.63512661
+Updating learning rate to 1.25e-05
+Ada-Y epoch=5 VAL MSE=0.63534759
+test 11185
+COMPLETE dlinear_ETTm1_336_exog_off_s2021 ada_y {'base': {'mse': 0.4078805585222625, 'mae': 0.40560581289146264, 'rows': 11185}, 'candidate': {'mse': 0.4162350206019554, 'mae': 0.4210959393750603, 'rows': 11185}, 'selected': {'mse': 0.4078805585222625, 'mae': 0.40560581289146264, 'rows': 11185}}

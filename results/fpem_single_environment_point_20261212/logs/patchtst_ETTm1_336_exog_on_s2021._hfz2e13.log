@@ -1,0 +1,31 @@
+train 34129
+val 11185
+STAGE SHARED F03 patchtst_ETTm1_336_exog_on_s2021
+F03 objective=foil_risk_variance A0_selection_val_mse=0.65861735 lr_candidates=[0.0001] epochs=30
+F03 foil_risk_variance: first optimizer step completed (logical batch 8, microbatch 8, lr=0.0001)
+F03 FOIL lr=0.0001 epoch=1 w_avg=0.8 w_var=0.2 selection_val_mse=0.65639446
+F03 FOIL lr=0.0001 epoch=2 w_avg=0.8 w_var=0.2 selection_val_mse=0.65549511
+F03 FOIL lr=0.0001 epoch=3 w_avg=0.8 w_var=0.2 selection_val_mse=0.66037222
+F03 FOIL lr=0.0001 epoch=4 w_avg=0.8 w_var=0.2 selection_val_mse=0.65167277
+F03 FOIL lr=0.0001 epoch=5 w_avg=0.8 w_var=0.2 selection_val_mse=0.65999955
+F03 FOIL lr=0.0001 epoch=6 w_avg=0.8 w_var=0.2 selection_val_mse=0.65899576
+F03 FOIL lr=0.0001 epoch=7 w_avg=0.8 w_var=0.2 selection_val_mse=0.65779291
+F03 FOIL lr=0.0001 epoch=8 w_avg=0.8 w_var=0.2 selection_val_mse=0.66117038
+F03 FOIL lr=0.0001 epoch=9 w_avg=0.8 w_var=0.2 selection_val_mse=0.66011504
+F03 FOIL lr=0.0001 epoch=10 w_avg=0.8 w_var=0.2 selection_val_mse=0.67001421
+F03 FOIL lr=0.0001 epoch=11 w_avg=0.8 w_var=0.2 selection_val_mse=0.66035263
+F03 FOIL lr=0.0001 epoch=12 w_avg=0.7 w_var=0.3 selection_val_mse=0.6749673
+F03 FOIL lr=0.0001 epoch=13 w_avg=0.7 w_var=0.3 selection_val_mse=0.67783388
+F03 FOIL lr=0.0001 epoch=14 w_avg=0.7 w_var=0.3 selection_val_mse=0.66819534
+F03 early stop lr=0.0001 epoch=14
+STAGE SingleEnv R3 patchtst_ETTm1_336_exog_on_s2021
+Computing shared affine-loss TRAIN centers once: 34129 windows, 2 environments
+F03+ConfidenceR3 epoch=0 VAL MSE=0.65167277 (F03=0.65167277)
+F03+ConfidenceR3 epoch=1 VAL MSE=0.61307879 (F03=0.65167277)
+F03+ConfidenceR3 epoch=2 VAL MSE=0.6182623 (F03=0.65167277)
+F03+ConfidenceR3 epoch=3 VAL MSE=0.61387664 (F03=0.65167277)
+F03+ConfidenceR3 epoch=4 VAL MSE=0.61298249 (F03=0.65167277)
+F03+ConfidenceR3 epoch=5 VAL MSE=0.61594086 (F03=0.65167277)
+F03+ConfidenceR3 epoch=6 VAL MSE=0.61370652 (F03=0.65167277)
+test 11185
+COMPLETE patchtst_ETTm1_336_exog_on_s2021 {'SingleEnv': {'f03_minus_real_f03': {'mse': -3.8041542944067253e-06, 'mae': -1.1355622233422125e-05}, 'combined_minus_real_combined': {'mse': 0.0005986051008315951, 'mae': 0.001247979736048288}, 'r3_increment': {'mse': 0.0006863862900751694, 'mae': 0.008549765148422206}}}

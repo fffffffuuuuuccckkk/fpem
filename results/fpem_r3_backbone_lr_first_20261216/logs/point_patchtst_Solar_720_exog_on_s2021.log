@@ -1,0 +1,19 @@
+train 35977
+val 4537
+R3 SEARCH lr=0.0001 patchtst_Solar_720_exog_on_s2021
+F03+PairwiseR3 epoch=0 VAL MSE=0.18587528 (anchor=0.18587528)
+F03+PairwiseR3 TRAIN epoch=1 {'loss_total': 0.13343685281855902, 'loss_env_fit': 0.1329279669169889, 'loss_shrink': 0.0005088859124736259, 'delta_mean_norm': 41.28323737218507, 'environment_soft_mass': [11117.227818585932, 24859.77218979597], 'environment_pairwise_mass_mean': 0.023979834268016576}
+F03+PairwiseR3 epoch=1 VAL MSE=0.1719248 (anchor=0.18587528)
+F03+PairwiseR3 TRAIN epoch=2 {'loss_total': 0.13311111436636527, 'loss_env_fit': 0.1325686312995506, 'loss_shrink': 0.0005424830517244163, 'delta_mean_norm': 42.49055705404628, 'environment_soft_mass': [11117.227817635983, 24859.772183179855], 'environment_pairwise_mass_mean': 0.02397983424469274}
+F03+PairwiseR3 epoch=2 VAL MSE=0.17435926 (anchor=0.18587528)
+F03+PairwiseR3 TRAIN epoch=3 {'loss_total': 0.13292485771393053, 'loss_env_fit': 0.1323756051448896, 'loss_shrink': 0.0005492525664639818, 'delta_mean_norm': 42.631972268632566, 'environment_soft_mass': [11117.227818977088, 24859.772171258926], 'environment_pairwise_mass_mean': 0.023979834265971535}
+F03+PairwiseR3 epoch=3 VAL MSE=0.17375448 (anchor=0.18587528)
+F03+PairwiseR3 TRAIN epoch=4 {'loss_total': 0.13306905302740268, 'loss_env_fit': 0.13252106386886833, 'loss_shrink': 0.0005479891104014304, 'delta_mean_norm': 42.570893447368725, 'environment_soft_mass': [11117.227821761742, 24859.772189199924], 'environment_pairwise_mass_mean': 0.023979834254581427}
+F03+PairwiseR3 epoch=4 VAL MSE=0.17098048 (anchor=0.18587528)
+F03+PairwiseR3 TRAIN epoch=5 {'loss_total': 0.13276690129344657, 'loss_env_fit': 0.13222155566208327, 'loss_shrink': 0.0005453456592165041, 'delta_mean_norm': 42.58588221907023, 'environment_soft_mass': [11117.227827043738, 24859.77218258381], 'environment_pairwise_mass_mean': 0.023979834243036}
+F03+PairwiseR3 epoch=5 VAL MSE=0.17433016 (anchor=0.18587528)
+F03+PairwiseR3 TRAIN epoch=6 {'loss_total': 0.1329325401424636, 'loss_env_fit': 0.13238203029141576, 'loss_shrink': 0.0005505098768278683, 'delta_mean_norm': 42.655365561426365, 'environment_soft_mass': [11117.22781413747, 24859.772199094296], 'environment_pairwise_mass_mean': 0.023979834270061617}
+F03+PairwiseR3 epoch=6 VAL MSE=0.17268355 (anchor=0.18587528)
+R3 STOP backbone LR improved frozen F03 on VAL
+test 9793
+COMPLETE patchtst_Solar_720_exog_on_s2021 lr 0.0001 epoch 4 test {'mse': 0.24838772763010605, 'mae': 0.2748374636128632, 'rows': 9793}
